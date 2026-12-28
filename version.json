@@ -1,8 +1,6 @@
 {
- "version": "0.33",
+ "version": "0.34",
  "nouveautes": [
-  "L'app prévient quand une mise à jour est disponible",
-  "24 mouvements corrigés après contrôle sur vidéo",
-  "Un bouton pour signaler une erreur sur chaque fiche"
+  "Les mises à jour se téléchargent maintenant depuis la page Releases de GitHub"
  ]
 }
