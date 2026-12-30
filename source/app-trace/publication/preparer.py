@@ -15,7 +15,7 @@ for g in('fiches-artistique/fiches-lot-*.json','fiches-mouvements/lots/fiches-lo
     L=glob.glob(f'{R}/{g}');assert L,g
     for f in L:z=os.path.join(P,os.path.relpath(f,R));os.makedirs(os.path.dirname(z),exist_ok=True);shutil.copy(f,z)
 open(B+'/.gitignore','w').write('*.jks\n*.keystore\n*.mdp\n__pycache__/\nassets/\nobj/\n')
-os.makedirs(B+'/.github/workflows');shutil.copy(I+'/nettoyage.yml',B+'/.github/workflows/');open(B+'/.gitattributes','w').write('* -text\n')   # nettoyage.yml : 0.37 seulement
+open(B+'/.gitattributes','w').write('* -text\n')
 sys.path.insert(0,A+'/outils');from site_pwa import site;site(B+'/docs')   # le site installable, servi par GitHub Pages
 open(B+'/README.md','w').write(open(I+'/page-publique.md').read().replace('{VERSION}',V).replace('{NOUVEAUTES}','\n'.join('- '+x for x in N['nouveautes'])))
 for f in('PUBLIER.bat','publier.sh','LISEZ-MOI.txt','depots.txt'):shutil.copy(f'{I}/{f}',K)

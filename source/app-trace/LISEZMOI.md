@@ -13,6 +13,12 @@
 - `www/erreurs.js` : erreurs fréquentes. `FAUTES[id][i]` correspond à `erreurs[i]` de la fiche : correction et déformation du geste. Le format est en haut du fichier. Une fiche ajoutée doit avoir autant d'entrées que d'erreurs.
 - Les vidéos ajoutées par l'utilisateur restent dans son téléphone (IndexedDB `trace-videos`).
 
+## Langues
+Le français écrit dans le code est la source : `$t('texte français', valeurs)` (`www/langue.js`) cherche la traduction dans `langue-en.js`, `langue-es.js` ou `langue-de.js`. Ces trois fichiers sont générés, ne pas les modifier à la main.
+- Ajouter ou changer un texte : l'écrire en français dans le code (avec `$t` hors de moves.js), puis lancer `node outils/langues.js`. Il liste les textes sans traduction et ceux en trop. Compléter `outils/langues/textes.json` (une ligne par texte : français, anglais, espagnol, allemand) et relancer jusqu'à zéro.
+- `{0}` : valeur ; `{1|singulier|pluriel}` : accord ; `[g]` et `[d]` : gauche et droite, échangés en vue miroir. Garder les mêmes dans chaque langue.
+- Un texte absent s'affiche en français. Les noms des tests français (lames) et le rapport envoyé au formulaire restent en français.
+
 ## Contrôle des jambes
 
 Après chaque changement de trajectoire, servir `www` sur le port 8123 puis lancer `node outils/verifier-jambes.js`. Il mesure l’écart entre les deux jambes à chaque instant : aucune image ne doit descendre sous -1 cm.
@@ -25,7 +31,7 @@ Après chaque changement de trajectoire, servir `www` sur le port 8123 puis lanc
 - Signalements (v0.30) : `www/signaler.js`. Gardés dans le téléphone, puis partagés à la main ou envoyés par un Google Form prérempli. `outils/formulaire-google.gs` crée le formulaire et son tableau, et affiche le lien à mettre dans `LIEN`. Le numéro de version vient de `www/maj.js`.
 - Après tout script qui écrit dans `www/moves.js`, relancer `outils/redresser.py` (posture redressée des pas dessinés trop accroupis).
 - Contrôle sur vidéo des 96 mouvements freestyle (v0.31 et v0.32) : résultat dans `../fiches-mouvements/controle-mouvements.md`. `outils/pas_controles.py` réécrit Sweep et Crazy Legs dans `www/moves.js` ; V-Stop et Hawk Stop inversé y sont écrits à la main.
-- Publier une version (v0.37) : changer `VERSION` dans `www/maj.js` et `publication/nouveautes.json`, puis `python3 publication/preparer.py <dossier>`. Le zip obtenu s'ouvre sur le PC : `PUBLIER.bat` envoie `docs/` (le site, servi par GitHub Pages) et `source/` (code et fiches) dans le seul dépôt, public. Le nom du dépôt est lu chez GitHub : un dépôt renommé est retrouvé tout seul, et l'adresse du site dans la page d'accueil suit. `publication/nettoyage.yml` retire les releases d'APK, une seule fois : le supprimer après la 0.37, avec sa copie dans `preparer.py`.
+- Publier une version (v0.37) : changer `VERSION` dans `www/maj.js` et `publication/nouveautes.json`, puis `python3 publication/preparer.py <dossier>`. Le zip obtenu s'ouvre sur le PC : `PUBLIER.bat` envoie `docs/` (le site, servi par GitHub Pages) et `source/` (code et fiches) dans le seul dépôt, public. Le nom du dépôt est lu chez GitHub : un dépôt renommé est retrouvé tout seul, et l'adresse du site dans la page d'accueil suit. Dépôt : trace-patinage.
 - Mains qui tiennent un patin (v0.35) : table `PRISES` de `www/patineur.js` (`talon`, `verre` pour le Y, `lame` et `poignet` pour la Biellmann), choisies par `main` et `main2` dans `perso.prise`. Les deux formes de main viennent de `MAINS` dans `outils/corps/corps.py`. Vérifier avec `outils/prise.js` (gros plans), `outils/bras.js` (bras trop court, en cm) ; `outils/caler-jambe-levee.js` place une jambe levée à partir d'une longueur et d'angles.
 - Application web installable, iPhone et Android (v0.36) : `www/installer.js` (installation, nouvelle version), `www/sw.js` (hors connexion). `outils/site_pwa.py <dossier>` fabrique le site avec l'empreinte de chaque fichier. Un nouveau fichier de `www` doit être ajouté à la liste `F` de `sw.js` (sinon site_pwa.py s'arrête).
 - Tout ce qui part sur GitHub est public. `preparer.py` refuse la clé, son mot de passe (`android/cle.mdp`), le tableau des signalements et les mots de `publication/interdits.mdp`. Ces fichiers `.mdp` et `cle.jks` ne vont jamais dans un dépôt.

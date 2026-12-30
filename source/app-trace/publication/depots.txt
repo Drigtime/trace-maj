@@ -1,2 +1,1 @@
-PUBLIC=https://github.com/Drigtime/trace-maj
-ANCIEN=trace-maj
+PUBLIC=https://github.com/Drigtime/trace-patinage

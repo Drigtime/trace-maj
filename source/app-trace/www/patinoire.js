@@ -6,8 +6,8 @@ const stop=()=>{n++;fin=null;garde=null;if(window.speechSynthesis)speechSynthesi
 /* dit un texte, puis appelle `apres`. Renvoie false si l'appareil n'a pas de voix. */
 const dis=(texte,vitesse,apres)=>{stop();fin=apres||null;const k=n,t=texte.replace(/[‹›«»]/g,'').replace(/\u00a0/g,' ');
   if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return false;
-  const u=garde=new SpeechSynthesisUtterance(t),v=speechSynthesis.getVoices().filter(v=>/^fr/i.test(v.lang));
-  u.lang='fr-FR';u.rate=vitesse;if(v.length)u.voice=v.find(x=>x.localService)||v[0];u.onend=()=>finie(k);speechSynthesis.speak(u);return true};
+  const u=garde=new SpeechSynthesisUtterance(t),v=speechSynthesis.getVoices().filter(v=>v.lang.slice(0,2).toLowerCase()===Langue.code);
+  u.lang=Langue.locale;u.rate=vitesse;if(v.length)u.voice=v.find(x=>x.localService)||v[0];u.onend=()=>finie(k);speechSynthesis.speak(u);return true};
 /* iPhone : la voix ne part que si une première lecture suit un geste ; on la débloque, sans son, au premier toucher */
 if(window.Installer&&Installer.ios&&window.speechSynthesis)addEventListener('click',()=>{try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{once:true,capture:true});
 return{dis,stop};
@@ -23,24 +23,24 @@ window.Patinoire=({mem,garde,dit,app,carnet,monte3,anime,dessinePieds})=>(m,depa
   const $=s=>document.querySelector(s),mir=mem.cote[m.id]===1,n=m.steps.length;let i=Math.min(n-1,Math.max(0,(depart||1)-1)),t0=0,minuteur=0,vivant=true;
   if(mem.voix===undefined)mem.voix=true;
   app.className='patinoire';
-  app.innerHTML=`<nav><a href="#${m.id}">Quitter</a><b>${m.nom}<small>${m.cotes[mir?1:0]}</small></b><button id="son" aria-pressed="${mem.voix}">Voix</button></nav>
-  <button class="scene" id="scene" aria-label="Rejouer et réécouter l'étape"><svg class="ice" aria-hidden="true"></svg><canvas aria-hidden="true"></canvas></button>
+  app.innerHTML=`<nav><a href="#${m.id}">${$t('Quitter')}</a><b>${m.nom}<small>${m.cotes[mir?1:0]}</small></b><button id="son" aria-pressed="${mem.voix}">${$t('Voix')}</button></nav>
+  <button class="scene" id="scene" aria-label="${$t('Rejouer et réécouter l\'étape')}"><svg class="ice" aria-hidden="true"></svg><canvas aria-hidden="true"></canvas></button>
   <div class="consigne" aria-live="polite"><p class="ou"></p><h1></h1><p class="quoi"></p></div>
-  <div class="gros"><button id="prec">Retour</button><button id="auto" aria-pressed="${!!mem.auto}">Auto</button><button id="suiv" class="n">Suivant</button></div>`;
+  <div class="gros"><button id="prec">${$t('Retour')}</button><button id="auto" aria-pressed="${!!mem.auto}">${$t('Auto')}</button><button id="suiv" class="n">${$t('Suivant')}</button></div>`;
   const son=()=>$('#son').setAttribute('aria-pressed',mem.voix),svg=app.querySelector('svg'),cv=app.querySelector('canvas');let v3=null;
   monte3(cv,m,mir).then(v=>{if(!vivant){v&&v.fin();return}v3=v;app.dataset.vue=v?'perso':'pieds'});
   const suite=()=>{clearTimeout(minuteur);if(vivant&&mem.auto)minuteur=setTimeout(()=>{if(i<n-1)va(i+1);else bilan()},2600)};
-  const parle=()=>{clearTimeout(minuteur);const s=m.steps[i],txt=`Étape ${i+1}. ${dit(s.t,mir)}. ${dit(s.d1,mir)}`;
-    if(mem.voix){if(!Voix.dis(txt,mem.debit||1,suite)){$('.ou').textContent=`Étape ${i+1} sur ${n}. Pas de voix française sur cet appareil.`;minuteur=setTimeout(suite,txt.length*60)}}
+  const parle=()=>{clearTimeout(minuteur);const s=m.steps[i],txt=`${$t('Étape {0}. {1}. {2}',i+1,dit(s.t,mir),dit(s.d1,mir))}`;
+    if(mem.voix){if(!Voix.dis(txt,mem.debit||1,suite)){$('.ou').textContent=`${$t('Étape {0} sur {1}. Pas de voix française sur cet appareil.',i+1,n)}`;minuteur=setTimeout(suite,txt.length*60)}}
     else{Voix.stop();minuteur=setTimeout(suite,Math.max(3500,txt.length*60))}};
-  const va=k=>{i=k;const s=m.steps[i];$('.ou').textContent=`Étape ${i+1} sur ${n}`;$('.consigne h1').textContent=dit(s.t,mir);$('.quoi').textContent=dit(s.d1,mir);
-    $('#prec').disabled=i===0;$('#suiv').textContent=i===n-1?'Fini':'Suivant';t0=0;parle()};
+  const va=k=>{i=k;const s=m.steps[i];$('.ou').textContent=`${$t('Étape {0} sur {1}',i+1,n)}`;$('.consigne h1').textContent=dit(s.t,mir);$('.quoi').textContent=dit(s.d1,mir);
+    $('#prec').disabled=i===0;$('#suiv').textContent=i===n-1?$t('Fini'):$t('Suivant');t0=0;parle()};
   /* l'étape tourne en boucle : 2,8 s de mouvement, 1,2 s d'arrêt */
   anime(x=>{t0=t0||x;const t=i+Math.min(1,((x-t0)/1000%4)/2.8);if(v3)v3.dessine(t);else if(app.dataset.vue==='pieds')dessinePieds(svg,m,mir,t)});
   const bilan=()=>{clearTimeout(minuteur);Voix.stop();vivant=false;anime(null);if(v3)v3.fin();v3=null;
-    app.innerHTML=`<nav><a href="#${m.id}">Quitter</a><b>${m.nom}</b></nav><div class="consigne"><h1>Alors, sur la glace ?</h1><p class="quoi">Ta réponse est ajoutée à la séance du jour.</p></div>
-    <div class="res">${['Bloqué','Ça vient','Réussi'].map((x,k)=>`<button data-r="${k}">${x}</button>`).join('')}</div><div class="gros deux"><button id="encore">Recommencer</button></div>`;
-    app.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const ok=carnet.ajoute(m.id,+b.dataset.r,mir?1:0);app.querySelectorAll('[data-r]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('.quoi').textContent=ok?'Noté. Pense à enregistrer ta séance dans Entraînement.':"Le stockage est bloqué : ce résultat n'a pas pu être noté."});
+    app.innerHTML=`<nav><a href="#${m.id}">${$t('Quitter')}</a><b>${m.nom}</b></nav><div class="consigne"><h1>${$t('Alors, sur la glace ?')}</h1><p class="quoi">${$t('Ta réponse est ajoutée à la séance du jour.')}</p></div>
+    <div class="res">${[$t('Bloqué'),$t('Ça vient'),$t('Réussi')].map((x,k)=>`<button data-r="${k}">${x}</button>`).join('')}</div><div class="gros deux"><button id="encore">${$t('Recommencer')}</button></div>`;
+    app.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const ok=carnet.ajoute(m.id,+b.dataset.r,mir?1:0);app.querySelectorAll('[data-r]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('.quoi').textContent=ok?$t('Noté. Pense à enregistrer ta séance dans Entraînement.'):$t('Le stockage est bloqué : ce résultat n\'a pas pu être noté.')});
     $('#encore').onclick=()=>window.Patinoire.relance(m)};
   $('#prec').onclick=()=>va(Math.max(0,i-1));$('#suiv').onclick=()=>i<n-1?va(i+1):bilan();$('#scene').onclick=()=>{t0=0;parle()};
   $('#son').onclick=()=>{mem.voix=!mem.voix;garde();son();parle()};

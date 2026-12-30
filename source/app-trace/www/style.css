@@ -136,3 +136,7 @@ details{margin-top:18px}summary{min-height:48px;font-weight:700;cursor:pointer;d
 /* installation et iPhone */
 button,a,input,select{touch-action:manipulation}.home,.fiche,.choix{padding-bottom:env(safe-area-inset-bottom,0px)}
 .maj p{margin-bottom:12px}.maj .main{margin-top:0}.inst ol,.maj ol{margin:8px 0 12px;padding-left:24px}.inst li,.maj li{padding:0 0 8px 2px;margin:0;border:0}.inst svg{display:inline-block;width:22px;height:22px;vertical-align:-5px}
+/* langues */
+.pad section .langues{padding:8px 0 0}.top a[href="#accueil"]{white-space:nowrap}.modes,.mvt i{flex:none}.mvt span{min-width:0}h1,h2,h3{overflow-wrap:break-word;hyphens:auto}.top b{text-align:right;line-height:1.2}
+@media(max-width:400px){.gros button{font-size:22px;padding:0 4px}.gros .n{font-size:26px}}
+@media(max-width:350px){.choix button{grid-template-columns:84px 1fr;gap:14px}.choix button svg{width:84px;height:84px}.choix b{font-size:25px}}
