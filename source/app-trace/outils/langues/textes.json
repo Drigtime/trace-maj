@@ -73,7 +73,6 @@
 ["Que veux-tu travailler ? Chaque discipline a ses mouvements, ses niveaux et son carnet.", "What do you want to work on? Each discipline has its own moves, levels and logbook.", "¿Qué quieres trabajar? Cada disciplina tiene sus movimientos, sus niveles y su cuaderno.", "Was willst du üben? Jede Disziplin hat ihre eigenen Bewegungen, Stufen und ein eigenes Trainingsbuch."],
 ["{0} mouvements{1}", "{0} moves{1}", "{0} movimientos{1}", "{0} Bewegungen{1}"],
 [", {0} acquis", ", {0} mastered", ", {0} dominados", ", {0} gekonnt"],
-["Restaurer une copie", "Restore a copy", "Restaurar una copia", "Kopie wiederherstellen"],
 ["Favori : {0}", "Favourite: {0}", "Favorito: {0}", "Favorit: {0}"],
 ["Tout", "All", "Todo", "Alles"],
 ["Favoris", "Favourites", "Favoritos", "Favoriten"],

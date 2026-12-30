@@ -38,7 +38,8 @@ const idees=()=>{const l=[];for(const m of liste()){const h=histo(m.id),x=h[0],e
 
 /* la barre du haut, la même sur les trois onglets : elle reste visible quand on défile */
 const ROUE='<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="'+(()=>{let d='';for(let i=0;i<8;i++)for(const[a,r]of[[-13,7.3],[-8,9.9],[8,9.9],[13,7.3]]){const t=(i*45+a)*Math.PI/180;d+=(d?'L':'M')+(12+r*Math.sin(t)).toFixed(2)+' '+(12-r*Math.cos(t)).toFixed(2)}return d+'Z'})()+'"/><circle cx="12" cy="12" r="3.1"/></g></svg>';
-const onglets=o=>`<div class="barre"><nav class="seg three onglets" aria-label="${$t('Parties de l\'app')}">${[['accueil',$t('Mouvements')],['parcours',$t('Parcours')],['carnet',$t('Entraînement')]].map(([h,t],i)=>`<a href="#${h}"${[0,2,1][o]===i?' aria-current="page"':''}>${t}</a>`).join('')}</nav><a class="roue" href="#reglages" aria-label="${$t('Réglages')}">${ROUE}</a></div>`;
+const roue=`<a class="roue" href="#reglages" aria-label="${$t('Réglages')}">${ROUE}</a>`;
+const onglets=o=>`<div class="barre"><nav class="seg three onglets" aria-label="${$t('Parties de l\'app')}">${[['accueil',$t('Mouvements')],['parcours',$t('Parcours')],['carnet',$t('Entraînement')]].map(([h,t],i)=>`<a href="#${h}"${[0,2,1][o]===i?' aria-current="page"':''}>${t}</a>`).join('')}</nav>${roue}</div>`;
 const barres=h=>`<span class="traces" role="img" aria-label="${$t('Dernières séances, de la plus ancienne à la plus récente : {0}',h.slice(0,8).reverse().map(x=>Langue.bas(R[x.r])).join(', '))}">${h.slice(0,8).reverse().map(x=>`<i class="r${x.r}"></i>`).join('')}</span>`;
 const bilan=()=>{const L=ici(),m=jour().slice(0,7),l=L.filter(s=>s.date.startsWith(m)),n=l.reduce((a,s)=>a+s.duree,0);
   if(!l.length)return L.length?`${$t('Aucune séance ce mois-ci. Dernière séance : {0}.',ilya(L[0].date))}`:'';
@@ -88,7 +89,7 @@ const restaure=j=>{const la=new Set(L.map(s=>s.id)),neuf=j.seances.filter(s=>!la
   if(!mem.disc)mem.disc=DISC[j.disc]?j.disc:(neuf[0]||{d:'freestyle'}).d;garde();
   const ok=ecrit();apresRestaure();sauvegarde();dis(!ok?$t('Le stockage est plein ou bloqué : la copie n\'a pas pu être restaurée.'):neuf.length?`${$t('{0} séance{1} ajoutée{1} à ton carnet. Le reste est à jour.',neuf.length,Langue.s(neuf.length))}`:$t('Toutes ces séances étaient déjà là. Le reste est à jour.'))};
 const sauvegarde=()=>{app.className='fiche carnet';
-  app.innerHTML=`<nav class="top">${mem.disc?Retour(0,'carnet'):`<a href="#disciplines">‹ ${$t('Retour')}</a>`}</nav><div class="pad"><h1>${$t('Sauvegarde')}</h1><p class="r">${etatCopie()}</p><p id="avis" role="status"></p>
+  app.innerHTML=`<nav class="top">${Retour(0,'carnet')}</nav><div class="pad"><h1>${$t('Sauvegarde')}</h1><p class="r">${etatCopie()}</p><p id="avis" role="status"></p>
   <button class="main" id="sauve">${$t('Enregistrer une copie')}</button>
   <p class="petit">${$t('La copie contient {0}, avec tes objectifs, tes réglages et ton personnage, pour les deux disciplines. Tes vidéos n\'y sont pas. Range le fichier hors du téléphone, dans ton Drive ou par mail, pour le retrouver s\'il est perdu.',(c=>c===pl(0,'{0} séance{1}')?$t('tes séances'):c)(compte(contenu())))}</p>
   <section><h2>${$t('Restaurer')}</h2><p>${$t('Après un changement de téléphone ou une réinstallation, choisis le fichier de ta copie.')}</p><label class="ajout" for="cfile">${$t('Choisir une copie')}<input id="cfile" type="file" accept="application/json,.json"></label><div id="apercu"></div></section></div>`;
@@ -136,5 +137,5 @@ const route=(h,ouvre)=>{const v=/^seance-avec-(.+)$/.exec(h),q=/^seance-(\d+)$/.
 const ajoute=(id,r,c)=>{const S=br[mem.disc]=br[mem.disc]||vide(),x=S.moves.find(y=>y.m===id);if(x){x.r=r;if(r===2)x.e=null;if(x.c!==null&&x.c!==c)x.c=null}else S.moves.push({m:id,r,e:null,c});if(!mem.etat[id]){mem.etat[id]=1;garde()}return ecrit()};
 /* séances de la semaine, du lundi au dimanche, et semaines de suite où l'objectif est atteint */
 const semaine=()=>{const lundi=k=>{const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7+7*k);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,0)+'-'+String(d.getDate()).padStart(2,0)},n=k=>{const a=lundi(k),b=lundi(k+1);return ici().filter(s=>s.date>=a&&s.date<b).length},but=mem.semaine||0;let serie=0;if(but)for(let k=n(0)>=but?0:-1;k>-200&&n(k)>=but;k--)serie++;return{n:n(0),serie}};
-return{route,onglets,surFiche,ajoute,semaine,sauvegarde,etatCopie};
+return{route,onglets,roue,surFiche,ajoute,semaine,sauvegarde,etatCopie};
 };

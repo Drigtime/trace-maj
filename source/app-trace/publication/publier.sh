@@ -1,5 +1,5 @@
 #!/bin/sh
-# Envoie depot/ dans le dépôt public : site et code. Lancé par PUBLIER.bat, avec le shell fourni par git.
+# Envoie version.tar.gz dans le dépôt public : site et code. Lancé par PUBLIER.bat, avec le shell fourni par git.
 # Aucun réglage git du PC n'est modifié : tout passe par des variables qui disparaissent à la fin.
 PATH=/usr/bin:/bin:/ucrt64/bin:/mingw64/bin:$PATH; export PATH   # sous Windows, find et sort de Windows ne sont pas les bons ; ucrt64 : Git récent, mingw64 : Git plus ancien
 unset GIT_DIR GIT_WORK_TREE
@@ -14,13 +14,19 @@ valide(){ printf %s "$1" | grep -Eq '^[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9._-]+$'
 pub=$(court "$(lit PUBLIC)")
 valide "$pub" || stop "l'adresse du dépôt public manque dans depots.txt."
 version(){ sed -n "s/^const VERSION='\([0-9.]*\)'.*/\1/p" "$1/docs/maj.js"; }
-ver=$(version "$ici/depot")
+tmp=$(mktemp -d) || exit 1; trap 'rm -rf "$tmp"' EXIT
+# 0. la version arrive en un seul fichier, avec son empreinte : une copie incomplète ou mélangée à une autre ne part pas
+D=$tmp/neuf; mkdir "$D"
+[ -f "$ici/version.tar.gz" ] && [ -f "$ici/version.sha256" ] || stop "il manque version.tar.gz ou version.sha256." "Rien n'a été envoyé."
+[ "$(sha256sum < "$ici/version.tar.gz" | cut -c1-64)" = "$(tr -dc 0-9a-f < "$ici/version.sha256")" ] || stop "la copie de la version n'est pas finie, ou elle est abîmée." "Rien n'a été envoyé. Attends une minute, puis relance."
+tar -xzf - -C "$D" < "$ici/version.tar.gz" || stop "la version est illisible." "Rien n'a été envoyé."
+ver=$(version "$D")
 [ -n "$ver" ] || stop "le numéro de version est illisible."
 echo "Tracé $ver"; echo
 
 # 1. rien de secret dans ce qui part
-[ -z "$(find "$ici/depot" \( -iname '*.jks' -o -iname '*.keystore' -o -iname '*.mdp' \) -print)" ] || stop "une clé de signature se trouve dans le dossier." "Rien n'a été envoyé."
-if grep -rqIE 'google\.com/spreadsheets/(u/[0-9]+/)?d/' "$ici/depot"; then stop "un lien vers un tableau Google se trouve dans le dossier." "Rien n'a été envoyé."; fi
+[ -z "$(find "$D" \( -iname '*.jks' -o -iname '*.keystore' -o -iname '*.mdp' \) -print)" ] || stop "une clé de signature se trouve dans le dossier." "Rien n'a été envoyé."
+if grep -rqIE 'google\.com/spreadsheets/(u/[0-9]+/)?d/' "$D"; then stop "un lien vers un tableau Google se trouve dans le dossier." "Rien n'a été envoyé."; fi
 
 # 2. le dépôt doit exister et être public, sinon ni site ni mises à jour
 # un dépôt renommé répond encore à son ancien nom : GitHub donne alors le nouveau
@@ -42,7 +48,6 @@ echo "Auteur des envois : $GIT_AUTHOR_NAME <$GIT_AUTHOR_EMAIL>"
 g(){ git -c core.autocrlf=false -c core.safecrlf=false -c commit.gpgsign=false -c advice.detachedHead=false "$@"; }
 adresse(){ if [ -n "$HOTE" ]; then echo "$HOTE/$1.git"; else echo "https://${1%%/*}@github.com/$1.git"; fi; }
 
-tmp=$(mktemp -d) || exit 1; trap 'rm -rf "$tmp"' EXIT
 prend(){ # dépôt, dossier : récupère la dernière version, ou prépare un dépôt vide
   t=$(g ls-remote --heads "$(adresse "$1")" main) || stop "accès refusé à $1." "Une fenêtre GitHub a pu s'ouvrir : connecte-toi avec le compte $moi, pas avec un compte professionnel, puis relance."
   if [ -n "$t" ]; then g clone -q --depth 1 --branch main "$(adresse "$1")" "$tmp/$2" || stop "impossible de lire $1."
@@ -57,15 +62,15 @@ prend "$pub" depot
 # 4. ne jamais remplacer une version par une plus ancienne
 if [ -f "$tmp/depot/docs/maj.js" ]; then
   la=$(version "$tmp/depot")
-  if [ -n "$la" ] && [ "$la" != "$ver" ] && [ "$(printf '%s\n%s\n' "$la" "$ver" | sort -t. -k1,1n -k2,2n -k3,3n | tail -n 1)" = "$la" ]; then stop "la version en ligne ($la) est plus récente que celle-ci ($ver)." "Utilise le dernier fichier zip."; fi
+  if [ -n "$la" ] && [ "$la" != "$ver" ] && [ "$(printf '%s\n%s\n' "$la" "$ver" | sort -t. -k1,1n -k2,2n -k3,3n | tail -n 1)" = "$la" ]; then stop "la version en ligne ($la) est plus récente que celle-ci ($ver)." "Demande à Claude de déposer la dernière."; fi
 fi
 
 # l'adresse du site suit le nom du dépôt
 SITE=${TRACE_SITE:-https://$(printf %s "$moi" | tr A-Z a-z).github.io/${pub#*/}/}
 # docs, source et .github sont remplacés en entier ; l'ancienne partie APK est retirée ; le reste du dépôt ne bouge pas
 g -C "$tmp/depot" rm -rqf --ignore-unmatch .github trace.apk version.json || exit 1
-for d in docs source .github; do [ -d "$ici/depot/$d" ] || continue; rm -rf "$tmp/depot/$d" && cp -R "$ici/depot/$d" "$tmp/depot/$d" && g -C "$tmp/depot" add -A -f "$d" || exit 1; done
-for f in README.md .gitattributes .gitignore; do sed "s#{SITE}#$SITE#g" "$ici/depot/$f" > "$tmp/depot/$f" && g -C "$tmp/depot" add -f "$f" || exit 1; done
+for d in docs source .github; do [ -d "$D/$d" ] || continue; rm -rf "$tmp/depot/$d" && cp -R "$D/$d" "$tmp/depot/$d" && g -C "$tmp/depot" add -A -f "$d" || exit 1; done
+for f in README.md .gitattributes .gitignore; do sed "s#{SITE}#$SITE#g" "$D/$f" > "$tmp/depot/$f" && g -C "$tmp/depot" add -f "$f" || exit 1; done
 envoie "$pub" depot
 
 # 5. le site (GitHub Pages) : à activer une seule fois, à la main
@@ -76,7 +81,7 @@ if [ "$pages" = 0 ] && [ "$(printf '%s' "$r" | tail -n 1)" != 200 ]; then
   echo "1. Ouvre https://github.com/$pub/settings/pages"
   echo "2. Sous « Branch », choisis main, puis le dossier /docs, et clique sur Save."
   echo "3. Attends deux minutes, puis ouvre $SITE sur ton téléphone."; exit 0; fi
-veut=$(sed -n "s/^const V='\([^']*\)'.*/\1/p" "$ici/depot/docs/sw.js")
+veut=$(sed -n "s/^const V='\([^']*\)'.*/\1/p" "$D/docs/sw.js")
 echo "GitHub met le site à jour, une minute en général..."
 n=0; until printf %s "$r" | grep -qF "'$veut'"; do n=$((n+1)); if [ $n -gt 24 ]; then
   echo "Le site montre encore l'ancienne version. L'envoi a bien marché : regarde ce que dit https://github.com/$pub/actions"; exit 1; fi; sleep "${TRACE_PAUSE:-10}"; r=$(site); done

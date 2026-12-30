@@ -5,7 +5,7 @@ chcp 65001 >nul
 title Trace : envoi sur GitHub
 set "TRACE_DIR=%~dp0"
 if not exist "%~dp0publier.sh" (
-  echo Decompresse d'abord le fichier zip : clic droit, Extraire tout. Puis relance PUBLIER.bat.
+  echo Il manque publier.sh a cote de PUBLIER.bat.
   goto fin
 )
 where git >nul 2>nul

@@ -1,8 +1,8 @@
 Envoyer une version de Tracé sur GitHub
-1. Décompresse le zip (clic droit, Extraire tout).
-2. Double-clique sur PUBLIER.bat. Une fenêtre GitHub peut s'ouvrir : connecte-toi avec ton compte personnel.
-3. La fenêtre donne l'adresse à partager, pour iPhone et Android.
+Claude dépose chaque nouvelle version dans ce dossier.
+1. Double-clique sur PUBLIER.bat. Une fenêtre GitHub peut s'ouvrir : connecte-toi avec ton compte personnel.
+2. La fenêtre donne l'adresse à partager, pour iPhone et Android.
 
 Si tu renommes le dépôt, le script trouve le nouveau nom tout seul. Ne crée pas ensuite un autre dépôt avec l'ancien nom : GitHub ne ferait plus le lien.
-Le dossier depot est ce qui part sur GitHub, visible par tous : docs (le site) et source (le code et les fiches).
+Le fichier version.tar.gz contient ce qui part sur GitHub, visible par tous : docs (le site) et source (le code et les fiches). S'il est incomplet, rien n'est envoyé.
 Le script utilise le git déjà installé, sans changer ses réglages. Les envois sont signés avec ton pseudo GitHub et l'adresse anonyme de GitHub, jamais avec l'e-mail réglé sur le PC.
