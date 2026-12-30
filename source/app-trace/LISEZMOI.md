@@ -17,6 +17,7 @@
 Le français écrit dans le code est la source : `$t('texte français', valeurs)` (`www/langue.js`) cherche la traduction dans `langue-en.js`, `langue-es.js` ou `langue-de.js`. Ces trois fichiers sont générés, ne pas les modifier à la main.
 - Ajouter ou changer un texte : l'écrire en français dans le code (avec `$t` hors de moves.js), puis lancer `node outils/langues.js`. Il liste les textes sans traduction et ceux en trop. Compléter `outils/langues/textes.json` (une ligne par texte : français, anglais, espagnol, allemand) et relancer jusqu'à zéro.
 - `{0}` : valeur ; `{1|singulier|pluriel}` : accord ; `[g]` et `[d]` : gauche et droite, échangés en vue miroir. Garder les mêmes dans chaque langue.
+- Depuis la v0.39, les textes de `moves.js` et `figures.js` ont été relus à la main : les scripts `outils/figures-*.py` et `mouvements-*.py` contiennent encore les anciens, ne pas les relancer sans reprendre les textes. Écrire pour un débutant : phrase complète et verbe courant (« Atterris en douceur », pas « Reçois-toi » ; « Arrête la rotation », pas « Bloque »).
 - Un texte absent s'affiche en français. Les noms des tests français (lames) et le rapport envoyé au formulaire restent en français.
 
 ## Contrôle des jambes

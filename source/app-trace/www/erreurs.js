@@ -19,7 +19,7 @@ const croise=[
   [0,1.4,2,'pied d',{d:{t:-32,f:-8}},{z:.6}],
   [0,.5,3,'tete',{nez:48,b:8}]];
 const trois=[
-  [$t('Bloque la hanche et les épaules dès que tu es en arrière.'),3,4,'bassin',{tour:['g',-190]}],
+  [$t('Arrête la hanche et les épaules dès que tu es en arrière.'),3,4,'bassin',{tour:['g',-190]}],
   [$t('Tiens la sortie sur un seul pied avant de poser l\'autre.'),3.1,4,'pied d',{d:{on:1}},{z:.75}],
   [0,3,4,'genou g',{h:12},{v:'cote'}],
   [$t('Garde le pied libre près de l\'autre et ramène-le en douceur.'),2.7,3.6,'pied d',{d:{f:-30,y:16},b:12},{v:'cote'}]];
@@ -268,7 +268,7 @@ return{
 'pa-retournement-deux-pieds':[
   [$t('Avance le pied [d] avant de tourner.'),.6,2.4,'pied d',{d:{f:-22},g:{f:12}},{v:'cote',z:.75}],
   [0,1.2,3,'genoux',{h:15,b:-6},{v:'cote'}],
-  [$t('Bloque le buste dès que tu pars en arrière.'),2.8,4,'epaules',{tour:['g',-150]}],
+  [$t('Arrête le buste dès que tu pars en arrière.'),2.8,4,'epaules',{tour:['g',-150]}],
   [$t('Allège seulement les talons.'),2,2.9,'pieds',{g:{t:-40},d:{t:-40},h:6},{z:.7}]],
 'pa-saut-demi-tour':[
   [0,1.5,2.4,'pieds',{r:-80,g:{h:-80},d:{h:-80},e:-60}],
@@ -320,7 +320,7 @@ return{
 'pa-saut-de-trois':[
   [$t('Pose le même pied que celui de l\'appel.'),2.5,3.8,'pied d',{d:{on:1,f:52,l:-10},g:{y:16,f:-44}},{v:'face'}],
   [$t('Saute d\'abord, et tourne ensuite en l\'air.'),1.3,2.2,'pied g',{r:-90,e:-60,g:{h:-90}}],
-  [$t('Bloque les épaules à l\'opposé de la rotation.'),2.9,5,'epaules',{tour:['g',-190]}]],
+  [$t('Arrête les épaules à l\'opposé de la rotation.'),2.9,5,'epaules',{tour:['g',-190]}]],
 'pa-pirouette-dehors-arriere':[
   [$t('Reste sur l\'avant arrondi de la lame, côté petit orteil.'),2.4,3.9,'pied d',{d:{t:16,r:-26},p:7},{z:.65}],
   [$t('Fais un demi-cercle complet avant le trois.')],
@@ -527,7 +527,7 @@ return{
 'pa-trois-dedans-avant':[
   [$t('Tourne les épaules vers le centre, et seulement ensuite le pied.'),1.4,2.5,'epaules',{e:62}],
   [$t('Garde la jambe libre près de l\'autre pendant le demi-tour.'),2,3.2,'pied g',{g:{l:-34,y:14}}],
-  [$t('Bloque les épaules dès que tu pars en arrière.'),3,4,'epaules',{tour:['d',-190]}],[0]],
+  [$t('Arrête les épaules dès que tu pars en arrière.'),3,4,'epaules',{tour:['d',-190]}],[0]],
 'pa-pirouette-un-pied':[
   [0,2.7,3.9,'pied g',{va:[70,-45],p:6}],
   [0,2.7,3.8,'pied g',{g:{t:-24},f:5},{v:'cote',z:.65}],
@@ -541,7 +541,7 @@ return{
 'pa-saut-de-valse':[
   [$t('Monte le genou libre et pousse vers le haut.'),1.8,3,'bassin',{saut:.25,b:14}],
   [$t('Fais passer la jambe tout droit devant toi.'),1.4,2.2,'pied d',{d:{l:36,f:-10}}],
-  [$t('Reçois-toi genou plié, et descends encore après le contact.'),2.95,4,'genou d',{h:15,d:{r:-16}},{v:'cote'}],
+  [$t('Atterris genou plié, et descends encore après le contact.'),2.95,4,'genou d',{h:15,d:{r:-16}},{v:'cote'}],
   [$t('Monte plus haut et ramène-toi au-dessus du pied [d] pour finir la rotation.'),2.9,3.8,'pied g',{g:{on:1,f:26,l:-4},tour:['d',35]},{v:'cote'}]],
 'pa-boucle-pique':[
   [$t('Décolle encore de dos, talon en premier.'),2.3,3,'bassin',{r:-75,e:-80}],
