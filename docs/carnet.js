@@ -1,7 +1,7 @@
 /* CARNET D'ENTRAÎNEMENT. Tout reste dans le téléphone (localStorage `trace-carnet`).
    Deux carnets séparés : `d` donne la discipline de la séance, et il y a un brouillon par discipline (version 3).
    Une séance : {id, d:'freestyle' | 'artistique', date:'AAAA-MM-JJ', duree (minutes, 0 si non notée), note, moves:[{m:id du mouvement, r:0 bloqué | 1 ça vient | 2 réussi, e:étape qui bloque ou null, c:0 | 1 côté, null = les deux}]} */
-window.Carnet=({nomNiv,manque,T,DISC,liste,mem,garde,dit,app,etats,apresRestaure})=>{
+window.Carnet=({nomNiv,manque,T,DISC,liste,mem,garde,dit,app,etats,apresRestaure,parcours})=>{
 const CLE='trace-carnet',$=s=>app.querySelector(s),R=[$t('Bloqué'),$t('Ça vient'),$t('Réussi')],DUREES=[30,45,60,90,120];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),mv=id=>T.find(m=>m.id===id);
 const jour=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,0)}-${String(d.getDate()).padStart(2,0)}`;
@@ -36,25 +36,29 @@ const idees=()=>{const l=[];for(const m of liste()){const h=histo(m.id),x=h[0],e
   l.sort((a,b)=>a.p-b.p||(a.p===4?a.niv-b.niv:a.x.date.localeCompare(b.x.date)));
   const anciens=l.filter(i=>i.p<4),neufs=l.filter(i=>i.p===4);return anciens.length?[...anciens.slice(0,3),...neufs.slice(0,1)].slice(0,3):neufs.slice(0,3)};
 
-/* la barre du haut, la même sur les trois onglets : elle reste visible quand on défile */
+/* la barre du haut, la même sur les deux onglets : elle reste visible quand on défile */
 const ROUE='<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="'+(()=>{let d='';for(let i=0;i<8;i++)for(const[a,r]of[[-13,7.3],[-8,9.9],[8,9.9],[13,7.3]]){const t=(i*45+a)*Math.PI/180;d+=(d?'L':'M')+(12+r*Math.sin(t)).toFixed(2)+' '+(12-r*Math.cos(t)).toFixed(2)}return d+'Z'})()+'"/><circle cx="12" cy="12" r="3.1"/></g></svg>';
-const roue=`<a class="roue" href="#reglages" aria-label="${$t('Réglages')}">${ROUE}</a>`;
-const onglets=o=>`<div class="barre"><nav class="seg three onglets" aria-label="${$t('Parties de l\'app')}">${[['accueil',$t('Mouvements')],['parcours',$t('Parcours')],['carnet',$t('Entraînement')]].map(([h,t],i)=>`<a href="#${h}"${[0,2,1][o]===i?' aria-current="page"':''}>${t}</a>`).join('')}</nav>${roue}</div>`;
+/* un point sur la roue quand plusieurs séances n'ont pas encore de copie */
+const rappel=()=>aCopier()>=5,roue=()=>`<a class="roue" href="#reglages" aria-label="${rappel()?$t('Réglages, sauvegarde conseillée'):$t('Réglages')}">${ROUE}${rappel()?'<i class="point"></i>':''}</a>`;
+const onglets=o=>`<div class="barre"><nav class="seg onglets" aria-label="${$t('Parties de l\'app')}">${[['accueil',$t('Mouvements')],['carnet',$t('Entraînement')]].map(([h,t],i)=>`<a href="#${h}"${o===i?' aria-current="page"':''}>${t}</a>`).join('')}</nav>${roue()}</div>`;
 const barres=h=>`<span class="traces" role="img" aria-label="${$t('Dernières séances, de la plus ancienne à la plus récente : {0}',h.slice(0,8).reverse().map(x=>Langue.bas(R[x.r])).join(', '))}">${h.slice(0,8).reverse().map(x=>`<i class="r${x.r}"></i>`).join('')}</span>`;
 const bilan=()=>{const L=ici(),m=jour().slice(0,7),l=L.filter(s=>s.date.startsWith(m)),n=l.reduce((a,s)=>a+s.duree,0);
   if(!l.length)return L.length?`${$t('Aucune séance ce mois-ci. Dernière séance : {0}.',ilya(L[0].date))}`:'';
   return `${$t('{0} séance{1} ce mois-ci{2}.',l.length,Langue.s(l.length),n?`${$t(', {0} de patinage',temps(n))}`:'')}`};
+/* les premiers éléments, puis le reste replié */
+const replie=(l,n,balise,plus)=>l.length<=n+1?`<ul class="${balise}">${l.join('')}</ul>`:`<ul class="${balise}">${l.slice(0,n).join('')}</ul><details><summary>${plus(l.length-n)}</summary><ul class="${balise}">${l.slice(n).join('')}</ul></details>`;
 const page=()=>{
-  const L=ici(),faits=liste().map(m=>[m,histo(m.id)]).filter(x=>x[1].length).sort((a,b)=>b[1][0].date.localeCompare(a[1][0].date)),id=idees();
-  app.className='fiche carnet';
-  app.innerHTML=`${onglets(1)}<div class="pad"><h1>${$t('Entraînement')}</h1><p class="r">${$t('Ton carnet de {0}. {1}',long(),bilan()||$t('Note chaque séance : ce que tu as travaillé et ce qui bloque. L\'app te dira quoi reprendre la fois suivante.'))}</p>
-  <p id="avis" role="status">${esc(avis)}</p>${stock?'':$t('<p class="doute">Le stockage est bloqué ici : tes séances seront perdues en fermant. Utilise l’application installée.</p>')}
+  const L=ici(),faits=liste().map(m=>[m,histo(m.id)]).filter(x=>x[1].length).sort((a,b)=>b[1][0].date.localeCompare(a[1][0].date)),id=idees(),P=parcours();
+  app.className='fiche carnet parcours';
+  app.innerHTML=`${onglets(1)}<div class="pad"><h1>${$t('Entraînement')}</h1><p class="r">${bilan()||$t('Note chaque séance : ce que tu as travaillé et ce qui bloque. L\'app te dira quoi reprendre la fois suivante.')}</p>
+  ${stock?'':$t('<p class="doute">Le stockage est bloqué ici : tes séances seront perdues en fermant. Utilise l’application installée.</p>')}
+  ${P.semaine()}<p id="avis" role="status">${esc(avis)}</p>
   <a class="main" href="#seance">${br[mem.disc]?$t('Reprendre la séance en cours'):$t('Noter une séance')}</a>
-  ${aCopier()>=5?`<p class="rappel">${$t('{0} séances ne sont que sur ce téléphone.',aCopier())} <a href="#sauvegarde">${$t('Enregistre une copie')}</a></p>`:''}
   ${id.length?`<section><h2>${$t('À travailler')}</h2><ul class="idees">${id.map(i=>`<li><h3>${i.m.nom}</h3><p>${i.t}</p>${i.acquis?`<button data-acquis="${i.m.id}">${$t('Marquer comme acquis')}</button>`:`<a href="#${i.m.id}${i.x&&i.x.r<2&&i.x.e!==null?`${$t('-etapes-{0}">Revoir cette étape',i.x.e+1)}`:$t('">Ouvrir la fiche')}</a>`}</li>`).join('')}</ul></section>`:''}
-  ${faits.length?`<section><h2>${$t('Progression')}</h2><ul class="prog">${faits.map(([m,h])=>`<li><a href="#${m.id}"><span><b>${m.nom}</b><small>${$t('{0} séance{1}, {2} {3}',h.length,Langue.s(h.length),Langue.bas(R[h[0].r]),ilya(h[0].date))}</small></span>${barres(h)}</a></li>`).join('')}</ul><p class="leg"><span class="traces"><i class="r0"></i></span> ${$t('Bloqué')} <span class="traces"><i class="r1"></i></span> ${$t('Ça vient')} <span class="traces"><i class="r2"></i></span> ${$t('Réussi')}</p></section>`:''}
-  ${L.length?`<section><h2>${$t('Séances')}</h2><ul class="hist">${L.map(s=>`<li><a href="#seance-${s.id}"><b>${lisible(s.date)}</b>${s.duree?`<span>${temps(s.duree)}</span>`:''}<small>${s.moves.map(x=>`${mv(x.m).nom} (${Langue.bas(R[x.r])})`).join(', ')||$t('Aucun mouvement noté')}</small>${s.note?`<em>${esc(s.note)}</em>`:''}</a></li>`).join('')}</ul></section>`:''}
-  <section><h2>${$t('Sauvegarde')}</h2><p>${etatCopie()}</p><a class="main second" href="#sauvegarde">${$t('Sauvegarder ou restaurer')}</a></section></div>`;
+  ${P.objectif()}
+  ${faits.length?`<section><h2>${$t('Progression')}</h2><p class="leg"><span class="traces"><i class="r0"></i></span> ${$t('Bloqué')} <span class="traces"><i class="r1"></i></span> ${$t('Ça vient')} <span class="traces"><i class="r2"></i></span> ${$t('Réussi')}</p>${replie(faits.map(([m,h])=>`<li><a href="#${m.id}"><span><b>${m.nom}</b><small>${$t('{0} séance{1}, {2} {3}',h.length,Langue.s(h.length),Langue.bas(R[h[0].r]),ilya(h[0].date))}</small></span>${barres(h)}</a></li>`),4,'prog',n=>$t('Voir les {0} autres mouvements',n))}</section>`:''}
+  ${L.length?`<section><h2>${$t('Séances')}</h2>${replie(L.map(s=>`<li><a href="#seance-${s.id}"><b>${lisible(s.date)}</b>${s.duree?`<span>${temps(s.duree)}</span>`:''}<small>${s.moves.map(x=>`${mv(x.m).nom} (${Langue.bas(R[x.r])})`).join(', ')||$t('Aucun mouvement noté')}</small>${s.note?`<em>${esc(s.note)}</em>`:''}</a></li>`),3,'hist',n=>$t('Voir les {0} séances plus anciennes',n))}</section>`:''}</div>`;
+  P.branche(page);
   avis='';
   app.querySelectorAll('[data-acquis]').forEach(b=>b.onclick=()=>{mem.etat[b.dataset.acquis]=2;garde();avis=`${$t('{0} est marqué comme acquis.',mv(b.dataset.acquis).nom)}`;page()})};
 const dis=t=>{const a=$('#avis');if(a){a.textContent=t;a.scrollIntoView({block:'center'})}};
@@ -89,7 +93,7 @@ const restaure=j=>{const la=new Set(L.map(s=>s.id)),neuf=j.seances.filter(s=>!la
   if(!mem.disc)mem.disc=DISC[j.disc]?j.disc:(neuf[0]||{d:'freestyle'}).d;garde();
   const ok=ecrit();apresRestaure();sauvegarde();dis(!ok?$t('Le stockage est plein ou bloqué : la copie n\'a pas pu être restaurée.'):neuf.length?`${$t('{0} séance{1} ajoutée{1} à ton carnet. Le reste est à jour.',neuf.length,Langue.s(neuf.length))}`:$t('Toutes ces séances étaient déjà là. Le reste est à jour.'))};
 const sauvegarde=()=>{app.className='fiche carnet';
-  app.innerHTML=`<nav class="top">${Retour(0,'carnet')}</nav><div class="pad"><h1>${$t('Sauvegarde')}</h1><p class="r">${etatCopie()}</p><p id="avis" role="status"></p>
+  app.innerHTML=`<nav class="top">${Retour(0,'accueil')}</nav><div class="pad"><h1>${$t('Sauvegarde')}</h1><p class="r">${etatCopie()}</p><p id="avis" role="status"></p>
   <button class="main" id="sauve">${$t('Enregistrer une copie')}</button>
   <p class="petit">${$t('La copie contient {0}, avec tes objectifs, tes réglages et ton personnage, pour les deux disciplines. Tes vidéos n\'y sont pas. Range le fichier hors du téléphone, dans ton Drive ou par mail, pour le retrouver s\'il est perdu.',(c=>c===pl(0,'{0} séance{1}')?$t('tes séances'):c)(compte(contenu())))}</p>
   <section><h2>${$t('Restaurer')}</h2><p>${$t('Après un changement de téléphone ou une réinstallation, choisis le fichier de ta copie.')}</p><label class="ajout" for="cfile">${$t('Choisir une copie')}<input id="cfile" type="file" accept="application/json,.json"></label><div id="apercu"></div></section></div>`;
@@ -137,5 +141,5 @@ const route=(h,ouvre)=>{const v=/^seance-avec-(.+)$/.exec(h),q=/^seance-(\d+)$/.
 const ajoute=(id,r,c)=>{const S=br[mem.disc]=br[mem.disc]||vide(),x=S.moves.find(y=>y.m===id);if(x){x.r=r;if(r===2)x.e=null;if(x.c!==null&&x.c!==c)x.c=null}else S.moves.push({m:id,r,e:null,c});if(!mem.etat[id]){mem.etat[id]=1;garde()}return ecrit()};
 /* séances de la semaine, du lundi au dimanche, et semaines de suite où l'objectif est atteint */
 const semaine=()=>{const lundi=k=>{const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7+7*k);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,0)+'-'+String(d.getDate()).padStart(2,0)},n=k=>{const a=lundi(k),b=lundi(k+1);return ici().filter(s=>s.date>=a&&s.date<b).length},but=mem.semaine||0;let serie=0;if(but)for(let k=n(0)>=but?0:-1;k>-200&&n(k)>=but;k--)serie++;return{n:n(0),serie}};
-return{route,onglets,roue,surFiche,ajoute,semaine,sauvegarde,etatCopie};
+return{route,onglets,roue,rappel,surFiche,ajoute,semaine,sauvegarde,etatCopie};
 };

@@ -33,7 +33,7 @@ const construit=l=>{const parts=[],liens=[];let t=0,P={x:0,z:0,r:0},av=null;
 const tous=()=>{mem.ench=mem.ench||{};return mem.ench[mem.disc]=mem.ench[mem.disc]||[]};
 const resume=e=>e.l.map(([id])=>mv(id)&&mv(id).nom).filter(Boolean).join(', ')||$t('Vide');
 const page=()=>{const l=tous(),D=DISC[mem.disc];app.className='fiche';
-  app.innerHTML=`<nav class="top"><a href="#parcours">${$t('‹ Parcours')}</a></nav><div class="pad"><h1>${$t('Enchaînements')}</h1><p class="r">${$t('Assemble jusqu\'à {0} mouvements. Le personnage les fait à la suite et l\'app te dit où il faudra te retourner.',MAX)}</p><button class="main" id="neuf">${$t('Créer un enchaînement')}</button>
+  app.innerHTML=`<nav class="top"><a href="#accueil">${$t('‹ Mouvements')}</a></nav><div class="pad"><h1>${$t('Enchaînements')}</h1><p class="r">${$t('Assemble jusqu\'à {0} mouvements. Le personnage les fait à la suite et l\'app te dit où il faudra te retourner.',MAX)}</p><button class="main" id="neuf">${$t('Créer un enchaînement')}</button>
   ${l.length?`<ul class="prog ench">${l.map(e=>`<li><a href="#enchainement-${e.id}"><span><b>${esc(e.nom)}</b><small>${resume(e)}</small></span></a></li>`).join('')}</ul>`:''}</div>`;
   $('#neuf').onclick=()=>{const e={id:Date.now(),nom:`${$t('Enchaînement {0}',l.length+1)}`,l:[]};l.push(e);garde();location.hash='enchainement-'+e.id}};
 const editeur=id=>{let E=null;for(const d in mem.ench||{}){const e=mem.ench[d].find(e=>e.id===id);if(e)E=e}if(!E){location.replace('#enchainements');return null}

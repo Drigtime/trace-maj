@@ -17,8 +17,10 @@ Also in English. También en español. Auch auf Deutsch.
 
 L'app se met à jour toute seule quand elle a du réseau. Tes séances restent sur ton téléphone. Elle prend la langue du téléphone ; on la change dans Réglages, Langue.
 
-## Nouveautés de la version 0.41
-- Écran de choix de discipline allégé : la langue et la restauration d'une copie se trouvent dans Réglages, par la roue dentée
+## Nouveautés de la version 0.42
+- Parcours et Entraînement réunis dans un seul onglet : ta semaine, tes séances, ce qu'il faut travailler et ton objectif
+- Les enchaînements s'ouvrent depuis la liste des mouvements
+- La sauvegarde se trouve seulement dans Réglages
 
 ## Code
 Le site est dans `docs/`, le code et les fiches dans `source/` (commencer par `source/app-trace/LISEZMOI.md`). Certains outils lisent aussi la liste des mouvements de [Freestylepedia](https://github.com/Ghundi/freestylepedia) (GPL-3.0), qui n'est pas copiée ici.
