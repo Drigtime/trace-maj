@@ -1,8 +1,8 @@
 /* APPLICATION WEB (PWA) : installation sur l'écran d'accueil, iPhone et Android, et passage à la version suivante.
-   Rien ici ne sert dans l'APK (window.Telephone) ni dans une page encadrée. sw.js garde l'app hors connexion. */
+   Rien ici ne sert dans une page encadrée. sw.js garde l'app hors connexion. */
 window.Installer=(()=>{
 const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||/Macintosh/.test(ua)&&navigator.maxTouchPoints>1,android=/Android/.test(ua);
-const actif=()=>!window.Telephone&&window.self===window.top&&'serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost');
+const actif=()=>window.self===window.top&&'serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost');
 const installee=()=>navigator.standalone===true||matchMedia('(display-mode:standalone)').matches;
 /* page ouverte depuis Instagram, Messenger, etc. : l'installation n'y est pas proposée */
 const encastre=()=>ios?!/Safari\//.test(ua)&&!installee():/; wv\)|FBAN|FBAV|Instagram/.test(ua);

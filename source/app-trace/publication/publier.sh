@@ -1,10 +1,10 @@
 #!/bin/sh
-# Envoie depot/ dans le dépôt public : site, code et APK. Lancé par PUBLIER.bat, avec le shell fourni par git.
+# Envoie depot/ dans le dépôt public : site et code. Lancé par PUBLIER.bat, avec le shell fourni par git.
 # Aucun réglage git du PC n'est modifié : tout passe par des variables qui disparaissent à la fin.
 PATH=/usr/bin:/bin:/mingw64/bin:$PATH; export PATH   # sous Windows, find et sort de Windows ne sont pas les bons
 unset GIT_DIR GIT_WORK_TREE
 ici=$(cd "${TRACE_DIR:-$(dirname "$0")}" && pwd) || exit 1
-API=${TRACE_API:-https://api.github.com}; HOTE=${TRACE_HOTE:-}; WEB=${TRACE_WEB:-https://github.com}
+API=${TRACE_API:-https://api.github.com}; HOTE=${TRACE_HOTE:-}; 
 stop(){ echo; echo "ARRÊT : $1"; [ -n "$2" ] && echo "$2"; exit 1; }
 lit(){ sed -n "s/^$1=//p" "$ici/depots.txt" | tr -d ' \r' | head -n 1; }
 # accepte https://github.com/moi/depot, git@github.com:moi/depot.git ou moi/depot
@@ -13,18 +13,25 @@ valide(){ printf %s "$1" | grep -Eq '^[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9._-]+$'
 
 pub=$(court "$(lit PUBLIC)")
 valide "$pub" || stop "l'adresse du dépôt public manque dans depots.txt."
-ver=$(sed -n 's/.*"version" *: *"\([0-9.]*\)".*/\1/p' "$ici/depot/version.json")
+version(){ sed -n "s/^const VERSION='\([0-9.]*\)'.*/\1/p" "$1/docs/maj.js"; }
+ver=$(version "$ici/depot")
 [ -n "$ver" ] || stop "le numéro de version est illisible."
-moi=${pub%%/*}
-echo "Tracé $ver"; echo "Dépôt : $pub (public : site, code et APK)"; echo
+echo "Tracé $ver"; echo
 
 # 1. rien de secret dans ce qui part
 [ -z "$(find "$ici/depot" \( -iname '*.jks' -o -iname '*.keystore' -o -iname '*.mdp' \) -print)" ] || stop "une clé de signature se trouve dans le dossier." "Rien n'a été envoyé."
 if grep -rqIE 'google\.com/spreadsheets/(u/[0-9]+/)?d/' "$ici/depot"; then stop "un lien vers un tableau Google se trouve dans le dossier." "Rien n'a été envoyé."; fi
 
 # 2. le dépôt doit exister et être public, sinon ni site ni mises à jour
-code(){ curl -s -o /dev/null -m 20 -A trace -w '%{http_code}' "$API/repos/$1"; }
-c=$(code "$pub"); case $c in 200) ;; 404) stop "le dépôt public $pub est introuvable, ou il est privé." "Crée-le sur https://github.com/new, en « Public ».";; *) stop "GitHub ne répond pas (code $c)." "Vérifie la connexion, puis réessaie dans une heure.";; esac
+# un dépôt renommé répond encore à son ancien nom : GitHub donne alors le nouveau
+r=$(curl -sL -m 20 -A trace -w '\n%{http_code}' "$API/repos/$pub"); c=$(printf '%s' "$r" | tail -n 1)
+case $c in 200) ;; 404) stop "le dépôt public $pub est introuvable, ou il est privé." "Vérifie son nom sur https://github.com/${pub%%/*}?tab=repositories, puis corrige depots.txt.";; *) stop "GitHub ne répond pas (code $c)." "Vérifie la connexion, puis réessaie dans une heure.";; esac
+nom=$(printf '%s' "$r" | grep -o '"full_name": *"[^"]*"' | head -n 1 | sed 's/.*"\([^"]*\)"$/\1/')
+valide "$nom" && pub=$nom
+moi=${pub%%/*}; echo "Dépôt : $pub (public)"
+pages=$(printf '%s' "$r" | grep -c '"has_pages": *true')
+vieux=$(lit ANCIEN)
+if [ -n "$vieux" ] && [ "${pub#*/}" = "$vieux" ]; then stop "le dépôt s'appelle encore $vieux." "Renomme-le d'abord : https://github.com/$pub/settings, champ « Repository name », bouton Rename. Puis relance PUBLIER.bat, il trouvera le nouveau nom tout seul."; fi
 
 # 3. identité propre à ces envois : pseudo GitHub et adresse anonyme de GitHub
 id=$(curl -s -m 20 -A trace "$API/users/$moi" | grep -o '"id": *[0-9]*' | head -n 1 | tr -dc 0-9)
@@ -48,29 +55,23 @@ envoie(){ # dépôt, dossier
 prend "$pub" depot
 
 # 4. ne jamais remplacer une version par une plus ancienne
-if [ -f "$tmp/depot/version.json" ]; then
-  la=$(sed -n 's/.*"version" *: *"\([0-9.]*\)".*/\1/p' "$tmp/depot/version.json")
+if [ -f "$tmp/depot/docs/maj.js" ]; then
+  la=$(version "$tmp/depot")
   if [ -n "$la" ] && [ "$la" != "$ver" ] && [ "$(printf '%s\n%s\n' "$la" "$ver" | sort -t. -k1,1n -k2,2n -k3,3n | tail -n 1)" = "$la" ]; then stop "la version en ligne ($la) est plus récente que celle-ci ($ver)." "Utilise le dernier fichier zip."; fi
 fi
 
-# docs et source sont remplacés en entier ; le reste du dépôt ne bouge pas
-for d in docs source; do rm -rf "$tmp/depot/$d" && cp -R "$ici/depot/$d" "$tmp/depot/$d" && g -C "$tmp/depot" add -A -f "$d" || exit 1; done
-mkdir -p "$tmp/depot/.github/workflows"
-for f in README.md version.json trace.apk .gitattributes .gitignore .github/workflows/release.yml; do cp "$ici/depot/$f" "$tmp/depot/$f" && g -C "$tmp/depot" add -f "$f" || exit 1; done
+# l'adresse du site suit le nom du dépôt
+SITE=${TRACE_SITE:-https://$(printf %s "$moi" | tr A-Z a-z).github.io/${pub#*/}/}
+# docs, source et .github sont remplacés en entier ; l'ancienne partie APK est retirée ; le reste du dépôt ne bouge pas
+g -C "$tmp/depot" rm -rqf --ignore-unmatch .github trace.apk version.json || exit 1
+for d in docs source .github; do [ -d "$ici/depot/$d" ] || continue; rm -rf "$tmp/depot/$d" && cp -R "$ici/depot/$d" "$tmp/depot/$d" && g -C "$tmp/depot" add -A -f "$d" || exit 1; done
+for f in README.md .gitattributes .gitignore; do sed "s#{SITE}#$SITE#g" "$ici/depot/$f" > "$tmp/depot/$f" && g -C "$tmp/depot" add -f "$f" || exit 1; done
 envoie "$pub" depot
 
-# 5. GitHub crée la release tout seul (release.yml) : on attend qu'elle soit téléchargeable
-la(){ [ "$(curl -sIL -o /dev/null -m 20 -A trace -w '%{http_code}' "$WEB/$pub/releases/download/v$ver/trace.apk")" = 200 ]; }
-echo; echo "GitHub prépare la release $ver, moins d'une minute en général..."
-n=0; until la; do n=$((n+1)); if [ $n -gt 24 ]; then
-  echo "La release n'est pas encore là. L'envoi a bien marché : regarde ce que dit https://github.com/$pub/actions"; exit 1; fi; sleep "${TRACE_PAUSE:-10}"; done
-echo "Release prête : https://github.com/$pub/releases/latest"
-
-# 6. le site (GitHub Pages) : à activer une seule fois, à la main
-SITE=${TRACE_SITE:-https://$(printf %s "$moi" | tr A-Z a-z).github.io/${pub#*/}/}
+# 5. le site (GitHub Pages) : à activer une seule fois, à la main
 site(){ curl -s -m 20 -A trace -w '\n%{http_code}' "${SITE}sw.js"; }
 r=$(site); echo
-if [ "$(printf '%s' "$r" | tail -n 1)" != 200 ]; then
+if [ "$pages" = 0 ] && [ "$(printf '%s' "$r" | tail -n 1)" != 200 ]; then
   echo "Dernière chose, à faire une seule fois : activer le site."
   echo "1. Ouvre https://github.com/$pub/settings/pages"
   echo "2. Sous « Branch », choisis main, puis le dossier /docs, et clique sur Save."

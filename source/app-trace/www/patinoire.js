@@ -1,15 +1,13 @@
 /* Mode patinoire : gros boutons, écran allumé, consignes lues à voix haute. Et la voix, partagée avec les autres écrans. */
 window.Voix=(()=>{
 let fin=null,garde=null,n=0;
-const tel=()=>window.Telephone&&window.Telephone.parle?window.Telephone:null;
-window.voixFinie=k=>{if(+k===n&&fin){const f=fin;fin=null;f()}};
-const stop=()=>{n++;fin=null;garde=null;if(tel())tel().tais();else if(window.speechSynthesis)speechSynthesis.cancel()};
+const finie=k=>{if(k===n&&fin){const f=fin;fin=null;f()}};
+const stop=()=>{n++;fin=null;garde=null;if(window.speechSynthesis)speechSynthesis.cancel()};
 /* dit un texte, puis appelle `apres`. Renvoie false si l'appareil n'a pas de voix. */
 const dis=(texte,vitesse,apres)=>{stop();fin=apres||null;const k=n,t=texte.replace(/[‹›«»]/g,'').replace(/\u00a0/g,' ');
-  if(tel())return tel().parle(t,vitesse,String(k));
   if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return false;
   const u=garde=new SpeechSynthesisUtterance(t),v=speechSynthesis.getVoices().filter(v=>/^fr/i.test(v.lang));
-  u.lang='fr-FR';u.rate=vitesse;if(v.length)u.voice=v.find(x=>x.localService)||v[0];u.onend=()=>window.voixFinie(k);speechSynthesis.speak(u);return true};
+  u.lang='fr-FR';u.rate=vitesse;if(v.length)u.voice=v.find(x=>x.localService)||v[0];u.onend=()=>finie(k);speechSynthesis.speak(u);return true};
 /* iPhone : la voix ne part que si une première lecture suit un geste ; on la débloque, sans son, au premier toucher */
 if(window.Installer&&Installer.ios&&window.speechSynthesis)addEventListener('click',()=>{try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{once:true,capture:true});
 return{dis,stop};
@@ -18,7 +16,7 @@ window.Eveil=(()=>{
 let on=false,verrou=null;
 const prend=async()=>{if(!on||document.hidden||!navigator.wakeLock)return;try{verrou=await navigator.wakeLock.request('screen');if(!on){verrou.release();verrou=null}}catch(e){}};
 document.addEventListener('visibilitychange',prend);
-return{met(v){on=v;if(window.Telephone&&window.Telephone.eveil){window.Telephone.eveil(v);return}if(v)prend();else if(verrou){verrou.release().catch(()=>{});verrou=null}}};
+return{met(v){on=v;if(v)prend();else if(verrou){verrou.release().catch(()=>{});verrou=null}}};
 })();
 
 window.Patinoire=({mem,garde,dit,app,carnet,monte3,anime,dessinePieds})=>(m,depart)=>{

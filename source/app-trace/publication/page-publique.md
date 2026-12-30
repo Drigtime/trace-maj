@@ -15,9 +15,6 @@ App gratuite en français pour apprendre le patinage sur glace, pied par pied : 
 
 L'app se met à jour toute seule quand elle a du réseau. Tes séances restent sur ton téléphone.
 
-## L'ancienne app Android (APK)
-Elle marche toujours : [télécharger la version {VERSION}](https://github.com/{DEPOT}/releases/download/v{VERSION}/trace.apk), ou voir les [Releases](https://github.com/{DEPOT}/releases). Pour passer à la nouvelle app, enregistre une copie dans Sauvegarde, puis restaure ce fichier dans la nouvelle. Les vidéos ne sont pas dans la copie.
-
 ## Nouveautés de la version {VERSION}
 {NOUVEAUTES}
 

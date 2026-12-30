@@ -19,8 +19,7 @@ const texte=x=>{const c=CHAMPS(x);return`Tracé, signalement\nMouvement : ${c.MO
 const attente=()=>L.filter(x=>x.etat<2).length;
 const dis=s=>{const a=$('#avis');if(a)a.textContent=s};
 const copie=async t=>{try{await navigator.clipboard.writeText(t);return true}catch(e){const z=document.createElement('textarea');z.value=t;z.style.cssText='position:fixed;opacity:0';document.body.append(z);z.select();let ok=false;try{ok=document.execCommand('copy')}catch(x){}z.remove();return ok}};
-const partage=async t=>{if(window.Telephone&&window.Telephone.partage){window.Telephone.partage(t);return}
-  if(navigator.share)try{await navigator.share({text:t});return}catch(e){if(e.name==='AbortError')return}
+const partage=async t=>{if(navigator.share)try{await navigator.share({text:t});return}catch(e){if(e.name==='AbortError')return}
   dis(await copie(t)?'Texte copié. Colle-le dans un message.':"Le texte n'a pas pu être copié.")};
 
 const formulaire=(m,e0)=>{const c=mem.cote[m.id]===1?1:0;let type='';

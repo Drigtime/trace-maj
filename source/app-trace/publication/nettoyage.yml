@@ -1,0 +1,19 @@
+# Une seule fois : retire les releases 0.34 à 0.36, qui ne contiennent que l'ancienne app Android. Les tags restent.
+name: Retirer les APK
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/nettoyage.yml]
+permissions:
+  contents: write
+jobs:
+  nettoyage:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for v in v0.34 v0.35 v0.36; do
+            if gh release view "$v" >/dev/null 2>&1; then gh release delete "$v" --yes; else echo "$v : déjà retirée"; fi
+          done
