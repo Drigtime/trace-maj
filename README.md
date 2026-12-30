@@ -17,10 +17,10 @@ Also in English. También en español. Auch auf Deutsch.
 
 L'app se met à jour toute seule quand elle a du réseau. Tes séances restent sur ton téléphone. Elle prend la langue du téléphone ; on la change dans Réglages, Langue.
 
-## Nouveautés de la version 0.39
-- Titres et consignes des étapes réécrits dans un français plus naturel
-- Titres des étapes plus clairs en anglais, espagnol et allemand
-- Tracé parle français, anglais, espagnol et allemand, avec la voix du mode patinoire ; la langue se change dans Réglages, Langue
+## Nouveautés de la version 0.40
+- Réglages : une roue dentée en haut de l'écran, toujours visible, sur Mouvements, Parcours et Entraînement
+- Le lexique et les signalements sont maintenant dans Réglages
+- En revenant d'une fiche, tu retrouves la liste là où tu l'avais laissée
 
 ## Code
 Le site est dans `docs/`, le code et les fiches dans `source/` (commencer par `source/app-trace/LISEZMOI.md`). Certains outils lisent aussi la liste des mouvements de [Freestylepedia](https://github.com/Ghundi/freestylepedia) (GPL-3.0), qui n'est pas copiée ici.

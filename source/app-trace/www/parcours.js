@@ -98,7 +98,7 @@ const versLame=()=>{const P=window.PROGRAMME,ech=LAMES.filter(e=>P.some(x=>x[0]=
   ${av.length?`<details><summary>${$t('{0} figure{1} des échelons d\'avant à cocher',av.length,Langue.s(av.length))}</summary><button class="main second" id="toutavant">${$t('Je sais déjà faire tout ça')}</button><ul class="chemin plat">${av.map(ligne).join('')}</ul></details>`:''}
   <p class="petit">${$t('La liste reprend les figures, pas le nombre de tours ni la notation. Ton club et le')} <a href="${REGL}">${$t('règlement')}</a> ${$t('font foi.')}</p></section>`};
 const page=()=>{reprises();const D=DISC[mem.disc];app.className='fiche parcours';
-  app.innerHTML=`<div class="pad">${carnet.onglets(2)}<h1>${$t('Parcours')}</h1>${semaine()}${mem.disc==='artistique'?versLame():versMouvement()}
+  app.innerHTML=`${carnet.onglets(2)}<div class="pad"><h1>${$t('Parcours')}</h1>${semaine()}${mem.disc==='artistique'?versLame():versMouvement()}
   <section><h2>${$t('Enchaînements')}</h2><p>${$t('Mets plusieurs mouvements bout à bout et regarde le personnage les faire à la suite.')}</p><a class="main second" href="#enchainements">${$t('Mes enchaînements')}</a></section></div>`;
   const vise=v=>{mem.objectif={...mem.objectif,[mem.disc]:v};garde();page()};
   app.querySelectorAll('[data-sem]').forEach(b=>b.onclick=()=>{mem.semaine=+b.dataset.sem;garde();page();$(`[data-sem="${mem.semaine}"]`).focus({preventScroll:true})});

@@ -1,7 +1,7 @@
 #!/bin/sh
 # Envoie depot/ dans le dépôt public : site et code. Lancé par PUBLIER.bat, avec le shell fourni par git.
 # Aucun réglage git du PC n'est modifié : tout passe par des variables qui disparaissent à la fin.
-PATH=/usr/bin:/bin:/mingw64/bin:$PATH; export PATH   # sous Windows, find et sort de Windows ne sont pas les bons
+PATH=/usr/bin:/bin:/ucrt64/bin:/mingw64/bin:$PATH; export PATH   # sous Windows, find et sort de Windows ne sont pas les bons ; ucrt64 : Git récent, mingw64 : Git plus ancien
 unset GIT_DIR GIT_WORK_TREE
 ici=$(cd "${TRACE_DIR:-$(dirname "$0")}" && pwd) || exit 1
 API=${TRACE_API:-https://api.github.com}; HOTE=${TRACE_HOTE:-}; 

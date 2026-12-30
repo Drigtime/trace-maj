@@ -140,3 +140,7 @@ button,a,input,select{touch-action:manipulation}.home,.fiche,.choix{padding-bott
 .pad section .langues{padding:8px 0 0}.top a[href="#accueil"]{white-space:nowrap}.modes,.mvt i{flex:none}.mvt span{min-width:0}h1,h2,h3{overflow-wrap:break-word;hyphens:auto}.top b{text-align:right;line-height:1.2}
 @media(max-width:400px){.gros button{font-size:22px;padding:0 4px}.gros .n{font-size:26px}}
 @media(max-width:350px){.choix button{grid-template-columns:84px 1fr;gap:14px}.choix button svg{width:84px;height:84px}.choix b{font-size:25px}}
+/* barre du haut : onglets et réglages */
+.barre{position:sticky;top:var(--haut);z-index:5;display:flex;align-items:center;gap:8px;padding:8px 12px 8px 16px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 calc(-1*var(--haut)) 0 var(--bg)}
+.barre .onglets.three{flex:1;min-width:0;margin:0;grid-template-columns:auto auto auto}.roue{flex:none;display:grid;place-items:center;width:48px;height:48px;color:var(--ink)}.roue svg{width:27px;height:27px}#q{scroll-margin-top:calc(80px + var(--haut))}
+@media(max-width:350px){.barre{padding-left:10px;padding-right:4px;gap:2px}.barre .onglets.three a{font-size:15px;padding:0 2px}}
