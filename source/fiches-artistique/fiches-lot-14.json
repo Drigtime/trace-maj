@@ -1,0 +1,370 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "course",
+   "nom": "Course",
+   "anglais": "Progressive / run",
+   "categorie": "Pas",
+   "lame": null,
+   "source_lame": "Règlement 2026-2027, hors tests : la figure n'est demandée à aucun échelon",
+   "prerequis": [
+    "Croisé avant"
+   ],
+   "version": "Vers la gauche. Trois poussées : dehors gauche, dedans droit, dehors gauche. À la différence du croisé, les pieds ne se croisent pas.",
+   "etapes": [
+    {
+     "titre": "Pousse sur le dehors gauche",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit s'étend derrière après sa poussée",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -30,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Ramène et dépasse",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit revient tout près, puis avance devant le gauche",
+     "buste": "droit, épaules à plat",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -45,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Pose le droit et pousse",
+     "appui": "droit",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le gauche quitte la glace derrière, au ras, sans croiser",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -75,
+     "deplacement": "même courbe",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Reprends sur le gauche",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit s'étend derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -105,
+     "deplacement": "même courbe, un demi-cercle en tout",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Tu croises le pied droit par-dessus : c'est alors un croisé avant. Pose-le devant, juste à côté.",
+    "Les pieds restent écartés entre deux poussées : fais-les se frôler à chaque fois."
+   ],
+   "fiabilite": "Bonne : deux entraîneuses l'expliquent et Wikipédia définit le pas. Les images n'ont pas été étudiées de près, les angles sont déduits.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_pas_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=Q7nfJLtDgR8"
+   ],
+   "tours": null,
+   "pied_reception": null
+  },
+  {
+   "id": "pivot",
+   "nom": "Pivot",
+   "anglais": "Forward inside pivot",
+   "categorie": "Pas",
+   "lame": null,
+   "source_lame": "Règlement 2026-2027, hors tests : la figure n'est demandée à aucun échelon",
+   "prerequis": [
+    "Citron avant",
+    "Slalom avant"
+   ],
+   "version": "Pivot dedans avant, le plus simple : la pointe gauche reste plantée, le pied droit trace un cercle autour d'elle, vers la gauche.",
+   "etapes": [
+    {
+     "titre": "Glisse en fente légère",
+     "appui": "deux pieds, le gauche devant",
+     "sens": "avant",
+     "carre": "dehors à gauche, dedans à droite",
+     "autre_pied": "aucun, les deux pieds portent",
+     "buste": "penché vers la gauche",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -45,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Ouvre et plante la pointe gauche",
+     "appui": "pointe gauche, puis droit",
+     "sens": "avant",
+     "carre": "dedans à droite",
+     "autre_pied": "le gauche s'ouvre sur le côté, talon face à l'intérieur du pied droit",
+     "buste": "épaule, hanche et pointe gauches sur une même ligne",
+     "bras": "le droit prêt à pousser vers l'arrière",
+     "cap_bassin_fin": -75,
+     "deplacement": "la glisse s'arrête sur la pointe gauche",
+     "pique": true,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Pousse et tourne autour",
+     "appui": "pointe gauche fixe, droit qui glisse",
+     "sens": "avant",
+     "carre": "dedans à droite",
+     "autre_pied": "le droit s'écarte en traçant le cercle",
+     "buste": "poids en avant, au-dessus de la pointe gauche",
+     "bras": "le droit pousse vers l'arrière pour lancer la rotation",
+     "cap_bassin_fin": -435,
+     "deplacement": "un tour autour de la pointe gauche",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Resserre",
+     "appui": "pointe gauche fixe, puis deux pieds",
+     "sens": "avant",
+     "carre": "dedans à droite",
+     "autre_pied": "le droit revient près du gauche",
+     "buste": "se redresse",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -540,
+     "deplacement": "le cercle se referme",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "au sol"
+    }
+   ],
+   "erreurs": [
+    "Le poids reste sur le pied qui glisse et la pointe ne tient pas : avance-le au-dessus de la pointe plantée.",
+    "Les deux pieds pointent dans la même direction, genoux collés : garde-les en T.",
+    "La rotation s'éteint : pousse avec l'arrière du bras et avance le talon planté."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail et Wikipédia confirme le principe. Les images n'ont pas été étudiées de près, les angles sont déduits.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_pas_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=YfGIux5Kvmc",
+    "https://www.youtube.com/watch?v=OpUqPVdrwFM"
+   ],
+   "tours": "1 tour ou plus autour de la pointe",
+   "pied_reception": null
+  },
+  {
+   "id": "boucle-de-carre",
+   "nom": "Boucle de carre",
+   "anglais": "Loop (figure)",
+   "categorie": "Pas",
+   "lame": null,
+   "source_lame": "Règlement 2026-2027, hors tests : la figure n'est demandée à aucun échelon",
+   "prerequis": [
+    "Trois dehors avant",
+    "Balancé (roulé swing)"
+   ],
+   "version": "Sur le dehors avant gauche. À ne pas confondre avec le saut du même nom. Tu restes en avant et sur la même carre tout du long, la trace dessine une petite boucle, à peu près de la largeur de ta taille.",
+   "etapes": [
+    {
+     "titre": "Pousse et entre",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit tendu derrière",
+     "buste": "tourné vers l'intérieur du cercle",
+     "bras": "le droit devant, le gauche derrière",
+     "cap_bassin_fin": -60,
+     "deplacement": "grande courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Appuie et serre",
+     "appui": "gauche, avant de la lame",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit revient près du gauche",
+     "buste": "épaules tournées à fond dans le cercle",
+     "bras": "gardent leur place",
+     "cap_bassin_fin": -200,
+     "deplacement": "la courbe se resserre vite",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Ferme la boucle",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit suit, à côté du gauche",
+     "buste": "au-dessus de la hanche gauche, dans le cercle",
+     "bras": "commencent à s'inverser",
+     "cap_bassin_fin": -430,
+     "deplacement": "petite boucle ovale, la trace se recoupe",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Ressors",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit passe devant et presse vers l'avant",
+     "buste": "droit",
+     "bras": "changent de côté",
+     "cap_bassin_fin": -540,
+     "deplacement": "grande courbe à gauche, dans le prolongement de l'entrée",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Tu bascules en arrière puis de nouveau en avant : ce sont deux trois. Commence par un grand cercle, puis resserre peu à peu.",
+    "La courbe ne se resserre jamais : plie et presse la carre jusqu'à l'entendre mordre la glace.",
+    "Tu montes sur la jambe pendant la boucle : reste plié, la hauteur ne change qu'à la sortie."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique pas à pas, une autre décrit épaules et jambe libre. Les images n'ont pas été étudiées de près, les angles sont déduits.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_pas_de_patinage_artistique",
+    "https://icoachskating.com/?p=4134"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=GRq2kxsl2hY",
+    "https://www.youtube.com/watch?v=OqFke_hSTps"
+   ],
+   "tours": "1 tour complet, toujours en avant",
+   "pied_reception": null
+  },
+  {
+   "id": "volte",
+   "nom": "Volte (twizzle)",
+   "anglais": "Twizzle",
+   "categorie": "Pas",
+   "lame": null,
+   "source_lame": "Règlement 2026-2027, hors tests : la figure n'est demandée à aucun échelon",
+   "prerequis": [
+    "Double trois avant",
+    "Double trois arrière"
+   ],
+   "version": "Sur le pied gauche, départ en dehors avant, rotation vers la gauche. Deux tours sans pause, en avançant.",
+   "etapes": [
+    {
+     "titre": "Pousse",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit tendu derrière",
+     "buste": "droit",
+     "bras": "le droit devant, le gauche derrière",
+     "cap_bassin_fin": -20,
+     "deplacement": "presque en ligne droite",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Rassemble tout",
+     "appui": "gauche, milieu de la lame",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit vient contre le gauche",
+     "buste": "gainé, grandi",
+     "bras": "descendent le long des jambes",
+     "cap_bassin_fin": -60,
+     "deplacement": "en ligne",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Tourne sans t'arrêter",
+     "appui": "gauche, milieu de la lame",
+     "sens": "avant et arrière en alternance",
+     "carre": "presque à plat",
+     "autre_pied": "le droit serré contre le gauche",
+     "buste": "les épaules tournent sans cesse vers la gauche",
+     "bras": "le long du corps",
+     "cap_bassin_fin": -740,
+     "deplacement": "avance pendant 2 tours, à peine une longueur de lame entre deux demi-tours",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Bloque et sors",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit s'étend derrière",
+     "buste": "droit, rotation arrêtée",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -760,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "D",
+     "doute": "La source n'explique pas la sortie.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Tu bloques les épaules après chaque demi-tour : ce sont alors des trois. Laisse-les tourner tout le temps.",
+    "Tu tournes sur place : le mouvement doit avancer sur la glace.",
+    "Tu bascules de la pointe au talon et c'est trop lent : reste au milieu de la lame.",
+    "La hanche part sur le côté : grandis-toi et serre le ventre."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail et Wikipédia confirme le principe. Les images n'ont pas été étudiées de près, les angles et la sortie sont déduits.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_pas_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=TvqVaTh9IpM",
+    "https://www.youtube.com/watch?v=57e3vAkCxHk"
+   ],
+   "tours": "2 tours dans la version décrite",
+   "pied_reception": null
+  }
+ ]
+}

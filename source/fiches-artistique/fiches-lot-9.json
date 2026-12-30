@@ -1,0 +1,386 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "accolade-avant",
+   "nom": "Accolade avant (bracket)",
+   "anglais": "Forward bracket",
+   "categorie": "Pas",
+   "lame": "Patin National 6e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 6 : bracket avant dehors ou dedans, gauche ou droit, un seul demandé",
+   "prerequis": [
+    "Trois dehors avant",
+    "Trois arrière (dehors et dedans)"
+   ],
+   "version": "Départ en dehors avant gauche. La courbe reste la même, comme pour un trois, mais tu tournes dans l'autre sens : vers la droite, hors du cercle.",
+   "etapes": [
+    {
+     "titre": "Entre dos au cercle",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit juste derrière le talon gauche",
+     "buste": "tourné vers l'extérieur du cercle",
+     "bras": "le gauche devant, le droit derrière",
+     "cap_bassin_fin": -35,
+     "deplacement": "courbe à gauche, peu inclinée",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Tourne vers l'extérieur",
+     "appui": "gauche, avant de la lame",
+     "sens": "avant puis arrière",
+     "carre": "dehors, puis dedans",
+     "autre_pied": "le droit reste du même côté : il passe du talon à la pointe",
+     "buste": "droit, épaules retenues",
+     "bras": "tenus, ils freinent la rotation",
+     "cap_bassin_fin": 140,
+     "deplacement": "demi-tour à droite, la pointe de la trace sort du cercle",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Bloque la sortie",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le droit devant la pointe du gauche",
+     "buste": "droit, épaules bloquées",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 110,
+     "deplacement": "recule sur le même cercle",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Tu tournes vers le centre du cercle : c'est alors un trois. Garde le dos au cercle avant et pendant le demi-tour.",
+    "La jambe libre part avec la rotation : laisse-la du même côté du déplacement, elle change seulement de place par rapport au pied.",
+    "Les épaules suivent le pied : retiens-les fermement."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail. Les images n'ont pas été étudiées de près, les angles sont déduits. Pour débuter lentement, elle autorise l'aide de la pointe.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=xPqP2LQxwmg",
+    "https://www.youtube.com/watch?v=iPMvnw1bpaA"
+   ],
+   "tours": null,
+   "pied_reception": null
+  },
+  {
+   "id": "double-salchow",
+   "nom": "Double salchow",
+   "anglais": "Double Salchow",
+   "categorie": "Sauts",
+   "lame": "Patin National 6e degré",
+   "source_lame": "Règlement 2026-2027, p. 51, PN 6 : double salchow ; deux essais possibles",
+   "prerequis": [
+    "Salchow",
+    "Boucle",
+    "Axel"
+   ],
+   "version": "Rotation vers la gauche. Même appel que le salchow, avec un tour de plus, serré.",
+   "etapes": [
+    {
+     "titre": "Prends la même entrée que le simple",
+     "appui": "gauche",
+     "sens": "avant puis arrière",
+     "carre": "dehors, puis dedans",
+     "autre_pied": "le droit tendu derrière",
+     "buste": "droit, bloqué",
+     "bras": "le gauche devant, le droit derrière",
+     "cap_bassin_fin": -200,
+     "deplacement": "trois peu serré, puis recule en courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Ramène la jambe et plie",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le droit fait un arc et passe devant",
+     "buste": "droit, au-dessus du pied d'appui",
+     "bras": "se rapprochent",
+     "cap_bassin_fin": -260,
+     "deplacement": "la courbe se resserre un peu",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Monte genou devant",
+     "appui": "gauche, qui finit sur ses pointes",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le genou droit monte devant, pointe tirée vers le haut",
+     "buste": "droit",
+     "bras": "montent devant",
+     "cap_bassin_fin": -400,
+     "deplacement": "vers le haut",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Serre vite",
+     "appui": "aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le gauche se croise devant le droit, pieds serrés, chevilles fléchies",
+     "buste": "droit, axe côté droit",
+     "bras": "serrés devant la poitrine",
+     "cap_bassin_fin": -800,
+     "deplacement": "en l'air",
+     "pique": false,
+     "origine": "S",
+     "doute": "Le croisement gauche sur droit est repris de la pirouette arrière citée par la source.",
+     "genou": "en l'air",
+     "hauteur_libre": "en l'air"
+    },
+    {
+     "titre": "Reçois et tiens",
+     "appui": "droit, pointe puis lame",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'ouvre et se tend derrière",
+     "buste": "droit, bloqué",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -940,
+     "deplacement": "longue courbe arrière",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "Ta pointe droite regarde vers le bas et le saut reste bas : tire-la vers le haut, tu sautes là où elle pointe.",
+    "Tu ouvres trop tôt : entraîne d'abord salchow, pirouette arrière, boucle, sans t'ouvrir entre les trois."
+   ],
+   "fiabilite": "Bonne : une patineuse l'explique avec des exercices progressifs. Les images du saut n'ont pas été étudiées, les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=0YAC_2zJ0Cg",
+    "https://www.youtube.com/watch?v=y42ZA1Q1KmU"
+   ],
+   "tours": "2 tours, dont une partie se fait sur la glace à l'appel",
+   "pied_reception": "droit, dehors arrière"
+  },
+  {
+   "id": "pirouette-combinee",
+   "nom": "Pirouette combinée changée de pied",
+   "anglais": "Change-foot combination spin",
+   "categorie": "Pirouettes",
+   "lame": "Patin National 6e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 6 : un changement de pied et au moins un changement de position sur chaque pied, quatre tours plus quatre tours",
+   "prerequis": [
+    "Pirouette allongée (horizontale)",
+    "Pirouette assise changée de pied"
+   ],
+   "version": "Exemple choisi par Claude, d'autres suites sont possibles : allongée puis assise sur le pied gauche, assise puis debout sur le pied droit. Rotation vers la gauche.",
+   "etapes": [
+    {
+     "titre": "Commence allongée",
+     "appui": "gauche, avant arrondi de la lame",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit tendu derrière",
+     "buste": "parallèle à la glace",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -720,
+     "deplacement": "sur place, 2 tours",
+     "pique": false,
+     "origine": "D",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas. L'enchaînement est composé à partir des fiches de chaque position.",
+     "genou": "tendu",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Passe assise",
+     "appui": "gauche",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit passe par le côté et se tend devant",
+     "buste": "se redresse, puis se penche en avant",
+     "bras": "devant toi",
+     "cap_bassin_fin": -1440,
+     "deplacement": "sur place, 2 tours",
+     "pique": false,
+     "origine": "D",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Change de pied",
+     "appui": "gauche, puis droit",
+     "sens": "sur place",
+     "carre": "dedans, puis dehors",
+     "autre_pied": "la pointe droite se pose, le corps pivote autour, le gauche quitte la glace",
+     "buste": "le poids passe à droite",
+     "bras": "s'ouvrent, puis se referment",
+     "cap_bassin_fin": -1800,
+     "deplacement": "l'axe se décale d'un pied à l'autre",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Mécanique reprise de la pirouette assise changée de pied.",
+     "genou": "souple",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Rassieds-toi",
+     "appui": "droit, avant arrondi de la lame",
+     "sens": "sur place",
+     "carre": "dehors",
+     "autre_pied": "le gauche devant, genoux proches",
+     "buste": "penché en avant",
+     "bras": "devant toi",
+     "cap_bassin_fin": -2520,
+     "deplacement": "sur place, 2 tours",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Finis debout",
+     "appui": "droit",
+     "sens": "sur place",
+     "carre": "dehors",
+     "autre_pied": "le gauche croisé devant",
+     "buste": "droit, gainé",
+     "bras": "se serrent",
+     "cap_bassin_fin": -3240,
+     "deplacement": "sur place, 2 tours",
+     "pique": false,
+     "origine": "D",
+     "genou": "tendu",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Sors",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'ouvre derrière",
+     "buste": "droit, rotation bloquée",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -3330,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "D",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "Tu changes de position avant d'être stable et tu perds l'axe : pose d'abord chaque position, puis change.",
+    "Il manque des tours sur un pied : compte quatre tours de chaque côté du changement."
+   ],
+   "fiabilite": "Moyenne : enchaînement composé à partir de trois fiches déjà sourcées, pas d'un tutoriel unique. Les erreurs sont déduites.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=ig7Hc17t90w",
+    "https://www.youtube.com/watch?v=PCROWY0l3v8"
+   ],
+   "tours": "4 tours au moins sur chaque pied",
+   "pied_reception": "droit, dehors arrière (sortie)"
+  },
+  {
+   "id": "accolade-arriere",
+   "nom": "Accolade arrière (bracket)",
+   "anglais": "Backward bracket",
+   "categorie": "Pas",
+   "lame": "Patin National 7e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 7 : brackets arrière, dehors ou dedans, gauche et droit",
+   "prerequis": [
+    "Accolade avant (bracket)",
+    "Trois arrière (dehors et dedans)"
+   ],
+   "version": "Départ en dehors arrière droit. Tu tournes à droite, vers l'intérieur du cercle, à l'inverse du trois arrière.",
+   "etapes": [
+    {
+     "titre": "Entre face au cercle",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche devant, près de la pointe droite",
+     "buste": "tourné vers l'intérieur du cercle",
+     "bras": "le gauche devant, le droit fermement derrière",
+     "cap_bassin_fin": -35,
+     "deplacement": "recule en courbe à gauche, peu inclinée",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Lève la pointe et tourne",
+     "appui": "droit, arrière de la lame",
+     "sens": "arrière puis avant",
+     "carre": "dehors, puis dedans",
+     "autre_pied": "le gauche reste du même côté : il passe de la pointe au talon",
+     "buste": "droit, gainé, épaules retenues",
+     "bras": "tenus, ils freinent la rotation",
+     "cap_bassin_fin": 140,
+     "deplacement": "demi-tour à droite, la pointe de la trace sort du cercle",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Bloque la sortie",
+     "appui": "droit",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le gauche juste derrière le talon droit",
+     "buste": "droit, épaules bloquées",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 110,
+     "deplacement": "avance sur le même cercle",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "La cheville s'effondre en dedans avant le demi-tour : place le poids au-dessus de la carre dehors dès la poussée.",
+    "Tu tournes sur la pointe : en arrière, lève-la et tourne sur l'arrière de la lame.",
+    "Tu te laisses emporter par la courbe : tourne-toi vers le cercle avant de tourner, puis bloque."
+   ],
+   "fiabilite": "Bonne : deux entraîneuses l'expliquent. Les images n'ont pas été étudiées de près, les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=znJ1JJMOvXI",
+    "https://www.youtube.com/watch?v=iPMvnw1bpaA"
+   ],
+   "tours": null,
+   "pied_reception": null
+  }
+ ]
+}

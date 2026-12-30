@@ -1,0 +1,6 @@
+*.jks
+*.keystore
+*.mdp
+__pycache__/
+assets/
+obj/

@@ -1,0 +1,816 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite (sens horaire vu de dessus), négatif vers la gauche. S = dit ou écrit dans une source, V = vu sur les images d'une vidéo, D = déduit. Une seule version est décrite, l'autre est son miroir. Les carres ne sont données que si une source les nomme. bassin : debout, demi-plié, au genou, au ras. penche : inclinaison du corps estimée à l'œil.",
+ "note": "Sauts, 9 figures sur 9. Hauteurs et durées estimées. Quand le pied ou le sens est noté dans non_visible, c'est un choix cohérent, pas une lecture.",
+ "fiches": [
+  {
+   "id": "groundtouch-180",
+   "nom": "Groundtouch 180",
+   "categorie": "Sauts",
+   "niveau": 3,
+   "prerequis": [
+    "180",
+    "Forward Groundtouch"
+   ],
+   "version": "Saut d'un Groundtouch avant à un Groundtouch arrière. Départ pied droit, arrivée pied gauche, demi-tour à droite.",
+   "duree": "0,3 à 0,4 s en l'air",
+   "etapes": [
+    {
+     "titre": "Groundtouch avant",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "tendu derrière, à hauteur de bassin",
+     "pied_droit": "genou très plié",
+     "corps": "main droite à la glace, buste en avant",
+     "deplacement": "vers l'avant, courbe à droite",
+     "origine": "S",
+     "contact_glace": "lame droite, main droite",
+     "bassin": "au genou, un peu plus haut",
+     "penche": "70° vers l'avant, 25° à droite",
+     "main": "main droite à côté du pied droit"
+    },
+    {
+     "titre": "Tout en même temps",
+     "cap_bassin_fin": 30,
+     "appui": "droit",
+     "pied_gauche": "passe de derrière à côté, genou monté",
+     "pied_droit": "se tend et pousse",
+     "corps": "buste qui se redresse, deux bras tirés vers le haut",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lame droite",
+     "bassin": "debout",
+     "penche": "10° vers l'avant"
+    },
+    {
+     "titre": "En l'air",
+     "cap_bassin_fin": 120,
+     "appui": "en l'air",
+     "pied_gauche": "descend vers la glace, prêt à recevoir",
+     "pied_droit": "remonte derrière",
+     "corps": "poitrine un peu tournée vers la glace, regarde la zone d'arrivée",
+     "deplacement": "avance de 1 à 2 m",
+     "origine": "S",
+     "contact_glace": "rien",
+     "bassin": "debout, 20 à 40 cm de hauteur",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Reçois sur le pied gauche",
+     "cap_bassin_fin": 180,
+     "appui": "gauche",
+     "pied_gauche": "se pose vers l'arrière, genou qui plie",
+     "pied_droit": "tendu, sert de contrepoids",
+     "corps": "buste qui redescend",
+     "deplacement": "vers l'arrière, même courbe",
+     "origine": "S",
+     "contact_glace": "lame gauche",
+     "bassin": "au genou",
+     "penche": "50° vers l'avant"
+    },
+    {
+     "titre": "Groundtouch arrière",
+     "cap_bassin_fin": 190,
+     "appui": "gauche",
+     "pied_gauche": "genou très plié",
+     "pied_droit": "tendu, à hauteur de bassin",
+     "corps": "main gauche à la glace",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "S",
+     "contact_glace": "lame gauche, main gauche",
+     "bassin": "au genou, un peu plus haut",
+     "penche": "70° vers l'avant",
+     "main": "main gauche à côté du pied gauche"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": 200,
+     "appui": "gauche",
+     "pied_gauche": "se tend",
+     "pied_droit": "redescend",
+     "corps": "petite rotation au choix pour finir",
+     "deplacement": "vers l'arrière",
+     "origine": "S",
+     "contact_glace": "lame gauche",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Tenter le saut sans tenir les deux Groundtouch.",
+    "Jambe raide à la réception.",
+    "Commence par un simple changement de pied, sans saut, puis sans toucher la glace."
+   ],
+   "fiabilite": "Très bonne : deux tutoriels parlés qui concordent.",
+   "non_visible": "Sens du demi-tour déduit de la courbe.",
+   "videos": [
+    "https://www.youtube.com/watch?v=6CXxUSMc0lQ",
+    "https://www.youtube.com/watch?v=v1nfNJX-gmA",
+    "https://www.youtube.com/watch?v=Utnp7ikIs9o"
+   ]
+  },
+  {
+   "id": "splitjump-180",
+   "nom": "Splitjump 180",
+   "categorie": "Sauts",
+   "niveau": 3,
+   "prerequis": [
+    "180"
+   ],
+   "version": "Demi-tour en l'air avec les jambes écartées en ciseaux. Décrit vers la gauche.",
+   "duree": "0,4 s en l'air",
+   "etapes": [
+    {
+     "titre": "Glisse et plie",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse",
+     "pied_droit": "glisse",
+     "corps": "bras vers l'arrière",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Pousse",
+     "cap_bassin_fin": -20,
+     "appui": "droit",
+     "pied_gauche": "part devant",
+     "pied_droit": "pousse sur l'avant de la lame",
+     "corps": "bras qui montent",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Ouvre les jambes",
+     "cap_bassin_fin": -60,
+     "appui": "en l'air",
+     "pied_gauche": "tendu devant, à hauteur de genou ou de hanche",
+     "pied_droit": "tendu derrière, genou un peu plié",
+     "corps": "buste droit, bras ouverts",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "debout, 30 à 50 cm de hauteur"
+    },
+    {
+     "titre": "Tourne et referme",
+     "cap_bassin_fin": -150,
+     "appui": "en l'air",
+     "pied_gauche": "redescend",
+     "pied_droit": "revient",
+     "corps": "les épaules amènent le demi-tour",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Reçois en arrière",
+     "cap_bassin_fin": -180,
+     "appui": "gauche",
+     "pied_gauche": "se pose, genou plié",
+     "pied_droit": "se pose juste après ou reste derrière",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié",
+     "penche": "20° vers l'avant"
+    }
+   ],
+   "erreurs": [
+    "Écarter les jambes trop tard, pendant la descente."
+   ],
+   "fiabilite": "Moyenne : une vidéo muette, relue au ralenti.",
+   "non_visible": "Le pied de poussée et le sens.",
+   "videos": [
+    "https://www.youtube.com/watch?v=SkneLgZt2d4"
+   ]
+  },
+  {
+   "id": "360",
+   "nom": "360",
+   "categorie": "Sauts",
+   "niveau": 3,
+   "prerequis": [],
+   "version": "Tour complet en l'air. Décrit vers la gauche, départ et arrivée vers l'avant.",
+   "duree": "0,4 s en l'air",
+   "etapes": [
+    {
+     "titre": "Glisse sans tourner",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse",
+     "pied_droit": "glisse",
+     "corps": "corps droit, pas d'inclinaison",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Plie et arme",
+     "cap_bassin_fin": 20,
+     "appui": "deux pieds",
+     "pied_gauche": "plié",
+     "pied_droit": "plié",
+     "corps": "bras armés vers la droite et le bas",
+     "deplacement": "vers l'avant",
+     "origine": "S et V",
+     "contact_glace": "lames",
+     "bassin": "au-dessus du genou",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Lance les bras et saute",
+     "cap_bassin_fin": -60,
+     "appui": "deux pieds puis en l'air",
+     "pied_gauche": "quitte la glace en douceur",
+     "pied_droit": "quitte la glace en douceur",
+     "corps": "bras vers le haut et la gauche ; la tête et les épaules mènent",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "rien",
+     "bassin": "debout, 30 à 50 cm de hauteur"
+    },
+    {
+     "titre": "Serre",
+     "cap_bassin_fin": -240,
+     "appui": "en l'air",
+     "pied_gauche": "contre l'autre",
+     "pied_droit": "contre l'autre",
+     "corps": "bras ramenés contre la poitrine, corps vertical",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "rien",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Ouvre et repère la glace",
+     "cap_bassin_fin": -330,
+     "appui": "en l'air",
+     "pied_gauche": "s'écarte pour la réception",
+     "pied_droit": "s'écarte",
+     "corps": "bras qui s'ouvrent pour freiner la rotation, regarde la glace",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "rien",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Reçois jambes écartées",
+     "cap_bassin_fin": -360,
+     "appui": "deux pieds",
+     "pied_gauche": "un peu devant, plié",
+     "pied_droit": "un peu derrière, plié",
+     "corps": "bras ouverts, buste un peu en avant",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "deux lames",
+     "bassin": "au-dessus du genou",
+     "penche": "20° vers l'avant"
+    }
+   ],
+   "erreurs": [
+    "Pencher l'axe avant de sauter.",
+    "Prendre un gros élan de rotation sur la glace.",
+    "Atterrir pieds collés."
+   ],
+   "fiabilite": "Bonne : tutoriel parlé ; pas de vidéo Freestylepedia.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=bRgD9-KI87Q"
+   ]
+  },
+  {
+   "id": "540",
+   "nom": "540",
+   "categorie": "Sauts",
+   "niveau": 4,
+   "prerequis": [],
+   "version": "Un tour et demi en l'air. Décrit vers la gauche, départ en avant, arrivée en arrière.",
+   "duree": "0,5 s en l'air",
+   "etapes": [
+    {
+     "titre": "Glisse et arme",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse",
+     "pied_droit": "glisse",
+     "corps": "bras armés vers la droite",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lames",
+     "bassin": "au-dessus du genou",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Incline un peu l'axe",
+     "cap_bassin_fin": -60,
+     "appui": "droit",
+     "pied_gauche": "commence à monter tôt et haut",
+     "pied_droit": "pousse en retard sur l'autre",
+     "corps": "corps un peu incliné vers l'arrière et la gauche",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lame droite",
+     "bassin": "debout",
+     "penche": "10° vers l'arrière"
+    },
+    {
+     "titre": "Saute et serre",
+     "cap_bassin_fin": -270,
+     "appui": "en l'air",
+     "pied_gauche": "genou haut",
+     "pied_droit": "rejoint",
+     "corps": "bras contre la poitrine",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "rien",
+     "bassin": "debout, 40 à 60 cm de hauteur",
+     "penche": "15° vers l'arrière"
+    },
+    {
+     "titre": "Finis la rotation",
+     "cap_bassin_fin": -480,
+     "appui": "en l'air",
+     "pied_gauche": "se tend vers la glace",
+     "pied_droit": "se tend",
+     "corps": "ouvre les bras, repère la glace",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "rien",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Reçois en arrière",
+     "cap_bassin_fin": -540,
+     "appui": "deux pieds",
+     "pied_gauche": "plié, écarté",
+     "pied_droit": "plié, écarté",
+     "corps": "buste en avant, bras ouverts",
+     "deplacement": "vers l'arrière",
+     "origine": "S",
+     "contact_glace": "deux lames",
+     "bassin": "au genou",
+     "penche": "25° vers l'avant"
+    }
+   ],
+   "erreurs": [
+    "Deux façons de faire selon la source : incliner l'axe, ou séparer les jambes. Une seule est décrite."
+   ],
+   "fiabilite": "Bonne pour les conseils, moyenne pour les angles : tutoriel parlé.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=bRgD9-KI87Q"
+   ]
+  },
+  {
+   "id": "720",
+   "nom": "720",
+   "categorie": "Sauts",
+   "niveau": 5,
+   "prerequis": [
+    "180"
+   ],
+   "version": "Deux tours en l'air. Décrit vers la gauche.",
+   "duree": "0,7 à 0,8 s en l'air dans la vidéo, peut-être ralentie",
+   "etapes": [
+    {
+     "titre": "Entre bas en courbe",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "suit derrière",
+     "pied_droit": "carre glissée, genou très plié",
+     "corps": "buste très penché, bras derrière et sur le côté",
+     "deplacement": "vers l'avant, courbe",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "au genou",
+     "penche": "50° vers l'avant"
+    },
+    {
+     "titre": "Pivote pour lancer",
+     "cap_bassin_fin": -150,
+     "appui": "deux pieds",
+     "pied_gauche": "se pose à côté",
+     "pied_droit": "pivote",
+     "corps": "te redresses, bras qui balancent vers le haut",
+     "deplacement": "courbe serrée",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "demi-plié",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Décolle",
+     "cap_bassin_fin": -270,
+     "appui": "gauche puis en l'air",
+     "pied_gauche": "pousse sur l'avant de la lame",
+     "pied_droit": "quitte la glace",
+     "corps": "bras vers le haut puis vers la poitrine",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "avant de la lame gauche",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Groupe",
+     "cap_bassin_fin": -540,
+     "appui": "en l'air",
+     "pied_gauche": "genou plié, sous le bassin",
+     "pied_droit": "genou plié, croisé contre l'autre",
+     "corps": "coudes serrés, genoux montés vers la poitrine",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "debout, 60 à 80 cm de hauteur"
+    },
+    {
+     "titre": "Ouvre",
+     "cap_bassin_fin": -780,
+     "appui": "en l'air",
+     "pied_gauche": "se tend",
+     "pied_droit": "se tend",
+     "corps": "bras qui s'ouvrent vers le haut",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Reçois",
+     "cap_bassin_fin": -870,
+     "appui": "deux pieds",
+     "pied_gauche": "plié",
+     "pied_droit": "plié",
+     "corps": "buste en avant, bras ouverts, puis recule sur un pied",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "au genou",
+     "penche": "30° vers l'avant"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo nette, relue au ralenti, sans explication.",
+   "non_visible": "Cap cumulé : environ 150 à 270° se font sur la glace avant le décollage.",
+   "videos": [
+    "https://www.youtube.com/watch?v=L8_dHLCbjxQ"
+   ]
+  },
+  {
+   "id": "tornado-kick",
+   "nom": "Tornadokick",
+   "categorie": "Sauts",
+   "niveau": 4,
+   "prerequis": [
+    "Butterfly"
+   ],
+   "version": "Coup de pied sauté en tournant. Tour à gauche : la jambe gauche monte d'abord, la droite saute et frappe.",
+   "duree": "0,4 s en l'air",
+   "etapes": [
+    {
+     "titre": "Glisse et arme",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "derrière",
+     "pied_droit": "devant, plié",
+     "corps": "bras armés vers la droite",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Pas du pied droit",
+     "cap_bassin_fin": -90,
+     "appui": "droit",
+     "pied_gauche": "s'allège",
+     "pied_droit": "se pose à côté du gauche ou un peu plus loin",
+     "corps": "bras qui balancent vers le bas puis le haut",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Tire la jambe gauche et saute",
+     "cap_bassin_fin": -180,
+     "appui": "droit puis en l'air",
+     "pied_gauche": "genou tiré vers le haut",
+     "pied_droit": "saute en même temps",
+     "corps": "les bras montent, tout part ensemble",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "rien",
+     "bassin": "debout, 30 à 50 cm de hauteur",
+     "penche": "20° vers l'arrière"
+    },
+    {
+     "titre": "Tourne les hanches et frappe",
+     "cap_bassin_fin": -270,
+     "appui": "en l'air",
+     "pied_gauche": "se replie et redescend",
+     "pied_droit": "tendu, frappe en arc à hauteur de hanche ou plus",
+     "corps": "corps incliné en arrière, hanches de profil",
+     "deplacement": "vers l'avant",
+     "origine": "S et V",
+     "contact_glace": "rien",
+     "bassin": "debout",
+     "penche": "30 à 45° vers l'arrière"
+    },
+    {
+     "titre": "Reçois sur le pied gauche",
+     "cap_bassin_fin": -360,
+     "appui": "gauche",
+     "pied_gauche": "se pose, genou plié",
+     "pied_droit": "redescend devant",
+     "corps": "bras ouverts",
+     "deplacement": "glisse",
+     "origine": "S et V",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié",
+     "penche": "20° vers l'avant"
+    }
+   ],
+   "erreurs": [
+    "Tourner sans sauter vers le haut.",
+    "Pas trop court du pied droit.",
+    "Bras et jambes qui partent l'un après l'autre."
+   ],
+   "fiabilite": "Bonne : principe dit dans le tutoriel du 540 Kick, geste vu sur une vidéo.",
+   "non_visible": "Le pied de réception est repris du tutoriel, il se voit mal.",
+   "videos": [
+    "https://www.youtube.com/watch?v=v6SEOHP35CI",
+    "https://www.youtube.com/watch?v=Kd8tHlMsrpE"
+   ]
+  },
+  {
+   "id": "crescent-kick",
+   "nom": "Crescent Kick",
+   "categorie": "Sauts",
+   "niveau": 4,
+   "prerequis": [],
+   "version": "Saut en tournant avec une jambe tendue qui passe en arc très haut. Décrit vers la gauche.",
+   "duree": "0,4 à 0,5 s en l'air",
+   "etapes": [
+    {
+     "titre": "Entre bas",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "suit",
+     "pied_droit": "glisse, plié",
+     "corps": "buste penché, bras derrière",
+     "deplacement": "vers l'avant, courbe",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "au-dessus du genou",
+     "penche": "40° vers l'avant"
+    },
+    {
+     "titre": "Pivote et monte",
+     "cap_bassin_fin": -180,
+     "appui": "gauche",
+     "pied_gauche": "pousse, se tend",
+     "pied_droit": "balance vers l'avant",
+     "corps": "bras lancés vers le haut",
+     "deplacement": "courbe serrée",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "debout",
+     "penche": "10° vers l'arrière"
+    },
+    {
+     "titre": "Jambe en arc",
+     "cap_bassin_fin": -270,
+     "appui": "gauche puis en l'air",
+     "pied_gauche": "se tend, quitte la glace",
+     "pied_droit": "tendu, passe en arc de l'extérieur vers l'intérieur, à hauteur de tête",
+     "corps": "buste qui penche à l'opposé, une main peut toucher le pied",
+     "deplacement": "sur place ou presque",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "debout, 30 à 50 cm de hauteur",
+     "penche": "25° vers l'arrière"
+    },
+    {
+     "titre": "Ferme",
+     "cap_bassin_fin": -400,
+     "appui": "en l'air",
+     "pied_gauche": "rejoint",
+     "pied_droit": "redescend",
+     "corps": "bras qui s'ouvrent",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Reçois en arrière",
+     "cap_bassin_fin": -540,
+     "appui": "droit",
+     "pied_gauche": "part derrière, tendu",
+     "pied_droit": "se pose, plié",
+     "corps": "buste en avant, bras écartés",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié",
+     "penche": "30° vers l'avant"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Faible à moyenne : une courte vidéo de spectacle, sombre et ralentie.",
+   "non_visible": "Le pied de poussée, le sens et le total de la rotation.",
+   "videos": [
+    "https://www.youtube.com/watch?v=PmKEjrpFA20"
+   ]
+  },
+  {
+   "id": "axle-kick",
+   "nom": "Axle-Kick",
+   "categorie": "Sauts",
+   "niveau": 5,
+   "prerequis": [
+    "Tornadokick"
+   ],
+   "version": "Départ en avant comme un Axel, avec un coup de pied arrière en l'air. Décrit vers la gauche.",
+   "duree": "0,4 à 0,5 s en l'air",
+   "etapes": [
+    {
+     "titre": "Glisse sur le pied gauche",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "genou plié, vers l'avant",
+     "pied_droit": "tendu loin derrière",
+     "corps": "bras derrière, buste en avant",
+     "deplacement": "vers l'avant, courbe à gauche",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié",
+     "penche": "30° vers l'avant"
+    },
+    {
+     "titre": "Balance la jambe droite devant",
+     "cap_bassin_fin": -45,
+     "appui": "gauche",
+     "pied_gauche": "pousse",
+     "pied_droit": "passe devant, genou haut puis tendu",
+     "corps": "bras lancés devant",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "debout",
+     "penche": "10° vers l'arrière"
+    },
+    {
+     "titre": "Saute et tourne",
+     "cap_bassin_fin": -270,
+     "appui": "en l'air",
+     "pied_gauche": "suit, genou plié",
+     "pied_droit": "redescend vers la glace",
+     "corps": "épaules qui tournent, bras ouverts",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "debout, 30 à 50 cm de hauteur"
+    },
+    {
+     "titre": "Coup de pied arrière",
+     "cap_bassin_fin": -450,
+     "appui": "droit, juste à la réception",
+     "pied_gauche": "frappe tendu derrière, à hauteur de hanche ou plus",
+     "pied_droit": "se pose, plié",
+     "corps": "buste penché vers l'avant, à l'opposé de la jambe",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié",
+     "penche": "50° vers l'avant"
+    },
+    {
+     "titre": "Glisse en arrière",
+     "cap_bassin_fin": -540,
+     "appui": "droit",
+     "pied_gauche": "redescend, balaye vers l'arrière",
+     "pied_droit": "glisse",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié",
+     "penche": "30° vers l'avant"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo muette, relue au ralenti ; pieds déduits du départ d'un Axel.",
+   "non_visible": "Si le coup part juste avant ou juste après la réception.",
+   "videos": [
+    "https://www.youtube.com/watch?v=5mIml0jGIzE"
+   ]
+  },
+  {
+   "id": "split-jump",
+   "nom": "Split jump",
+   "categorie": "Sauts",
+   "niveau": 5,
+   "prerequis": [
+    "180"
+   ],
+   "version": "Entrée en courbe, blocage à mi-tour, saut et grand écart, mains vers les pointes. Décrit vers la gauche.",
+   "duree": "0,5 s en l'air",
+   "etapes": [
+    {
+     "titre": "Arrive en courbe",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "suit derrière",
+     "pied_droit": "glisse, plié",
+     "corps": "buste penché, bras derrière",
+     "deplacement": "vers l'avant, courbe",
+     "origine": "S et V",
+     "contact_glace": "lames",
+     "bassin": "au-dessus du genou",
+     "penche": "40° vers l'avant"
+    },
+    {
+     "titre": "Tourne et bloque",
+     "cap_bassin_fin": -180,
+     "appui": "deux pieds",
+     "pied_gauche": "se met en travers et freine",
+     "pied_droit": "se met en travers et freine",
+     "corps": "le corps se redresse d'un coup",
+     "deplacement": "dérape puis bloque",
+     "origine": "S et V",
+     "contact_glace": "deux lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Décolle",
+     "cap_bassin_fin": -200,
+     "appui": "en l'air",
+     "pied_gauche": "pousse",
+     "pied_droit": "pousse",
+     "corps": "le blocage envoie vers le haut, bras devant",
+     "deplacement": "vers le haut",
+     "origine": "S et V",
+     "contact_glace": "rien",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Écarte",
+     "cap_bassin_fin": -240,
+     "appui": "en l'air",
+     "pied_gauche": "tendu sur le côté, à hauteur de bassin",
+     "pied_droit": "tendu de l'autre côté, à hauteur de bassin",
+     "corps": "buste penché, mains vers la pointe des patins",
+     "deplacement": "vers le haut",
+     "origine": "S et V",
+     "contact_glace": "rien",
+     "bassin": "50 à 70 cm au-dessus du niveau debout au plus haut",
+     "penche": "45° vers l'avant"
+    },
+    {
+     "titre": "Referme",
+     "cap_bassin_fin": -300,
+     "appui": "en l'air",
+     "pied_gauche": "redescend",
+     "pied_droit": "redescend",
+     "corps": "buste qui se redresse",
+     "deplacement": "redescend",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Reçois",
+     "cap_bassin_fin": -360,
+     "appui": "deux pieds",
+     "pied_gauche": "plié",
+     "pied_droit": "plié, puis glisse",
+     "corps": "bras ouverts",
+     "deplacement": "glisse",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "au genou",
+     "penche": "30° vers l'avant"
+    }
+   ],
+   "erreurs": [
+    "Écarter dès les premiers essais : travaille d'abord le blocage, puis un petit saut jambes serrées.",
+    "Pas d'échauffement ni d'étirements."
+   ],
+   "fiabilite": "Bonne : tutoriel parlé et une vidéo relue au ralenti.",
+   "non_visible": "Le total de rotation après le blocage.",
+   "videos": [
+    "https://www.youtube.com/watch?v=xI4eFHvOpq4",
+    "https://www.youtube.com/watch?v=lrwQ1GLtL6o"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,553 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "pas-de-valse",
+   "nom": "Pas de valse",
+   "anglais": "Waltz three-turn",
+   "categorie": "Pas",
+   "lame": "Patin d'acier",
+   "source_lame": "Règlement 2026-2027, p. 49, Patin d'acier : départ arrêté, trois pas de valse à gauche, puis trois à droite",
+   "prerequis": [
+    "Trois dehors avant",
+    "Croisé arrière"
+   ],
+   "version": "Un pas de valse vers la gauche. Chaque pas couvre à peu près un tiers de cercle, et tu en enchaînes trois.",
+   "etapes": [
+    {
+     "titre": "Pousse sur le dehors gauche",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit tendu derrière",
+     "buste": "tourné vers le centre du cercle",
+     "bras": "le droit devant, le gauche derrière",
+     "cap_bassin_fin": -40,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Passe le trois",
+     "appui": "gauche, avant de la lame",
+     "sens": "avant puis arrière",
+     "carre": "dehors, puis dedans",
+     "autre_pied": "le droit vient près du gauche",
+     "buste": "la tête tourne d'abord, hanches gainées sous toi",
+     "bras": "contrôlent la rotation",
+     "cap_bassin_fin": -220,
+     "deplacement": "le demi-tour se fait vers l'intérieur du cercle",
+     "pique": false,
+     "origine": "S",
+     "doute": "Le genou plie, se tend pour tourner, puis replie.",
+     "genou": "tendu",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Bloque et grandis-toi",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le droit s'étend derrière",
+     "buste": "droit, épaules bloquées",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -235,
+     "deplacement": "recule un instant sur le même cercle",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Change de pied",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche quitte la glace et s'étend",
+     "buste": "droit, regard par-dessus l'épaule vers le cercle",
+     "bras": "passent près du corps et changent de côté",
+     "cap_bassin_fin": -300,
+     "deplacement": "courbe arrière à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Côté exact des bras non précisé.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Repars en avant",
+     "appui": "droit, puis gauche",
+     "sens": "arrière puis avant",
+     "carre": "dehors, puis dehors de l'autre pied",
+     "autre_pied": "le gauche passe derrière avant de se poser",
+     "buste": "s'ouvre vers l'avant",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -480,
+     "deplacement": "nouveau tiers de cercle, un autre pas peut commencer",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Les hanches partent en balancier et déséquilibrent les épaules : tourne avec le genou qui plie et se tend.",
+    "Tu penches hors du cercle après le trois : reste au-dessus de ta carre dehors arrière."
+   ],
+   "fiabilite": "Bonne : une entraîneuse explique tout l'enchaînement. Les angles et les hauteurs sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://theartoflivingandskating.blogspot.com/2018/10/skating-technique-turns-forward-outside.html"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=0aZSTRjpPpc"
+   ],
+   "tours": null,
+   "pied_reception": null
+  },
+  {
+   "id": "salchow",
+   "nom": "Salchow",
+   "anglais": "Salchow",
+   "categorie": "Sauts",
+   "lame": "Patin National 1er degré",
+   "source_lame": "Règlement 2026-2027, p. 50, PN 1 : salchow ; deux essais possibles",
+   "prerequis": [
+    "Trois dehors avant",
+    "Saut de valse"
+   ],
+   "version": "Rotation vers la gauche, entrée par un trois dehors avant gauche. Saut de carre : on ne pique pas avec l'autre pied.",
+   "etapes": [
+    {
+     "titre": "Entre sur une longue courbe",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit tendu derrière",
+     "buste": "droit",
+     "bras": "un bras devant, un bras derrière",
+     "cap_bassin_fin": -20,
+     "deplacement": "courbe à gauche presque droite",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Passe le trois et bloque",
+     "appui": "gauche",
+     "sens": "avant puis arrière",
+     "carre": "dehors, puis dedans",
+     "autre_pied": "le droit reste tendu derrière",
+     "buste": "droit, épaules bloquées",
+     "bras": "le gauche devant, le droit derrière",
+     "cap_bassin_fin": -200,
+     "deplacement": "recule sur une courbe peu serrée",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Plie et ramène la jambe",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le droit fait un grand arc par le côté, talon en premier",
+     "buste": "droit, au-dessus du pied d'appui",
+     "bras": "se rapprochent",
+     "cap_bassin_fin": -260,
+     "deplacement": "la courbe se resserre un peu",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Monte sur la pointe et saute",
+     "appui": "gauche, qui finit sur ses pointes, puis aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le droit monte devant, puis passe sous toi",
+     "buste": "droit",
+     "bras": "serrés devant la poitrine",
+     "cap_bassin_fin": -400,
+     "deplacement": "en l'air, vers l'arrière de la courbe",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Position des bras en vol déduite.",
+     "genou": "en l'air",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Reçois sur le droit",
+     "appui": "droit, pointe puis lame",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'ouvre derrière",
+     "buste": "droit, bloqué",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -560,
+     "deplacement": "recule en courbe",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Tiens la sortie",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche tendu derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -600,
+     "deplacement": "longue courbe arrière",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "Tu lances la pointe au lieu du talon : le salchow devient un saut de valse d'un demi-tour.",
+    "Tu ne montes pas sur les pointes du pied gauche : pousse jusqu'au bout de la lame avant de quitter la glace.",
+    "Tu penches dans le trois et le pied tourne autour de toi : garde le poids au-dessus du pied gauche."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique, comparé à ses images. Les angles et les hauteurs sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://theartoflivingandskating.blogspot.com/2018/11/my-jumps.html"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=HtaJjqL64lE"
+   ],
+   "tours": "1 tour, dont une partie se fait sur la glace à l'appel",
+   "pied_reception": "droit, dehors arrière"
+  },
+  {
+   "id": "boucle",
+   "nom": "Boucle",
+   "anglais": "Loop",
+   "categorie": "Sauts",
+   "lame": "Patin National 2e degré",
+   "source_lame": "Règlement 2026-2027, p. 50, PN 2 : saut de boucle ; deux essais possibles",
+   "prerequis": [
+    "Trois dedans avant",
+    "Boucle piqué"
+   ],
+   "version": "Rotation vers la gauche, entrée par un trois dedans avant droit. Appel et réception sur le même pied.",
+   "etapes": [
+    {
+     "titre": "Entre en dedans avant",
+     "appui": "droit",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le gauche derrière",
+     "buste": "droit",
+     "bras": "un bras devant, un bras derrière",
+     "cap_bassin_fin": -30,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Passe le trois et croise",
+     "appui": "droit",
+     "sens": "avant puis arrière",
+     "carre": "dedans, puis dehors",
+     "autre_pied": "le gauche vient devant, légèrement croisé",
+     "buste": "côté gauche gardé devant",
+     "bras": "le gauche devant, le droit en arrière",
+     "cap_bassin_fin": -210,
+     "deplacement": "commence à reculer",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Attends le crochet",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche reste croisé devant",
+     "buste": "gainé, les hanches guident la courbe",
+     "bras": "le gauche devant, le droit en arrière",
+     "cap_bassin_fin": -330,
+     "deplacement": "la trace se referme en crochet vers la gauche",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Saute sans décroiser",
+     "appui": "droit, qui finit sur ses pointes, puis aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le genou gauche monte, toujours croisé devant",
+     "buste": "droit, axe côté droit",
+     "bras": "le droit descend puis remonte devant, le gauche se serre",
+     "cap_bassin_fin": -450,
+     "deplacement": "en l'air, presque sur place",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "en l'air",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Reçois sur le même pied",
+     "appui": "droit, pointe puis lame",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche encore devant",
+     "buste": "droit, bloqué",
+     "bras": "encore devant",
+     "cap_bassin_fin": -570,
+     "deplacement": "recule en courbe",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Ouvre la sortie",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche passe derrière et se tend",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -610,
+     "deplacement": "longue courbe arrière",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "L'épaule gauche part en arrière avant le saut : pousse-la vers l'intérieur du cercle et garde-la devant.",
+    "Tu sautes trop tôt : attends que la trace se referme et que tu regardes presque vers l'avant.",
+    "Tu changes de pied en l'air ou tu poses le gauche d'abord : garde les jambes croisées jusqu'à la réception."
+   ],
+   "fiabilite": "Bonne : un entraîneur l'explique en détail, comparé à ses images. Les angles et les hauteurs sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://theartoflivingandskating.blogspot.com/2018/11/my-jumps.html"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=M-hZOwdwzXk"
+   ],
+   "tours": "1 tour, dont une partie se fait sur la glace dans le crochet",
+   "pied_reception": "droit, dehors arrière"
+  },
+  {
+   "id": "mohawk-dehors-avant",
+   "nom": "Mohawk dehors avant",
+   "anglais": "Forward outside mohawk",
+   "categorie": "Pas",
+   "lame": "Patin National 2e degré",
+   "source_lame": "Règlement 2026-2027, p. 50, PN 2 : mohawk dehors avant ou dedans avant, gauche ou droit, tiré au sort",
+   "prerequis": [
+    "Mohawk dedans avant ouvert",
+    "Balancé (roulé swing)"
+   ],
+   "version": "Version droite : départ sur le dehors avant droit, arrivée sur le dehors arrière gauche. Le corps tourne vers la gauche alors que la courbe va vers la droite.",
+   "etapes": [
+    {
+     "titre": "Pars sur le dehors droit",
+     "appui": "droit",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le gauche derrière",
+     "buste": "épaule droite en avant",
+     "bras": "le droit devant, le gauche derrière",
+     "cap_bassin_fin": 20,
+     "deplacement": "courbe douce à droite, presque droite",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Cache le pied gauche derrière",
+     "appui": "droit",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le gauche ouvert, sa pointe juste derrière le talon droit",
+     "buste": "s'ouvre vers la gauche, dos au cercle",
+     "bras": "le droit devant, le gauche derrière",
+     "cap_bassin_fin": -60,
+     "deplacement": "courbe à droite",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Angle du bassin déduit.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Tourne et change de pied",
+     "appui": "droit, puis gauche",
+     "sens": "avant puis arrière",
+     "carre": "dehors, puis dehors de l'autre pied",
+     "autre_pied": "le droit s'écarte et quitte la glace",
+     "buste": "continue de tourner à gauche, puis se bloque",
+     "bras": "bloquent la rotation",
+     "cap_bassin_fin": -160,
+     "deplacement": "le pied gauche se pose dans la même direction de déplacement",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Tiens la sortie",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le droit devant, jambes proches",
+     "buste": "droit, regard hors du cercle",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -135,
+     "deplacement": "courbe arrière à droite",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Le pied libre se pose sur la lame d'appui : place-le un peu plus ouvert qu'un angle droit, juste derrière le talon.",
+    "Tu ne tournes pas assez et le nouveau pied dérape : fais pivoter le pied d'appui jusqu'à poser le gauche dans l'axe du déplacement."
+   ],
+   "fiabilite": "Bonne pour le placement des pieds et des épaules, expliqués par une entraîneuse. Les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=xQpgcEn9qTY"
+   ],
+   "tours": null,
+   "pied_reception": null
+  },
+  {
+   "id": "arabesque-pied-main",
+   "nom": "Arabesque pied-main (fenêtre)",
+   "anglais": "Catch-foot spiral",
+   "categorie": "Attitudes",
+   "lame": "Patin National 2e degré",
+   "source_lame": "Règlement 2026-2027, p. 50, PN 2 : arabesque pied-main, prise au genou ou au patin tolérée",
+   "prerequis": [
+    "Arabesque avant"
+   ],
+   "version": "En avant sur le pied gauche, la main droite tient la jambe droite.",
+   "etapes": [
+    {
+     "titre": "Prends de la vitesse",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit ou très légère courbe",
+     "pique": false,
+     "origine": "S",
+     "doute": "Carre non précisée par le règlement.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Attrape la jambe",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit monte derrière, genou plié",
+     "buste": "commence à basculer",
+     "bras": "la main droite prend le patin par le talon, pouce vers le haut, le gauche reste devant",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Le règlement accepte aussi une prise au genou.",
+     "genou": "souple",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Monte et ouvre la fenêtre",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit monte derrière, au-dessus de la tête",
+     "buste": "penché en avant, dos creusé, tête relevée",
+     "bras": "le droit tire la jambe, le gauche tendu devant",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "tendu",
+     "hauteur_libre": "plus haut"
+    },
+    {
+     "titre": "Tiens la position",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit au-dessus de la tête, la jambe et le bras dessinent la fenêtre",
+     "buste": "penché, dos creusé",
+     "bras": "le gauche tendu devant",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "V",
+     "genou": "tendu",
+     "hauteur_libre": "plus haut"
+    },
+    {
+     "titre": "Relâche doucement",
+     "appui": "gauche, puis deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit redescend derrière",
+     "buste": "se redresse",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "D",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Tu attrapes la lame par-dessus : tu risques de te couper. Tiens le patin par le talon, pouce vers le haut, comme un verre.",
+    "Le bras libre part en arrière et tu bascules vers l'avant : garde-le tendu devant toi, ventre gainé.",
+    "Tu tires sur le pied sans creuser le dos : échauffe-toi avec un grand écart ou un étirement au mur."
+   ],
+   "fiabilite": "Bonne : une entraîneuse explique la prise et la montée, et la vidéo française des lames montre la fenêtre. La descente est déduite.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=TvUJ2gmpC5c",
+    "https://www.youtube.com/watch?v=OR1IJDaS3ss",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ],
+   "tours": null,
+   "pied_reception": null
+  }
+ ]
+}

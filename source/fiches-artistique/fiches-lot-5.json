@@ -1,0 +1,384 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "cross-roll-avant",
+   "nom": "Cross roll avant",
+   "anglais": "Forward cross roll",
+   "categorie": "Pas",
+   "lame": "7e Lame",
+   "source_lame": "Règlement 2026-2027, p. 47, 7e Lame : enchaînement de cross rolls en avant",
+   "prerequis": [
+    "Croisé avant",
+    "Balancé (roulé swing)",
+    "Trois dehors avant"
+   ],
+   "version": "Un cross roll sur le pied droit, puis le même sur le gauche. Tout se fait en dehors.",
+   "etapes": [
+    {
+     "titre": "Tiens le dehors gauche",
+     "appui": "gauche, genou plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -30,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Amène le pied droit",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit vient par le côté et passe devant le gauche",
+     "buste": "droit, épaules tenues",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -45,
+     "deplacement": "fin de la courbe à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Croise et pousse",
+     "appui": "gauche, puis droit, genou plié",
+     "sens": "avant",
+     "carre": "dehors, puis dehors de l'autre pied",
+     "autre_pied": "le gauche pousse sur sa carre dehors, sous le corps",
+     "buste": "l'inclinaison passe d'une courbe à l'autre",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -20,
+     "deplacement": "la courbe change de côté",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Tiens le dehors droit",
+     "appui": "droit, genou plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le gauche tendu derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 30,
+     "deplacement": "courbe à droite",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Recommence de l'autre côté",
+     "appui": "droit, puis gauche",
+     "sens": "avant",
+     "carre": "dehors, puis dehors de l'autre pied",
+     "autre_pied": "le gauche passe à son tour devant le droit",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "la courbe change de côté",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Tu pousses sur la carre intérieure : c'est alors un croisé ordinaire.",
+    "Tu pousses avec la pointe, ou elle accroche en fin de poussée. Le règlement demande aussi de respecter les carres.",
+    "La jambe libre revient trop vite, sans s'étendre."
+   ],
+   "fiabilite": "Moyenne : une définition fédérale canadienne et le début d'une leçon écrite, comparés à des images de tutoriel sans le son. Les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://joomladev.skatecanada.ca/index.php/en-ca/other-categories/defined-terms/101-cross-roll.html",
+    "https://icoachskating.com/figure-skating-moves-forward-cross-strokes-karen-olson/"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=hLDIVw53Qus",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "cafetiere",
+   "nom": "Cafetière",
+   "anglais": "Shoot the duck",
+   "categorie": "Attitudes",
+   "lame": "7e Lame",
+   "source_lame": "Règlement 2026-2027, p. 47, 7e Lame : cafetière, en avant ou en arrière",
+   "prerequis": [
+    "Glisse accroupie sur deux pieds",
+    "Cigogne avant"
+   ],
+   "version": "En avant, appui sur le pied gauche.",
+   "etapes": [
+    {
+     "titre": "Prends de la vitesse",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles",
+     "buste": "droit",
+     "bras": "devant toi",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Descends accroupie",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles",
+     "buste": "penché, épaules au-dessus des genoux, hanches près des chevilles",
+     "bras": "devant toi",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Tends la jambe droite",
+     "appui": "gauche, genou très plié, poids au milieu de la lame",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit s'avance devant, au-dessus de la glace",
+     "buste": "penché, épaules au-dessus du genou",
+     "bras": "la main droite attrape le haut du patin, derrière la pointe",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Tiens la position",
+     "appui": "gauche, fesses juste au-dessus du talon",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit tendu devant, sans toucher la glace",
+     "buste": "penché, épaules, genou et milieu de lame alignés",
+     "bras": "devant toi",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Remonte",
+     "appui": "gauche, puis deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit revient à côté du gauche",
+     "buste": "se redresse",
+     "bras": "devant toi",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "D",
+     "doute": "La remontée n'est pas décrite par la source."
+    }
+   ],
+   "erreurs": [
+    "Le poids part sur le talon et tu tombes en arrière.",
+    "Le poids part sur la pointe et tu bascules en avant.",
+    "Le talon du pied tendu accroche la glace : garde ce pied fléchi.",
+    "Tu ne descends pas assez : la cheville doit passer sous les fesses."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique. La vidéo française des lames montre cette même position sous le nom « cafetière ». La remontée est déduite.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=TENZbpWASjY",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "saut-de-trois",
+   "nom": "Saut de trois",
+   "anglais": "Three jump",
+   "categorie": "Sauts",
+   "lame": "7e Lame",
+   "source_lame": "Règlement 2026-2027, p. 47, 7e Lame : saut de trois sur chaque pied",
+   "prerequis": [
+    "Trois dehors avant",
+    "Saut de valse"
+   ],
+   "version": "Un trois dehors avant gauche, mais sauté : appel et réception sur le même pied. Au test, il se fait sur chaque pied.",
+   "etapes": [
+    {
+     "titre": "Entre sur la courbe",
+     "appui": "gauche, genou plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit derrière",
+     "buste": "droit",
+     "bras": "un bras devant, un bras derrière",
+     "cap_bassin_fin": -30,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Pousse vers le haut",
+     "appui": "gauche, genou qui se tend",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit reste près de la jambe d'appui",
+     "buste": "droit, commence à tourner à gauche",
+     "bras": "se rapprochent",
+     "cap_bassin_fin": -70,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "V",
+     "doute": "Geste de la jambe libre lu sur peu d'images."
+    },
+    {
+     "titre": "Vole",
+     "appui": "aucun, en l'air",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le droit derrière, proche",
+     "buste": "droit, tourne à gauche",
+     "bras": "près du corps",
+     "cap_bassin_fin": -180,
+     "deplacement": "demi-tour, très bas",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Reçois sur le même pied",
+     "appui": "gauche, genou plié",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le droit s'étend derrière",
+     "buste": "droit, épaules bloquées",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -220,
+     "deplacement": "recule en courbe",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Tiens la sortie",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le droit tendu",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -245,
+     "deplacement": "courbe arrière tenue",
+     "pique": false,
+     "origine": "V"
+    }
+   ],
+   "erreurs": [
+    "Tu retombes sur l'autre pied : c'est alors un saut de valse.",
+    "Tu tournes sur la glace avant de sauter.",
+    "Les épaules continuent de tourner à la réception."
+   ],
+   "fiabilite": "Moyenne : Wikipédia le décrit comme un virage trois sauté, reçu sur la carre opposée. Les images montrent une rotation à gauche reçue sur le pied gauche. Attention, certains tutoriels anglais appellent « 3 jump » le saut de valse. Les erreurs sont déduites. À faire confirmer.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "pirouette-dehors-arriere",
+   "nom": "Pirouette debout dehors arrière",
+   "anglais": "Back upright spin",
+   "categorie": "Pirouettes",
+   "lame": "8e Lame",
+   "source_lame": "Règlement 2026-2027, p. 47, 8e Lame : pirouette debout démarrée en dehors arrière, 2 tours au moins",
+   "prerequis": [
+    "Pirouette debout sur un pied",
+    "Trois dedans avant"
+   ],
+   "version": "Rotation vers la gauche sur le pied droit, entrée par un trois dedans avant droit.",
+   "etapes": [
+    {
+     "titre": "Entre sur un demi-cercle",
+     "appui": "droit, genou plié",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le gauche derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -150,
+     "deplacement": "demi-cercle complet à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Passe le trois",
+     "appui": "droit",
+     "sens": "avant puis arrière",
+     "carre": "dedans, puis dehors",
+     "autre_pied": "le gauche passe devant la jambe d'appui",
+     "buste": "droit, gainé",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -360,
+     "deplacement": "la glisse s'arrête, tu commences à tourner",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Trouve l'appui",
+     "appui": "droit, avant arrondi de la lame, côté petit orteil",
+     "sens": "sur place",
+     "carre": "dehors",
+     "autre_pied": "le gauche croisé devant",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -540,
+     "deplacement": "sur place",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Serre",
+     "appui": "droit",
+     "sens": "sur place",
+     "carre": "dehors",
+     "autre_pied": "le gauche se rapproche d'abord",
+     "buste": "droit, gainé",
+     "bras": "ils se serrent ensuite",
+     "cap_bassin_fin": -1080,
+     "deplacement": "sur place, 2 tours au total",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Sors",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'ouvre derrière",
+     "buste": "droit, rotation bloquée",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -1170,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Tu tournes sur le milieu ou l'arrière de la lame : elle passe à plat ou en dedans.",
+    "Le demi-cercle d'entrée est trop court et la pirouette manque d'élan.",
+    "Tu serres les bras avant la jambe."
+   ],
+   "fiabilite": "Bonne pour l'entrée, l'appui et la position, expliqués par des entraîneurs. Les angles sont déduits. Pour débuter, la source propose aussi une entrée par pivot arrière.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=VFuidrhcqFk",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  }
+ ]
+}

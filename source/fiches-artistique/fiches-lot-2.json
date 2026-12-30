@@ -1,0 +1,668 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "citron-avant",
+   "nom": "Citron avant",
+   "anglais": "Forward swizzle",
+   "categorie": "Pas",
+   "lame": "1re Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 1re Lame : enchaînement de citrons avant",
+   "prerequis": [
+    "Glisser debout sur deux pieds"
+   ],
+   "version": "En ligne droite, un citron complet. À enchaîner sans s'arrêter.",
+   "etapes": [
+    {
+     "titre": "Pars en V",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "talons joints, pointes ouvertes",
+     "buste": "droit",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "presque à l'arrêt",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Plie et ouvre",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "dedans des deux pieds",
+     "autre_pied": "les deux pieds s'écartent en même temps, sans quitter la glace",
+     "buste": "droit, genoux pliés",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Arrête l'écart",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "dedans des deux pieds",
+     "autre_pied": "pieds un peu plus larges que les épaules, jambes presque tendues",
+     "buste": "droit",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "La largeur exacte n'est pas donnée : trop large, on reste coincé."
+    },
+    {
+     "titre": "Rentre les pointes",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "dedans des deux pieds",
+     "autre_pied": "les pointes se tournent l'une vers l'autre, les pieds se rapprochent",
+     "buste": "droit",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "La source ne nomme que la carre de l'ouverture."
+    },
+    {
+     "titre": "Referme",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds joints et parallèles, prêts à repartir",
+     "buste": "droit, genoux souples",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V"
+    }
+   ],
+   "erreurs": [
+    "Tu restes à plat ou sur la carre extérieure : le pied ne pousse pas. Appuie sur l'intérieur.",
+    "Tu ouvres trop grand et tu restes bloquée, jambes écartées.",
+    "Tu ne refermes pas jusqu'au bout avant de recommencer.",
+    "Tu regardes tes pieds et le buste tombe en avant."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique et la vidéo des lames montre la même chose.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=PFnInrLvlc4",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "chasse-neige",
+   "nom": "Chasse-neige",
+   "anglais": "Snowplow",
+   "categorie": "Pas",
+   "lame": "1re Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 1re Lame : chasse-neige à l'arrêt ; en 2e Lame, il termine le slalom",
+   "prerequis": [
+    "Glisser debout sur deux pieds"
+   ],
+   "version": "Sur deux pieds, en ligne droite, avec un peu d'élan. En 1re Lame, le geste se montre à l'arrêt.",
+   "etapes": [
+    {
+     "titre": "Glisse sur deux pieds",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles, sous les hanches",
+     "buste": "droit",
+     "bras": "sur les côtés ou devant",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit, lentement",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Plie les genoux",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles, poids au milieu de la lame",
+     "buste": "droit, sans casser à la taille",
+     "bras": "sur les côtés ou devant",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Pousse les talons dehors",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "presque plat, à peine dedans",
+     "autre_pied": "les talons s'écartent plus que les pointes : les pieds forment un V à l'envers",
+     "buste": "droit, regard devant",
+     "bras": "sur les côtés ou devant",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit, ça ralentit",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Racle la glace",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "presque plat, à peine dedans",
+     "autre_pied": "les lames raclent et poussent un peu de neige de chaque côté",
+     "buste": "droit, genoux pliés",
+     "bras": "sur les côtés ou devant",
+     "cap_bassin_fin": 0,
+     "deplacement": "presque plus rien",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Arrêt",
+     "appui": "deux pieds",
+     "sens": "sur place",
+     "carre": "presque plat",
+     "autre_pied": "pieds écartés, pointes vers l'intérieur",
+     "buste": "droit",
+     "bras": "sur les côtés ou devant",
+     "cap_bassin_fin": 0,
+     "deplacement": "arrêt",
+     "pique": false,
+     "origine": "S et V"
+    }
+   ],
+   "erreurs": [
+    "Tu appuies trop sur la carre intérieure : la lame mord et tu pars en avant. Reste presque à plat.",
+    "Les pieds restent trop parallèles : la lame ne racle pas.",
+    "Tu te penches à la taille ou tu regardes tes pieds.",
+    "Tu essaies avec de la vitesse avant d'avoir fait le geste à la balustrade."
+   ],
+   "fiabilite": "Bonne : deux entraîneuses disent la même chose, et la vidéo des lames montre le geste à l'arrêt.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=rhQY1_bTjVs",
+    "https://www.youtube.com/watch?v=PFnInrLvlc4",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "petit-saut-sur-place",
+   "nom": "Petit saut sur place",
+   "anglais": "Two-foot hop",
+   "categorie": "Sauts",
+   "lame": "1re Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 1re Lame : petit saut sur place",
+   "prerequis": [
+    "Tenir debout à l'arrêt, genoux souples"
+   ],
+   "version": "À l'arrêt, sur deux pieds, sans tourner.",
+   "etapes": [
+    {
+     "titre": "Place-toi",
+     "appui": "deux pieds",
+     "sens": "sur place",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles, sous les hanches",
+     "buste": "droit",
+     "bras": "devant toi, à hauteur de taille",
+     "cap_bassin_fin": 0,
+     "deplacement": "aucun",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Plie",
+     "appui": "deux pieds",
+     "sens": "sur place",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles",
+     "buste": "droit, poids au milieu de la lame",
+     "bras": "devant toi",
+     "cap_bassin_fin": 0,
+     "deplacement": "aucun",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Saute",
+     "appui": "aucun, en l'air",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "les deux pieds quittent la glace ensemble, de quelques centimètres",
+     "buste": "droit, regard devant",
+     "bras": "ils accompagnent vers le haut",
+     "cap_bassin_fin": 0,
+     "deplacement": "vers le haut",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Le mouvement des bras est déduit."
+    },
+    {
+     "titre": "Réception",
+     "appui": "deux pieds",
+     "sens": "sur place",
+     "carre": "plat",
+     "autre_pied": "la pointe touche d'abord, puis l'avant du pied, puis la lame",
+     "buste": "droit",
+     "bras": "devant toi",
+     "cap_bassin_fin": 0,
+     "deplacement": "aucun",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Amortis",
+     "appui": "deux pieds",
+     "sens": "sur place",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles",
+     "buste": "droit, genoux pliés",
+     "bras": "devant toi",
+     "cap_bassin_fin": 0,
+     "deplacement": "aucun",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Tu retombes jambes raides : plie en arrivant.",
+    "Tu retombes sur les talons.",
+    "Tu regardes la glace et le buste part en avant.",
+    "Un pied décolle avant l'autre."
+   ],
+   "fiabilite": "Bonne pour le geste, expliqué par une entraîneuse. Les erreurs 3 et 4 sont déduites.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=PFnInrLvlc4",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "slalom-avant",
+   "nom": "Slalom avant",
+   "anglais": "Forward slalom",
+   "categorie": "Pas",
+   "lame": "2e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 2e Lame : déplacement avant en slalom, mains sur les hanches, avec arrêt chasse-neige",
+   "prerequis": [
+    "Citron avant",
+    "Chasse-neige"
+   ],
+   "version": "Pieds serrés et parallèles, une courbe à gauche puis une à droite. Au test, les mains restent sur les hanches.",
+   "etapes": [
+    {
+     "titre": "Prends de l'élan",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles, serrés",
+     "buste": "droit, face à la marche",
+     "bras": "mains sur les hanches",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Plie et tourne à gauche",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "gauche dehors, droit dedans",
+     "autre_pied": "les deux pieds tournent ensemble, serrés",
+     "buste": "épaules face à la marche, seules les hanches tournent",
+     "bras": "mains sur les hanches",
+     "cap_bassin_fin": -30,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Remonte au centre",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat, le temps de changer",
+     "autre_pied": "pieds serrés",
+     "buste": "épaules face à la marche, jambes qui se tendent",
+     "bras": "mains sur les hanches",
+     "cap_bassin_fin": 0,
+     "deplacement": "retour vers la ligne",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Plie et tourne à droite",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "droit dehors, gauche dedans",
+     "autre_pied": "les deux pieds tournent ensemble, serrés",
+     "buste": "épaules face à la marche",
+     "bras": "mains sur les hanches",
+     "cap_bassin_fin": 30,
+     "deplacement": "courbe à droite",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Reviens et enchaîne",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds serrés",
+     "buste": "épaules face à la marche, jambes qui se tendent",
+     "bras": "mains sur les hanches",
+     "cap_bassin_fin": 0,
+     "deplacement": "retour vers la ligne",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Tout le corps tourne : garde les épaules face à la marche.",
+    "Tu te plies à la taille au lieu de plier les genoux.",
+    "Tu passes sur les pointes et ça accroche.",
+    "Les pieds s'écartent."
+   ],
+   "fiabilite": "Bonne pour les pieds et le buste. L'angle de 30° est déduit. La source garde les mains devant ; les mains sur les hanches viennent du règlement et de la vidéo des lames.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=Q6pW8m7qJhA",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "citron-arriere",
+   "nom": "Citron arrière",
+   "anglais": "Backward swizzle",
+   "categorie": "Pas",
+   "lame": "2e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 2e Lame : enchaînement de citrons arrière",
+   "prerequis": [
+    "Citron avant",
+    "Reculer en levant les pieds"
+   ],
+   "version": "En ligne droite, un citron complet. À enchaîner.",
+   "etapes": [
+    {
+     "titre": "Pointes jointes",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "plat",
+     "autre_pied": "pointes proches, talons ouverts",
+     "buste": "droit",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "presque à l'arrêt",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Plie et pousse",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "dedans des deux pieds",
+     "autre_pied": "les deux pieds s'écartent, talons devant dans le sens du recul",
+     "buste": "droit, genoux pliés, poids sur l'avant de la lame sans la pointe",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit en reculant",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Au plus large",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "dedans des deux pieds",
+     "autre_pied": "pieds plus larges que les épaules",
+     "buste": "droit",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit en reculant",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Remonte et serre",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "dedans des deux pieds",
+     "autre_pied": "les talons se rapprochent, les jambes se tendent",
+     "buste": "droit",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit en reculant",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Carre de la fermeture non nommée par la source."
+    },
+    {
+     "titre": "Pieds parallèles",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "plat",
+     "autre_pied": "pieds proches et parallèles, sans cogner les talons",
+     "buste": "droit, genoux souples",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit en reculant",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Les pointes de lame traînent : poids sur l'avant de la lame, mais pas sur les dents.",
+    "Les genoux restent raides.",
+    "Tu cognes les talons en refermant : ramène les pieds parallèles.",
+    "Tu te penches pour regarder tes pieds."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique, la vidéo des lames le montre.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=dZsfWfYxqzw",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "fente-laterale-avant",
+   "nom": "Fente latérale avant",
+   "anglais": "",
+   "categorie": "Pas",
+   "lame": "2e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 2e Lame : enchaînement de fentes latérales en dehors avant, 4 au moins, sur un cercle, dans un sens puis dans l'autre",
+   "prerequis": [
+    "Citron avant",
+    "Slalom avant"
+   ],
+   "version": "Sur un cercle vers la gauche : le pied gauche reste à l'intérieur du cercle.",
+   "etapes": [
+    {
+     "titre": "Pieds joints",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "penchée vers le cercle : gauche dehors, droit dedans",
+     "autre_pied": "pieds proches et parallèles",
+     "buste": "droit, légèrement incliné vers le centre",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "V",
+     "doute": "Carre du pied droit déduite."
+    },
+    {
+     "titre": "Plie",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "gauche dehors, droit dedans",
+     "autre_pied": "pieds encore proches",
+     "buste": "droit, genoux pliés",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -10,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "V"
+    },
+    {
+     "titre": "Pousse sur le côté",
+     "appui": "gauche, genou plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit pousse avec la carre intérieure et s'écarte sur le côté",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -25,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "V"
+    },
+    {
+     "titre": "Tiens la fente",
+     "appui": "gauche, genou plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "jambe droite tendue sur le côté, un peu derrière, patin au ras de la glace",
+     "buste": "droit, incliné vers le centre avec tout le corps",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -45,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "V",
+     "doute": "Sur les images, le patin tendu paraît encore toucher la glace. Aucune source écrite ne le précise."
+    },
+    {
+     "titre": "Ramène",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "gauche dehors, droit dedans",
+     "autre_pied": "le droit revient à côté du gauche, jambes qui se tendent",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -60,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "V"
+    }
+   ],
+   "erreurs": [
+    "Le pied gauche passe à plat : l'exercice se fait sur le dehors.",
+    "Tu pousses vers l'arrière avec la pointe au lieu de pousser sur le côté.",
+    "Le genou d'appui reste tendu : la fente ne se voit pas.",
+    "Tu ne ramènes pas les pieds joints entre deux fentes."
+   ],
+   "fiabilite": "Moyenne : aucun texte d'explication trouvé. Tout vient du règlement (dehors, cercle, 4 au moins) et des images de la vidéo des lames. Les erreurs sont déduites. À faire confirmer par un entraîneur.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "cigogne-avant",
+   "nom": "Cigogne avant",
+   "anglais": "Forward one-foot glide",
+   "categorie": "Pas",
+   "lame": "2e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 2e Lame : cigogne avant tenue 3 secondes au moins sur chaque pied, bras maintenus",
+   "prerequis": [
+    "Glisser sur deux pieds 3 à 4 secondes"
+   ],
+   "version": "Appui sur le pied gauche, en ligne droite.",
+   "etapes": [
+    {
+     "titre": "Prends de l'élan",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Glisse pieds serrés",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds proches, écart des épaules ou moins, pendant 2 secondes",
+     "buste": "droit, ventre serré, genoux souples",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Passe sur le gauche",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit se lève à peine de la glace",
+     "buste": "droit, épaules de niveau, tête, hanche et genou au-dessus du pied gauche",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "L'alignement tête, hanche, genou vient d'une autre leçon de glisse sur un pied."
+    },
+    {
+     "titre": "Tiens 3 secondes",
+     "appui": "gauche, genou souple",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit levé à côté de la jambe d'appui",
+     "buste": "droit, regard devant",
+     "bras": "ouverts, immobiles",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Hauteur du pied levé : estimée d'après les images."
+    },
+    {
+     "titre": "Repose",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit revient à côté du gauche",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Une épaule tombe quand le pied se lève : garde-les de niveau.",
+    "Tu regardes tes pieds : le poids passe sur la pointe et tu trébuches.",
+    "Le genou d'appui est bloqué.",
+    "Les bras bougent ou partent vers la glace : au test, ils doivent rester en place."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique, la vidéo des lames le montre.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=iU5cVON1n2g",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  }
+ ]
+}

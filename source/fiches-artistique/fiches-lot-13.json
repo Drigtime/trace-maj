@@ -1,0 +1,367 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "araignee",
+   "nom": "Araignée",
+   "anglais": "",
+   "categorie": "Attitudes",
+   "lame": "Patin National 10e degré",
+   "source_lame": "Règlement 2026-2027, p. 53, PN 10 : araignée, grand aigle ou Y avant, au choix",
+   "prerequis": [
+    "Dedans Giletti (cygne)"
+   ],
+   "version": "En dedans avant sur le pied gauche : la courbe va à droite. C'est le cygne, buste couché.",
+   "etapes": [
+    {
+     "titre": "Entre comme pour le cygne",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le droit derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 25,
+     "deplacement": "courbe à droite",
+     "pique": false,
+     "origine": "D",
+     "doute": "L'entrée n'est pas décrite par la source.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Descends et croise",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le droit s'allonge derrière et croise la trace",
+     "buste": "commence à se pencher",
+     "bras": "descendent",
+     "cap_bassin_fin": 60,
+     "deplacement": "courbe à droite",
+     "pique": false,
+     "origine": "S",
+     "doute": "La source dit « croisée » sans préciser devant ou derrière : derrière est une déduction.",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Couche-toi sur la glace",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le droit tendu et croisé",
+     "buste": "allongé très bas vers l'avant",
+     "bras": "écartés, posés sur la glace",
+     "cap_bassin_fin": 120,
+     "deplacement": "longue courbe à droite",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Remonte",
+     "appui": "gauche, puis deux pieds",
+     "sens": "avant",
+     "carre": "dedans, puis plat",
+     "autre_pied": "le droit revient à côté",
+     "buste": "se redresse",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": 140,
+     "deplacement": "fin de la courbe",
+     "pique": false,
+     "origine": "D",
+     "genou": "souple",
+     "hauteur_libre": "au sol"
+    }
+   ],
+   "erreurs": [
+    "Le buste reste droit : c'est alors le cygne. Descends-le jusqu'à pouvoir poser les mains.",
+    "Tu appuies tout le poids sur les mains : garde-le sur la jambe pliée, les mains ne font qu'effleurer."
+   ],
+   "fiabilite": "Faible : une seule source écrite, courte, sans vidéo trouvée. Les erreurs, l'entrée et la sortie sont déduites. À faire confirmer.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_attitudes_et_mouvements_de_transition_de_patinage_artistique"
+   ],
+   "videos": [],
+   "tours": null,
+   "pied_reception": null
+  },
+  {
+   "id": "grand-aigle",
+   "nom": "Grand aigle (dehors)",
+   "anglais": "Outside spread eagle",
+   "categorie": "Attitudes",
+   "lame": "Patin National 10e degré",
+   "source_lame": "Règlement 2026-2027, p. 53, PN 10 : araignée, grand aigle ou Y avant, au choix",
+   "prerequis": [
+    "Petit aigle (dedans)",
+    "Fente Ina Bauer"
+   ],
+   "version": "Pied gauche devant, déplacement vers ta gauche, dos au centre du cercle.",
+   "etapes": [
+    {
+     "titre": "Recule en dehors",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche levé, prêt à s'ouvrir",
+     "buste": "ouvert, dos fort vers le cercle",
+     "bras": "le gauche vers l'avant du déplacement, le droit derrière",
+     "cap_bassin_fin": -30,
+     "deplacement": "courbe arrière à gauche, après des croisés arrière",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Ouvre et pose le talon gauche",
+     "appui": "droit, puis deux pieds",
+     "sens": "arrière puis de côté",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'ouvre comme une porte et se pose du talon vers la pointe",
+     "buste": "dos au centre du cercle",
+     "bras": "ouverts",
+     "cap_bassin_fin": -145,
+     "deplacement": "glisse vers ta gauche en courbe",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Tiens le grand aigle",
+     "appui": "deux pieds, talons face à face, pointes vers l'extérieur",
+     "sens": "de côté",
+     "carre": "dehors",
+     "autre_pied": "aucun, les deux pieds portent",
+     "buste": "penché vers le centre, bassin rentré, fessiers serrés",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -230,
+     "deplacement": "longue courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Reviens en arrière",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche quitte la glace",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -165,
+     "deplacement": "courbe arrière à gauche",
+     "pique": false,
+     "origine": "D",
+     "doute": "La sortie n'est pas décrite par la source.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Les fesses partent en arrière : c'est normal au début, puis rentre le bassin et monte par les cuisses.",
+    "Tu ouvres les pieds en forçant sur les genoux ou les chevilles : l'ouverture vient des hanches.",
+    "Les genoux plient et tu perds la carre dehors : tends les jambes et penche tout le corps vers le centre."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail et Wikipédia confirme la position. Les images n'ont pas été étudiées de près, les angles et la sortie sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_attitudes_et_mouvements_de_transition_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=7wN1fI8fTrY",
+    "https://www.youtube.com/watch?v=yZW4LtiloDc"
+   ],
+   "tours": null,
+   "pied_reception": null
+  },
+  {
+   "id": "y-avant",
+   "nom": "Y avant",
+   "anglais": "Y spiral",
+   "categorie": "Attitudes",
+   "lame": "Patin National 10e degré",
+   "source_lame": "Règlement 2026-2027, p. 53, PN 10 : araignée, grand aigle ou Y avant, à gauche ou à droite",
+   "prerequis": [
+    "Arabesque pied-main (fenêtre)"
+   ],
+   "version": "En avant sur le pied gauche, jambe droite levée sur le côté et tenue par la main droite.",
+   "etapes": [
+    {
+     "titre": "Prends de la vitesse",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit prêt à monter",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit ou très légère courbe",
+     "pique": false,
+     "origine": "D",
+     "doute": "Carre non précisée par le règlement.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Attrape le pied",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le genou droit monte plié devant et sur le côté, cuisse à hauteur de hanche ; le pied pend sous le genou, jamais derrière la fesse",
+     "buste": "droit",
+     "bras": "le bras droit descend à l'intérieur du genou ; la main droite entoure l'arrière du talon, doigts sous la semelle, devant la lame",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "V",
+     "genou": "souple",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Déplie sur le côté",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "le droit s'ouvre et se tend, à l'horizontale puis vers le haut, pied plus haut que la tête",
+     "buste": "penche un peu du côté opposé à la jambe levée",
+     "bras": "le droit presque tendu tient le talon, le gauche ouvert : le corps dessine un Y",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "V",
+     "genou": "tendu",
+     "hauteur_libre": "plus haut"
+    },
+    {
+     "titre": "Relâche",
+     "appui": "gauche, puis deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "la main lâche en haut, le droit redescend tendu sur le côté",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "V",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "La jambe d'appui reste pliée : tends-la avant de chercher de la hauteur.",
+    "Tu glisses sur la pointe : ramène le poids au milieu de la lame.",
+    "La hanche ne s'ouvre pas : assouplis d'abord hanche et arrière de cuisse au mur."
+   ],
+   "fiabilite": "Bonne pour la prise et la montée, vues sur deux vidéos (OR1IJDaS3ss à 2:44, kyE6jiSTiEo à 0:11). Place exacte du pouce non visible. La carre est déduite.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_attitudes_et_mouvements_de_transition_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=OR1IJDaS3ss",
+    "https://www.youtube.com/watch?v=kyE6jiSTiEo"
+   ],
+   "tours": null,
+   "pied_reception": null
+  },
+  {
+   "id": "pirouette-royale",
+   "nom": "Pirouette royale",
+   "anglais": "",
+   "categorie": "Pirouettes",
+   "lame": "Patin National 10e degré",
+   "source_lame": "Règlement 2026-2027, p. 53, PN 10 : pirouette royale, six tours au moins (test des filles)",
+   "prerequis": [
+    "Pirouette attitude",
+    "Arabesque royale"
+   ],
+   "version": "Rotation vers la gauche sur le pied gauche. La main gauche tient le pied droit.",
+   "etapes": [
+    {
+     "titre": "Installe la pirouette attitude",
+     "appui": "gauche, avant arrondi de la lame",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit derrière, genou plié",
+     "buste": "droit",
+     "bras": "le gauche descend chercher le pied",
+     "cap_bassin_fin": -720,
+     "deplacement": "sur place, 2 tours",
+     "pique": false,
+     "origine": "D",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas. L'entrée est celle de la pirouette attitude, par déduction.",
+     "genou": "tendu",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Prends le pied opposé",
+     "appui": "gauche",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit plié derrière, talon vers la main gauche",
+     "buste": "droit, légèrement tourné vers la gauche",
+     "bras": "la main gauche prend le patin droit, pouce vers le haut",
+     "cap_bassin_fin": -1080,
+     "deplacement": "sur place",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied non précisée par la source.",
+     "genou": "tendu",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Tourne en royale",
+     "appui": "gauche",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit tenu derrière par la main gauche",
+     "buste": "droit, dos creusé",
+     "bras": "le gauche tient le pied, le droit s'arrondit",
+     "cap_bassin_fin": -3240,
+     "deplacement": "sur place, 6 tours",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Lâche et sors",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'ouvre derrière",
+     "buste": "droit, rotation bloquée",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -3420,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "D",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "Tu prends le pied avec la main du même côté : c'est alors la pirouette pied dans la main, ou fenêtre.",
+    "Tu attrapes le pied avant d'être centré : stabilise d'abord l'attitude."
+   ],
+   "fiabilite": "Faible : Wikipédia ne donne que la prise, main gauche et pied droit. L'entrée, la hauteur et la sortie sont déduites. À faire confirmer.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_pirouettes_de_patinage_artistique"
+   ],
+   "videos": [],
+   "tours": "6 tours au moins",
+   "pied_reception": "droit, dehors arrière (sortie)"
+  }
+ ]
+}

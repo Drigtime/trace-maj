@@ -1,0 +1,638 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite (sens horaire vu de dessus), négatif vers la gauche. S = dit ou écrit dans une source, V = vu sur les images d'une vidéo, D = déduit. Une seule version est décrite, l'autre est son miroir. Les carres ne sont données que si une source les nomme. bassin : debout, demi-plié, au genou, au ras. penche : inclinaison du corps estimée à l'œil.",
+ "note": "Freinages, 8 figures. Pas de source trouvée pour Cannon Stop. Piste non confirmée : un freinage accroupi sur un pied, montré sous le nom Shoot the duck stop (ikmmmSHbSRc à 2:57).",
+ "fiches": [
+  {
+   "id": "split-stop-talons",
+   "nom": "Split-Stop (Heel-Heel)",
+   "categorie": "Freinages",
+   "niveau": 4,
+   "prerequis": [
+    "V-Stop"
+   ],
+   "version": "En reculant, jambes ouvertes de chaque côté, sur les deux talons.",
+   "duree": "environ 5 s de glisse",
+   "etapes": [
+    {
+     "titre": "Recule",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "sous le bassin",
+     "pied_droit": "sous le bassin",
+     "corps": "genoux souples",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Commence à ouvrir",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "s'écarte à gauche, pointe tournée vers la gauche",
+     "pied_droit": "s'écarte à droite, pointe tournée vers la droite",
+     "corps": "buste droit",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Passe sur les talons",
+     "cap_bassin_fin": 0,
+     "appui": "deux talons",
+     "pied_gauche": "pointe levée d'environ 40°",
+     "pied_droit": "pointe levée d'environ 40°",
+     "corps": "jambes tendues, bras écartés",
+     "deplacement": "vers l'arrière, ralentit",
+     "origine": "V",
+     "contact_glace": "talons",
+     "bassin": "demi-hauteur"
+    },
+    {
+     "titre": "Tiens l'écart",
+     "cap_bassin_fin": 0,
+     "appui": "deux talons",
+     "pied_gauche": "tendu à gauche",
+     "pied_droit": "tendu à droite, environ 100° entre les jambes",
+     "corps": "mains vers la tête ou bras ouverts",
+     "deplacement": "freine",
+     "origine": "V",
+     "contact_glace": "talons",
+     "bassin": "entre genou et hanche",
+     "penche": "droit ou 10° vers l'avant"
+    },
+    {
+     "titre": "Referme",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "revient à plat",
+     "pied_droit": "revient à plat",
+     "corps": "se redresse",
+     "deplacement": "presque arrêté",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Bonne pour la position ; une vidéo sans explication.",
+   "non_visible": "Quelle partie du talon frotte.",
+   "videos": [
+    "https://www.youtube.com/watch?v=43fW4vzTpqU"
+   ]
+  },
+  {
+   "id": "split-stop-talon-pointe",
+   "nom": "Split-Stop (Heel-Toe)",
+   "categorie": "Freinages",
+   "niveau": 4,
+   "prerequis": [],
+   "version": "Grand écart, une main posée. Pied droit devant sur le talon, pied gauche derrière sur la pointe.",
+   "duree": "environ 5 s",
+   "etapes": [
+    {
+     "titre": "Glisse et baisse-toi",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "derrière",
+     "pied_droit": "devant",
+     "corps": "buste penché, main vers la glace",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "50° vers l'avant"
+    },
+    {
+     "titre": "Ouvre les jambes",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds et une main",
+     "pied_gauche": "recule sur la pointe",
+     "pied_droit": "avance sur le talon",
+     "corps": "la main se pose sous le bassin",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "pointe gauche, talon droit, une main",
+     "bassin": "juste au-dessus du genou",
+     "penche": "70° vers l'avant",
+     "main": "sous le bassin, entre les jambes"
+    },
+    {
+     "titre": "Tiens le grand écart",
+     "cap_bassin_fin": 0,
+     "appui": "talon droit, pointe gauche, main",
+     "pied_gauche": "tendu derrière, sur la pointe",
+     "pied_droit": "tendu devant, talon posé, pointe levée",
+     "corps": "l'autre bras vers le haut ou l'arrière",
+     "deplacement": "freine",
+     "origine": "V",
+     "contact_glace": "pointe gauche, talon droit, une main",
+     "bassin": "juste au-dessus du genou",
+     "penche": "75° vers l'avant",
+     "main": "sous le bassin"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "revient",
+     "pied_droit": "revient à plat",
+     "corps": "pousse sur la main",
+     "deplacement": "arrêté",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une courte vidéo sans explication. Main probable : gauche (D).",
+   "non_visible": "Quelle main touche la glace.",
+   "videos": [
+    "https://www.youtube.com/watch?v=QR0cJ-B6u8Y"
+   ]
+  },
+  {
+   "id": "inward-toe-stop",
+   "nom": "Inward Toe Stop",
+   "categorie": "Freinages",
+   "niveau": 5,
+   "prerequis": [],
+   "version": "En reculant, sur l'avant des deux lames, pointes tournées vers l'intérieur.",
+   "duree": "environ 4 s",
+   "etapes": [
+    {
+     "titre": "Recule",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "écart de hanches",
+     "pied_droit": "écart de hanches",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Fléchis",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "se rapproche",
+     "pied_droit": "se rapproche",
+     "corps": "presque accroupi, mains aux genoux",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "au genou",
+     "penche": "40° vers l'avant"
+    },
+    {
+     "titre": "Petit saut",
+     "cap_bassin_fin": 0,
+     "appui": "en l'air",
+     "pied_gauche": "s'écarte",
+     "pied_droit": "s'écarte",
+     "corps": "bras qui s'ouvrent",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "aucun",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Pose sur les pointes",
+     "cap_bassin_fin": 0,
+     "appui": "avant des deux lames",
+     "pied_gauche": "loin à gauche, talon vers l'extérieur",
+     "pied_droit": "loin à droite, talon vers l'extérieur",
+     "corps": "genoux poussés l'un vers l'autre",
+     "deplacement": "vers l'arrière, freine",
+     "origine": "S et V",
+     "contact_glace": "avant des deux lames",
+     "bassin": "entre genou et hanche"
+    },
+    {
+     "titre": "Écarte les pointes",
+     "cap_bassin_fin": 0,
+     "appui": "avant des deux lames",
+     "pied_gauche": "pousse vers la gauche",
+     "pied_droit": "pousse vers la droite",
+     "corps": "genoux serrés, bras à l'horizontale",
+     "deplacement": "ralentit",
+     "origine": "S",
+     "contact_glace": "avant des deux lames",
+     "bassin": "entre genou et hanche"
+    },
+    {
+     "titre": "Referme",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "à plat",
+     "pied_droit": "à plat",
+     "corps": "se redresse",
+     "deplacement": "arrêté",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Mettre tout le poids sur les pointes sans pousser : ça ne freine pas."
+   ],
+   "fiabilite": "Bonne : principe expliqué dans une vidéo, position visible dans une autre.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=BKSmpdggLD4",
+    "https://www.youtube.com/watch?v=ikmmmSHbSRc"
+   ]
+  },
+  {
+   "id": "x-stop",
+   "nom": "X-Stop",
+   "categorie": "Freinages",
+   "niveau": 4,
+   "prerequis": [
+    "Outside Edge"
+   ],
+   "version": "Freinage sur les deux carres extérieures, jambes croisées. Le pied droit mène (choisis ton meilleur côté).",
+   "duree": "environ 1,5 s",
+   "etapes": [
+    {
+     "titre": "Prends de l'élan",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse",
+     "pied_droit": "glisse",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Commence un freinage extérieur",
+     "cap_bassin_fin": 45,
+     "appui": "droit",
+     "pied_gauche": "se lève",
+     "pied_droit": "se met en travers, pointe vers la droite, carre extérieure",
+     "corps": "le corps penche en arrière du sens de marche",
+     "deplacement": "vers l'avant, freine",
+     "origine": "S et V",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié",
+     "penche": "25° à l'opposé du déplacement"
+    },
+    {
+     "titre": "Pose l'autre pied devant",
+     "cap_bassin_fin": 20,
+     "appui": "deux pieds",
+     "pied_gauche": "se pose croisé devant, pointe vers la gauche, carre extérieure",
+     "pied_droit": "reste en travers, pointe vers la droite, carre extérieure",
+     "corps": "descends plus bas",
+     "deplacement": "freine",
+     "origine": "S",
+     "contact_glace": "deux lames",
+     "bassin": "au genou",
+     "penche": "25° à l'opposé du déplacement"
+    },
+    {
+     "titre": "Partage le poids",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds, moitié-moitié",
+     "pied_gauche": "pointe vers la gauche, les deux pointes presque collées, carre extérieure",
+     "pied_droit": "pointe vers la droite, carre extérieure",
+     "corps": "bras écartés à l'horizontale, genoux bien pliés",
+     "deplacement": "freine fort",
+     "origine": "S et V",
+     "contact_glace": "deux lames",
+     "bassin": "au genou",
+     "penche": "25° à l'opposé du déplacement"
+    },
+    {
+     "titre": "Relève-toi",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "se décroise",
+     "pied_droit": "se décroise",
+     "deplacement": "arrêté",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Rester trop haut : sans descendre, les chevilles ne peuvent pas prendre les deux carres extérieures.",
+    "Garder le poids sur un seul pied."
+   ],
+   "fiabilite": "Bonne : expliqué à l'oral, visible dans deux vidéos.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=IiYFT3mpz04",
+    "https://www.youtube.com/watch?v=_ObE7K7t5Ug",
+    "https://www.youtube.com/watch?v=ikmmmSHbSRc"
+   ]
+  },
+  {
+   "id": "cross-acid",
+   "nom": "Cross Acid Toe Stop",
+   "categorie": "Freinages",
+   "niveau": 3,
+   "prerequis": [
+    "Outside Edge"
+   ],
+   "version": "Freinage extérieur jambes croisées. Version facile : le pied droit freine, le gauche croise devant sur la pointe.",
+   "duree": "environ 2 s",
+   "etapes": [
+    {
+     "titre": "Prends de l'élan",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "pousse derrière",
+     "pied_droit": "glisse",
+     "corps": "buste en avant, bras devant",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Mets le pied droit en travers",
+     "cap_bassin_fin": 70,
+     "appui": "droit",
+     "pied_gauche": "passe devant",
+     "pied_droit": "carre extérieure, en travers",
+     "corps": "le corps part en arrière",
+     "deplacement": "vers l'avant, freine",
+     "origine": "S et V",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié",
+     "penche": "20° à l'opposé du déplacement"
+    },
+    {
+     "titre": "Croise le pied gauche",
+     "cap_bassin_fin": 80,
+     "appui": "droit",
+     "pied_gauche": "croise devant le pied droit, pointe vers la glace",
+     "pied_droit": "continue de déraper",
+     "corps": "bras levés pour l'équilibre",
+     "deplacement": "freine",
+     "origine": "S et V",
+     "contact_glace": "lame droite, pointe gauche",
+     "bassin": "demi-plié",
+     "penche": "30° à l'opposé du déplacement"
+    },
+    {
+     "titre": "Tiens jusqu'à l'arrêt",
+     "cap_bassin_fin": 90,
+     "appui": "droit",
+     "pied_gauche": "reste sur la pointe, croisé",
+     "pied_droit": "dérape",
+     "corps": "genoux pliés, un bras en haut",
+     "deplacement": "freine",
+     "origine": "V",
+     "contact_glace": "lame droite, pointe gauche",
+     "bassin": "demi-plié",
+     "penche": "30° à l'opposé du déplacement"
+    },
+    {
+     "titre": "Redresse-toi",
+     "cap_bassin_fin": 90,
+     "appui": "deux pieds",
+     "pied_gauche": "se décroise",
+     "pied_droit": "à plat",
+     "deplacement": "arrêté",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Croiser trop lentement.",
+    "Version difficile : c'est le pied qui freine qui passe devant l'autre ; tout le poids doit y aller d'un coup, sinon la lame accroche.",
+    "Freiner derrière le pied d'appui : ce n'est plus la même figure."
+   ],
+   "fiabilite": "Bonne : un tutoriel parlé et une vidéo.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=2jSAPee3e1c",
+    "https://www.youtube.com/watch?v=oND_F4FJ9hI"
+   ]
+  },
+  {
+   "id": "eagle-stop-pointes",
+   "nom": "Eagle Stop (Toe-Toe)",
+   "categorie": "Freinages",
+   "niveau": 3,
+   "prerequis": [
+    "Eagle",
+    "Eagle Stop"
+   ],
+   "version": "Comme l'Eagle Stop, mais sur l'avant des deux lames.",
+   "duree": "environ 1,2 s de freinage",
+   "etapes": [
+    {
+     "titre": "Glisse en Eagle",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "pointe vers la gauche",
+     "pied_droit": "pointe vers la droite, dans l'axe",
+     "corps": "de face, bras ouverts",
+     "deplacement": "de face vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Ouvre et plie",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "s'écarte",
+     "pied_droit": "s'écarte",
+     "corps": "genoux pliés vers l'extérieur",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Lève les talons",
+     "cap_bassin_fin": 0,
+     "appui": "avant des deux lames",
+     "pied_gauche": "talon levé, pointe vers la gauche",
+     "pied_droit": "talon levé, pointe vers la droite",
+     "corps": "buste au-dessus des pieds",
+     "deplacement": "freine, projette de la neige",
+     "origine": "V",
+     "contact_glace": "avant des deux lames",
+     "bassin": "demi-plié",
+     "penche": "10° en arrière"
+    },
+    {
+     "titre": "Repose les talons",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "à plat, se rapproche",
+     "pied_droit": "à plat, se rapproche",
+     "corps": "se redresse",
+     "deplacement": "arrêté",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication, pieds bien visibles.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=8K50a9HSvik"
+   ]
+  },
+  {
+   "id": "backwards-single-toe",
+   "nom": "Backwards Single Toe Stop",
+   "categorie": "Freinages",
+   "niveau": 5,
+   "prerequis": [
+    "Backwards Double Toe Stop"
+   ],
+   "version": "En reculant, freinage sur l'avant d'une seule lame. Pied gauche au sol.",
+   "duree": "environ 4 s",
+   "etapes": [
+    {
+     "titre": "Recule, buste penché",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "sous le bassin",
+     "pied_droit": "sous le bassin",
+     "corps": "buste penché en avant, bras tendus devant",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "50° vers l'avant"
+    },
+    {
+     "titre": "Allège le pied droit",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "à plat, genou plié",
+     "pied_droit": "se lève et se range derrière la cheville gauche",
+     "corps": "se redresse",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Monte sur l'avant de la lame",
+     "cap_bassin_fin": 0,
+     "appui": "avant de la lame gauche",
+     "pied_gauche": "talon levé d'environ 40°",
+     "pied_droit": "rangé derrière",
+     "corps": "buste presque droit, bras ouverts ou en l'air",
+     "deplacement": "vers l'arrière, freine",
+     "origine": "V",
+     "contact_glace": "avant de la lame gauche",
+     "bassin": "demi-plié",
+     "penche": "10° vers l'avant"
+    },
+    {
+     "titre": "Tiens",
+     "cap_bassin_fin": 0,
+     "appui": "avant de la lame gauche",
+     "pied_gauche": "reste sur l'avant, genou plié",
+     "pied_droit": "rangé derrière",
+     "corps": "immobile",
+     "deplacement": "ralentit pendant 3 s",
+     "origine": "V",
+     "contact_glace": "avant de la lame gauche",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Repose",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "à plat",
+     "pied_droit": "se pose",
+     "deplacement": "arrêté",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication, très lisible de profil.",
+   "non_visible": "Quel pied est utilisé : à lire comme un choix.",
+   "videos": [
+    "https://www.youtube.com/watch?v=8OShkms0qfI"
+   ]
+  },
+  {
+   "id": "backwards-double-toe",
+   "nom": "Backwards Double Toe Stop",
+   "categorie": "Freinages",
+   "niveau": 3,
+   "prerequis": [],
+   "version": "Pas de vidéo Freestylepedia. Décrit d'après le « Backwards toe stop » d'une compilation titrée.",
+   "duree": "environ 2 s",
+   "etapes": [
+    {
+     "titre": "Recule",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "écart d'épaules",
+     "pied_droit": "écart d'épaules",
+     "corps": "genoux souples",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Fléchis, buste en avant",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "parallèle",
+     "pied_droit": "parallèle",
+     "corps": "bras ouverts, regard devant",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "25° vers l'avant"
+    },
+    {
+     "titre": "Lève les deux talons",
+     "cap_bassin_fin": 0,
+     "appui": "avant des deux lames",
+     "pied_gauche": "talon levé",
+     "pied_droit": "talon levé",
+     "corps": "genoux pliés",
+     "deplacement": "vers l'arrière, freine",
+     "origine": "V",
+     "contact_glace": "avant des deux lames",
+     "bassin": "demi-plié",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Repose",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "à plat",
+     "pied_droit": "à plat",
+     "corps": "se redresse",
+     "deplacement": "arrêté",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo titrée, à 2:32, sans explication.",
+   "non_visible": "L'angle des pieds pendant le freinage.",
+   "videos": [
+    "https://www.youtube.com/watch?v=dNKy9PEhcG0&t=152s"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,740 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite (sens horaire vu de dessus), négatif vers la gauche. S = dit ou écrit dans une source, V = vu sur les images d'une vidéo, D = déduit. Une seule version est décrite, l'autre est son miroir. Les carres ne sont données que si une source les nomme. bassin : debout, demi-plié, au genou, au ras. penche : inclinaison du corps estimée à l'œil.",
+ "note": "Au sol, 8 figures sur 9. Jazz split : aucune vidéo sur glace trouvée, seulement un tutoriel de danse au sol (F_jiXfVTHpk). Non décrit, pour ne pas inventer la version patin.",
+ "fiches": [
+  {
+   "id": "donut-avant",
+   "nom": "Forward Donut",
+   "categorie": "Au sol",
+   "niveau": 1,
+   "prerequis": [],
+   "version": "Tu tournes en avançant autour d'une main posée. Main gauche au centre, vers la gauche.",
+   "duree": "environ 1,5 à 2 s par tour",
+   "etapes": [
+    {
+     "titre": "Pose le genou et la main",
+     "cap_bassin_fin": 0,
+     "appui": "genou gauche, droit, main gauche",
+     "pied_gauche": "genou au sol",
+     "pied_droit": "à plat devant",
+     "corps": "main gauche à plat, à hauteur du patin droit, bras tendu et vertical",
+     "deplacement": "arrêté",
+     "origine": "S",
+     "contact_glace": "genou gauche, lame droite, main gauche",
+     "bassin": "au genou",
+     "penche": "70° vers l'avant",
+     "main": "main gauche sous l'épaule gauche"
+    },
+    {
+     "titre": "Passe la jambe gauche devant",
+     "cap_bassin_fin": -45,
+     "appui": "droit et main gauche",
+     "pied_gauche": "passe sous le corps, vers l'avant, au ras",
+     "pied_droit": "plié, porte le poids",
+     "corps": "buste parallèle à la glace, l'essentiel du poids sur le bras",
+     "deplacement": "cercle autour de la main",
+     "origine": "S et V",
+     "contact_glace": "lame droite, main gauche",
+     "bassin": "à hauteur de genou",
+     "penche": "90° vers l'avant",
+     "main": "reste au centre"
+    },
+    {
+     "titre": "Croise le pied droit par-dessus",
+     "cap_bassin_fin": -90,
+     "appui": "gauche et main gauche",
+     "pied_gauche": "posé, glisse et pousse",
+     "pied_droit": "croise par-dessus le gauche et se pose près du corps",
+     "corps": "bras droit libre sur le côté",
+     "deplacement": "cercle",
+     "origine": "S",
+     "contact_glace": "deux lames, main gauche",
+     "bassin": "à hauteur de genou",
+     "penche": "90° vers l'avant",
+     "main": "reste au centre"
+    },
+    {
+     "titre": "Repasse la gauche dessous et recommence",
+     "cap_bassin_fin": -360,
+     "appui": "droit puis gauche, main gauche",
+     "pied_gauche": "passe dessous",
+     "pied_droit": "croise dessus",
+     "corps": "petits croisés réguliers, 4 à 6 par tour",
+     "deplacement": "cercle d'environ 1,5 m",
+     "origine": "S et V",
+     "contact_glace": "lames, main gauche",
+     "bassin": "à hauteur de genou",
+     "penche": "90° vers l'avant",
+     "main": "reste au centre"
+    },
+    {
+     "titre": "Relève-toi",
+     "cap_bassin_fin": -400,
+     "appui": "deux pieds",
+     "pied_gauche": "sous le bassin",
+     "pied_droit": "sous le bassin",
+     "corps": "repousse la glace",
+     "deplacement": "arrêté",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Bras plié : la main finit par glisser.",
+    "Pied droit posé trop loin du corps : il part."
+   ],
+   "fiabilite": "Très bonne : deux tutoriels parlés et une vidéo.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=yZJmSqoVM_k",
+    "https://www.youtube.com/watch?v=JD4Zzz3Fn_Y",
+    "https://www.youtube.com/watch?v=-BclH8x0eXQ"
+   ]
+  },
+  {
+   "id": "donut-arriere",
+   "nom": "Backwards Donut",
+   "categorie": "Au sol",
+   "niveau": 1,
+   "prerequis": [],
+   "version": "Comme Forward Donut, mais les pieds reculent. Main gauche au centre, vers la droite.",
+   "duree": "environ 2 s par tour",
+   "etapes": [
+    {
+     "titre": "Place-toi",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds et main gauche",
+     "pied_gauche": "plié, côté main",
+     "pied_droit": "plié, à l'extérieur",
+     "corps": "main gauche à plat, bras tendu et vertical, buste parallèle à la glace",
+     "deplacement": "arrêté",
+     "origine": "S",
+     "contact_glace": "deux lames, main gauche",
+     "bassin": "à hauteur de genou",
+     "penche": "90° vers l'avant",
+     "main": "main gauche sous l'épaule"
+    },
+    {
+     "titre": "Croise en arrière",
+     "cap_bassin_fin": 45,
+     "appui": "gauche et main gauche",
+     "pied_gauche": "pousse vers l'extérieur, sous le corps",
+     "pied_droit": "recule et croise devant le gauche",
+     "corps": "poids sur le bras",
+     "deplacement": "cercle vers l'arrière",
+     "origine": "S et D",
+     "contact_glace": "lames, main gauche",
+     "bassin": "à hauteur de genou",
+     "penche": "90° vers l'avant",
+     "main": "reste au centre"
+    },
+    {
+     "titre": "Décroise",
+     "cap_bassin_fin": 90,
+     "appui": "droit et main gauche",
+     "pied_gauche": "revient près de la main",
+     "pied_droit": "pousse",
+     "corps": "petits pas près du corps",
+     "deplacement": "cercle vers l'arrière",
+     "origine": "S et D",
+     "contact_glace": "lames, main gauche",
+     "bassin": "à hauteur de genou",
+     "penche": "90° vers l'avant",
+     "main": "reste au centre"
+    },
+    {
+     "titre": "Continue le cercle",
+     "cap_bassin_fin": 360,
+     "appui": "deux pieds en alternance, main gauche",
+     "pied_gauche": "petits croisés arrière",
+     "pied_droit": "petits croisés arrière",
+     "corps": "buste à plat",
+     "deplacement": "cercle d'environ 1,5 m",
+     "origine": "S et V",
+     "contact_glace": "lames, main gauche",
+     "bassin": "à hauteur de genou",
+     "penche": "90° vers l'avant",
+     "main": "reste au centre"
+    },
+    {
+     "titre": "Relève-toi",
+     "cap_bassin_fin": 400,
+     "appui": "deux pieds",
+     "pied_gauche": "sous le bassin",
+     "pied_droit": "sous le bassin",
+     "corps": "repousse la glace",
+     "deplacement": "arrêté",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Bras plié ou penché : il glisse.",
+    "Plus simple : garde un pied au sol et pompe avec l'autre."
+   ],
+   "fiabilite": "Bonne pour le principe : tutoriel parlé ; l'ordre des croisés arrière est déduit.",
+   "non_visible": "Quel pied croise devant en reculant.",
+   "videos": [
+    "https://www.youtube.com/watch?v=JD4Zzz3Fn_Y",
+    "https://www.youtube.com/watch?v=-BclH8x0eXQ"
+   ]
+  },
+  {
+   "id": "zulu-spin",
+   "nom": "Zulu Spin",
+   "categorie": "Au sol",
+   "niveau": 2,
+   "prerequis": [
+    "Forward Donut",
+    "Backwards Donut"
+   ],
+   "version": "Accroupi, tu tournes vite en passant d'une main à l'autre. Décrit vers la gauche.",
+   "duree": "0,6 à 1 s par tour à l'aise",
+   "etapes": [
+    {
+     "titre": "Boule compacte",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "plié sous toi",
+     "pied_droit": "plié sous toi",
+     "corps": "genoux et pieds près des mains, une main au sol, l'autre levée",
+     "deplacement": "sur place",
+     "origine": "S",
+     "contact_glace": "deux lames, une main",
+     "bassin": "au ras, 35 cm",
+     "penche": "50° vers l'avant",
+     "main": "main droite à côté des pieds, à 40 cm"
+    },
+    {
+     "titre": "Pose l'autre main juste à côté",
+     "cap_bassin_fin": -90,
+     "appui": "mains",
+     "pied_gauche": "s'allège",
+     "pied_droit": "s'allège",
+     "corps": "le poids passe des pieds aux mains",
+     "deplacement": "sur place",
+     "origine": "S et V",
+     "contact_glace": "deux lames, deux mains",
+     "bassin": "au ras, 40 cm",
+     "penche": "70° vers l'avant",
+     "main": "mains collées l'une à l'autre"
+    },
+    {
+     "titre": "Pivote sur la pointe",
+     "cap_bassin_fin": -180,
+     "appui": "droit, sur l'avant de la lame",
+     "pied_gauche": "passe dessous et devant",
+     "pied_droit": "pivote sur l'avant de la lame, talon levé",
+     "corps": "la première main se lève",
+     "deplacement": "sur place",
+     "origine": "S",
+     "contact_glace": "avant de la lame droite, une main",
+     "bassin": "au ras, 35 cm",
+     "penche": "50° vers l'avant",
+     "main": "main gauche au centre"
+    },
+    {
+     "titre": "Ramène l'autre jambe dessous",
+     "cap_bassin_fin": -270,
+     "appui": "deux pieds",
+     "pied_gauche": "se pose sous toi",
+     "pied_droit": "se repose",
+     "corps": "le bras libre passe par-dessus et vise la place suivante",
+     "deplacement": "sur place",
+     "origine": "S",
+     "contact_glace": "deux lames, une main",
+     "bassin": "au ras, 35 cm",
+     "penche": "50° vers l'avant",
+     "main": "mains posées en cercle, toujours proches"
+    },
+    {
+     "titre": "Enchaîne",
+     "cap_bassin_fin": -1080,
+     "appui": "mains et pieds en alternance",
+     "pied_gauche": "petit pas",
+     "pied_droit": "petit pas",
+     "corps": "genoux serrés, corps compact",
+     "deplacement": "sur place",
+     "origine": "S",
+     "contact_glace": "une main et une ou deux lames",
+     "bassin": "au ras, 35 cm",
+     "penche": "50° vers l'avant",
+     "main": "une main puis l'autre"
+    }
+   ],
+   "erreurs": [
+    "Mains trop loin l'une de l'autre.",
+    "Genoux qui s'ouvrent : la rotation meurt.",
+    "Entraîne un tour à la fois, puis trois, dans les deux sens."
+   ],
+   "fiabilite": "Très bonne : tutoriel parlé avec texte à l'écran.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=oDuJ3uL7bVo",
+    "https://www.youtube.com/watch?v=ot8MGzXZln0"
+   ]
+  },
+  {
+   "id": "coffee-grinder",
+   "nom": "Coffee Grinder",
+   "categorie": "Au sol",
+   "niveau": 2,
+   "prerequis": [],
+   "version": "Accroupi sur le pied gauche, la jambe droite tendue balaie un cercle complet. Vue de dessus, elle tourne dans le sens inverse des aiguilles d'une montre.",
+   "duree": "environ 1 s par cercle",
+   "etapes": [
+    {
+     "titre": "Pose les mains devant, bassin haut",
+     "cap_bassin_fin": 0,
+     "appui": "gauche et mains",
+     "pied_gauche": "à demi plié",
+     "pied_droit": "tendu derrière, à 10-20 cm de la glace",
+     "corps": "mains devant le pied gauche, bassin à hauteur d'épaules",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "lame gauche, deux mains",
+     "bassin": "au genou",
+     "penche": "70° vers l'avant",
+     "main": "deux mains à 40 cm devant"
+    },
+    {
+     "titre": "Balaye par la droite",
+     "cap_bassin_fin": 0,
+     "appui": "gauche et une main",
+     "pied_gauche": "plié",
+     "pied_droit": "passe de derrière au côté droit, tendu, à ras de glace",
+     "corps": "épaules tournées un peu vers la jambe",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "lame gauche, main gauche",
+     "bassin": "au genou",
+     "penche": "50° vers l'avant",
+     "main": "la main droite se lève"
+    },
+    {
+     "titre": "Passe devant, sous les mains",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "plié",
+     "pied_droit": "balaye devant",
+     "corps": "lève les deux mains pour laisser passer la jambe, bassin en arrière",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "au genou",
+     "penche": "20° vers l'avant",
+     "main": "mains en l'air"
+    },
+    {
+     "titre": "Repose les mains et saute par-dessus",
+     "cap_bassin_fin": 0,
+     "appui": "mains",
+     "pied_gauche": "petit saut : la jambe droite passe dessous",
+     "pied_droit": "passe à gauche puis derrière, sous le pied gauche",
+     "corps": "poids sur les bras",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "deux mains",
+     "bassin": "à hauteur de genou, monte un peu",
+     "penche": "80° vers l'avant",
+     "main": "deux mains devant"
+    },
+    {
+     "titre": "Repose le pied et recommence",
+     "cap_bassin_fin": 0,
+     "appui": "gauche et mains",
+     "pied_gauche": "se repose, plié",
+     "pied_droit": "revient derrière",
+     "corps": "garde le rythme",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "lame gauche, deux mains",
+     "bassin": "au genou",
+     "penche": "70° vers l'avant",
+     "main": "deux mains devant"
+    }
+   ],
+   "erreurs": [
+    "Jambe pliée : elle accroche le pied d'appui."
+   ],
+   "fiabilite": "Bonne : une vidéo muette mais de près et en détail.",
+   "non_visible": "La jambe utilisée peut être l'autre.",
+   "videos": [
+    "https://www.youtube.com/watch?v=OGB5NSNn3EY"
+   ]
+  },
+  {
+   "id": "point-freeze",
+   "nom": "Point Freeze",
+   "categorie": "Au sol",
+   "niveau": 3,
+   "prerequis": [
+    "Backwards Donut"
+   ],
+   "version": "Demi-Zulu, petit saut, puis arrêt net en équilibre sur une pointe. Pied droit au sol.",
+   "duree": "pose de 1 à 2 s",
+   "etapes": [
+    {
+     "titre": "Pars d'un Zulu",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "plié",
+     "pied_droit": "plié",
+     "corps": "une main au sol",
+     "deplacement": "sur place",
+     "origine": "S",
+     "contact_glace": "deux lames, une main",
+     "bassin": "au ras, 35 cm",
+     "penche": "50° vers l'avant",
+     "main": "une main à côté des pieds"
+    },
+    {
+     "titre": "Fais un demi-tour",
+     "cap_bassin_fin": -180,
+     "appui": "gauche et main",
+     "pied_gauche": "finit juste sous le corps, à côté de la main",
+     "pied_droit": "s'allège, tendu derrière",
+     "corps": "tu arrives dos à la marche",
+     "deplacement": "demi-tour",
+     "origine": "S",
+     "contact_glace": "lame gauche, une main",
+     "bassin": "au genou",
+     "penche": "60° vers l'avant",
+     "main": "main à côté du pied gauche"
+    },
+    {
+     "titre": "Saute et change de pied",
+     "cap_bassin_fin": -180,
+     "appui": "en l'air un instant",
+     "pied_gauche": "part derrière",
+     "pied_droit": "vient se planter sous le corps",
+     "corps": "petit saut, la main quitte la glace",
+     "deplacement": "sur place",
+     "origine": "S",
+     "contact_glace": "rien",
+     "bassin": "au genou"
+    },
+    {
+     "titre": "Plante la pointe",
+     "cap_bassin_fin": -180,
+     "appui": "droit, avant de la lame",
+     "pied_gauche": "part tendu derrière",
+     "pied_droit": "avant de la lame planté fort, talon levé, genou peu plié",
+     "corps": "le bras part devant en même temps que la jambe part derrière",
+     "deplacement": "arrêt net",
+     "origine": "S et V",
+     "contact_glace": "avant de la lame droite",
+     "bassin": "au-dessus du genou",
+     "penche": "45° vers l'avant"
+    },
+    {
+     "titre": "Tiens la pose",
+     "cap_bassin_fin": -180,
+     "appui": "droit, avant de la lame",
+     "pied_gauche": "tendu derrière, à hauteur de bassin",
+     "pied_droit": "reste planté",
+     "corps": "un bras tendu devant, l'autre derrière, regard devant",
+     "deplacement": "immobile",
+     "origine": "S et V",
+     "contact_glace": "avant de la lame droite",
+     "bassin": "au-dessus du genou",
+     "penche": "45° vers l'avant"
+    }
+   ],
+   "erreurs": [
+    "Pointe trop peu ou trop verticale : elle glisse ou tu bascules.",
+    "Pied droit posé loin du centre du corps."
+   ],
+   "fiabilite": "Bonne : tutoriel avec étapes écrites à l'écran.",
+   "non_visible": "Le sens du demi-tour.",
+   "videos": [
+    "https://www.youtube.com/watch?v=3n8HVSwcfzU",
+    "https://www.youtube.com/watch?v=OAMtcIoTDCE"
+   ]
+  },
+  {
+   "id": "handflip",
+   "nom": "Handflip",
+   "categorie": "Au sol",
+   "niveau": 3,
+   "prerequis": [],
+   "version": "Roue sur une seule main en glissant. Main droite au sol.",
+   "duree": "environ 1,2 s de la main posée aux pieds posés",
+   "etapes": [
+    {
+     "titre": "Glisse sur une jambe",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "genou plié, glisse",
+     "pied_droit": "tendu derrière",
+     "corps": "bras droit armé en haut, buste qui descend",
+     "deplacement": "vers l'avant, courbe",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié",
+     "penche": "45° vers l'avant"
+    },
+    {
+     "titre": "Plante la main",
+     "cap_bassin_fin": -20,
+     "appui": "gauche et main droite",
+     "pied_gauche": "plié",
+     "pied_droit": "monte vite derrière, tendu",
+     "corps": "buste sous l'horizontale",
+     "deplacement": "continue de glisser",
+     "origine": "V",
+     "contact_glace": "lame gauche, main droite",
+     "bassin": "debout",
+     "penche": "110° vers l'avant",
+     "main": "main droite devant, à 60 cm du pied, bras tendu"
+    },
+    {
+     "titre": "Bascule sur la main",
+     "cap_bassin_fin": -90,
+     "appui": "main droite",
+     "pied_gauche": "pousse puis quitte la glace",
+     "pied_droit": "à la verticale",
+     "corps": "corps à l'envers au-dessus du bras",
+     "deplacement": "pivote sur la main",
+     "origine": "V",
+     "contact_glace": "main droite",
+     "bassin": "à 1 m, à l'envers",
+     "penche": "180°, tête en bas",
+     "main": "main droite sous l'épaule"
+    },
+    {
+     "titre": "Laisse passer les jambes",
+     "cap_bassin_fin": -150,
+     "appui": "main droite",
+     "pied_gauche": "rejoint l'autre, genou plié",
+     "pied_droit": "retombe de l'autre côté",
+     "corps": "bassin qui redescend, tu vois tes pieds arriver",
+     "deplacement": "pivote",
+     "origine": "V",
+     "contact_glace": "main droite",
+     "bassin": "à hauteur de hanche",
+     "penche": "120°, sur le côté",
+     "main": "main droite"
+    },
+    {
+     "titre": "Pose un pied puis l'autre",
+     "cap_bassin_fin": -180,
+     "appui": "pieds et main droite",
+     "pied_gauche": "se pose ensuite",
+     "pied_droit": "se pose en premier, plié",
+     "corps": "main encore au sol",
+     "deplacement": "glisse vers l'arrière",
+     "origine": "V",
+     "contact_glace": "deux lames, main droite",
+     "bassin": "au ras, 35 cm",
+     "penche": "40° vers l'avant",
+     "main": "main droite derrière toi"
+    },
+    {
+     "titre": "Relève-toi",
+     "cap_bassin_fin": -180,
+     "appui": "deux pieds",
+     "pied_gauche": "se tend",
+     "pied_droit": "se tend",
+     "corps": "bras devant",
+     "deplacement": "glisse",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Bras plié au moment de la bascule."
+   ],
+   "fiabilite": "Moyenne : une vidéo muette, relue au ralenti.",
+   "non_visible": "Le pied d'appui et l'ordre d'arrivée des pieds.",
+   "videos": [
+    "https://www.youtube.com/watch?v=DBGDZlK1Q-E"
+   ]
+  },
+  {
+   "id": "one-leg-knee-spin",
+   "nom": "One Leg Knee Spin",
+   "categorie": "Au sol",
+   "niveau": 3,
+   "prerequis": [
+    "Knee Spin"
+   ],
+   "version": "Toupie sur un seul genou, l'autre jambe en l'air devant. Genou gauche au sol, vers la gauche.",
+   "duree": "2 à 4 s",
+   "etapes": [
+    {
+     "titre": "Entre en fente",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "derrière, plié",
+     "pied_droit": "devant, genou plié",
+     "corps": "bras armés",
+     "deplacement": "courbe à gauche",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Pose le genou gauche",
+     "cap_bassin_fin": -90,
+     "appui": "genou gauche et droit",
+     "pied_gauche": "genou sur la glace, tibia à plat",
+     "pied_droit": "à plat, donne l'élan",
+     "corps": "buste droit",
+     "deplacement": "courbe serrée",
+     "origine": "V",
+     "contact_glace": "genou gauche, lame droite",
+     "bassin": "au genou"
+    },
+    {
+     "titre": "Lève la jambe droite",
+     "cap_bassin_fin": -270,
+     "appui": "genou gauche",
+     "pied_gauche": "genou et tibia au sol",
+     "pied_droit": "quitte la glace, tendu devant",
+     "corps": "bras ouverts à l'horizontale",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "genou gauche",
+     "bassin": "au genou",
+     "penche": "10° vers l'arrière"
+    },
+    {
+     "titre": "Tourne",
+     "cap_bassin_fin": -1080,
+     "appui": "genou gauche",
+     "pied_gauche": "reste sous le bassin",
+     "pied_droit": "reste en l'air, se rapproche pour accélérer",
+     "corps": "buste vertical, un bras en haut possible",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "genou gauche",
+     "bassin": "au genou"
+    },
+    {
+     "titre": "Repose le pied et lève-toi",
+     "cap_bassin_fin": -1170,
+     "appui": "droit",
+     "pied_gauche": "se relève",
+     "pied_droit": "se pose à plat devant",
+     "corps": "appuie sur la cuisse droite",
+     "deplacement": "arrêté",
+     "origine": "V",
+     "contact_glace": "genou gauche, lame droite",
+     "bassin": "du genou à debout"
+    }
+   ],
+   "erreurs": [
+    "Sans genouillère."
+   ],
+   "fiabilite": "Moyenne : une vidéo longue, sans explication.",
+   "non_visible": "Le nombre de tours.",
+   "videos": [
+    "https://www.youtube.com/watch?v=8JvNssumr-U"
+   ]
+  },
+  {
+   "id": "windmill",
+   "nom": "Windmill",
+   "categorie": "Au sol",
+   "niveau": 4,
+   "prerequis": [],
+   "version": "Tu roules d'une épaule à l'autre, jambes grandes ouvertes. Comme en breakdance. Décrit vers la gauche.",
+   "duree": "environ 1 à 1,3 s par tour",
+   "etapes": [
+    {
+     "titre": "Penche-toi et pose les mains",
+     "cap_bassin_fin": 0,
+     "appui": "gauche et mains",
+     "pied_gauche": "plié",
+     "pied_droit": "part derrière et lance",
+     "corps": "buste en bas",
+     "deplacement": "vers l'avant, lent",
+     "origine": "V",
+     "contact_glace": "lame gauche, deux mains",
+     "bassin": "à hauteur de genou",
+     "penche": "90° vers l'avant",
+     "main": "mains devant"
+    },
+    {
+     "titre": "Lance les jambes et passe sur l'épaule",
+     "cap_bassin_fin": -90,
+     "appui": "épaule gauche",
+     "pied_gauche": "part en l'air, écarté",
+     "pied_droit": "balaye en l'air, écarté",
+     "corps": "bras gauche replié sous toi, tu roules sur l'épaule gauche",
+     "deplacement": "tourne sur place",
+     "origine": "V",
+     "contact_glace": "main, épaule gauche",
+     "bassin": "au ras, 30 cm",
+     "penche": "couché sur le côté gauche",
+     "main": "main gauche contre le ventre"
+    },
+    {
+     "titre": "Roule sur le haut du dos",
+     "cap_bassin_fin": -180,
+     "appui": "haut du dos",
+     "pied_gauche": "tendu en V, haut",
+     "pied_droit": "tendu en V, plus bas",
+     "corps": "dos rond, menton rentré, bassin décollé",
+     "deplacement": "tourne sur place",
+     "origine": "V",
+     "contact_glace": "haut du dos",
+     "bassin": "30 à 40 cm",
+     "penche": "sur le dos"
+    },
+    {
+     "titre": "Passe sur l'autre épaule, face à la glace",
+     "cap_bassin_fin": -270,
+     "appui": "épaule droite, mains, front",
+     "pied_gauche": "tendu en V, passe à ras de glace",
+     "pied_droit": "tendu en V, haut",
+     "corps": "les mains se posent devant la poitrine et relancent",
+     "deplacement": "tourne sur place",
+     "origine": "V et D",
+     "contact_glace": "épaule droite, mains, côté de la tête",
+     "bassin": "40 cm",
+     "penche": "face vers la glace",
+     "main": "deux mains sous la poitrine"
+    },
+    {
+     "titre": "Enchaîne",
+     "cap_bassin_fin": -360,
+     "appui": "épaules et dos en alternance",
+     "pied_gauche": "reste ouvert",
+     "pied_droit": "reste ouvert",
+     "corps": "les jambes gardent l'élan, jamais serrées",
+     "deplacement": "tourne sur place",
+     "origine": "V",
+     "contact_glace": "haut du dos",
+     "bassin": "30 à 40 cm",
+     "penche": "sur le dos"
+    },
+    {
+     "titre": "Sors",
+     "cap_bassin_fin": -450,
+     "appui": "deux pieds",
+     "pied_gauche": "replié sous toi",
+     "pied_droit": "replié sous toi",
+     "corps": "roule sur les mains et relève-toi",
+     "deplacement": "arrêté",
+     "origine": "V",
+     "contact_glace": "lames, mains",
+     "bassin": "au ras puis debout"
+    }
+   ],
+   "erreurs": [
+    "Jambes serrées : la rotation s'arrête.",
+    "À apprendre au sol, au sec, d'abord ; bonnet ou casque."
+   ],
+   "fiabilite": "Moyenne : une vidéo muette, relue au ralenti.",
+   "non_visible": "L'ordre exact mains et épaule à chaque tour.",
+   "videos": [
+    "https://www.youtube.com/watch?v=8qFxIa06wEA"
+   ]
+  }
+ ]
+}

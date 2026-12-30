@@ -1,0 +1,593 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite (sens horaire vu de dessus), négatif vers la gauche. S = dit ou écrit dans une source, V = vu sur les images d'une vidéo, D = déduit. Une seule version est décrite, l'autre est son miroir. Les carres ne sont données que si une source les nomme. bassin : debout, demi-plié, au genou, au ras. penche : inclinaison du corps estimée à l'œil.",
+ "note": "Acrobaties, 6 figures sur 6. Kip-up, Backflip et B-Twist : préviens dans l'app que ça s'apprend d'abord au sol, avec des tapis.",
+ "fiches": [
+  {
+   "id": "handstand",
+   "nom": "Handstand",
+   "categorie": "Acrobaties",
+   "niveau": 2,
+   "prerequis": [],
+   "version": "Équilibre sur les mains en glissant doucement.",
+   "duree": "jusqu'à 6 à 8 s dans la vidéo",
+   "etapes": [
+    {
+     "titre": "Arrête-toi presque",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "sous le bassin",
+     "pied_droit": "un peu devant",
+     "corps": "debout, piste libre",
+     "deplacement": "lent",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Pose les mains",
+     "cap_bassin_fin": 0,
+     "appui": "gauche et mains",
+     "pied_gauche": "plié, avant de la lame",
+     "pied_droit": "se lève derrière",
+     "corps": "buste en bas, bras tendus, gants",
+     "deplacement": "lent",
+     "origine": "V",
+     "contact_glace": "lame gauche, deux mains",
+     "bassin": "à hauteur de hanche",
+     "penche": "120° vers l'avant",
+     "main": "mains à 50 cm devant, écart des épaules"
+    },
+    {
+     "titre": "Lance une jambe",
+     "cap_bassin_fin": 0,
+     "appui": "mains",
+     "pied_gauche": "pousse et décolle",
+     "pied_droit": "monte tendu à la verticale",
+     "corps": "épaules au-dessus des mains",
+     "deplacement": "glisse un peu",
+     "origine": "V",
+     "contact_glace": "deux mains",
+     "bassin": "1 m, à l'envers",
+     "penche": "160°"
+    },
+    {
+     "titre": "Rejoins à la verticale",
+     "cap_bassin_fin": 0,
+     "appui": "mains",
+     "pied_gauche": "rejoint l'autre, tendu",
+     "pied_droit": "tendu",
+     "corps": "corps droit, regard entre les mains",
+     "deplacement": "glisse un peu",
+     "origine": "V",
+     "contact_glace": "deux mains",
+     "bassin": "1 m, à l'envers",
+     "penche": "180°, tête en bas",
+     "main": "mains sous les épaules"
+    },
+    {
+     "titre": "Redescends une jambe",
+     "cap_bassin_fin": 0,
+     "appui": "mains puis un pied",
+     "pied_gauche": "suit",
+     "pied_droit": "se pose en premier, plié",
+     "corps": "buste encore en bas",
+     "deplacement": "lent",
+     "origine": "V",
+     "contact_glace": "deux mains, une lame",
+     "bassin": "à hauteur de hanche",
+     "penche": "120° vers l'avant",
+     "main": "mains devant"
+    },
+    {
+     "titre": "Relève-toi",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "se pose",
+     "pied_droit": "à plat",
+     "corps": "accroupi puis debout",
+     "deplacement": "lent",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "au ras puis debout"
+    }
+   ],
+   "erreurs": [
+    "Mains trop près des pieds.",
+    "Gants qui glissent trop."
+   ],
+   "fiabilite": "Bonne : une vidéo longue et de près, sans explication.",
+   "non_visible": "Les lames passent près de ton entourage : personne à moins de 3 m.",
+   "videos": [
+    "https://www.youtube.com/watch?v=qZcnoomIHK8"
+   ]
+  },
+  {
+   "id": "kip-up",
+   "nom": "Kip-up",
+   "categorie": "Acrobaties",
+   "niveau": 3,
+   "prerequis": [],
+   "version": "Assis, tu roules sur le dos puis tu te relèves d'un coup de reins, sans les pieds au départ.",
+   "duree": "environ 0,5 s de la détente à la réception",
+   "etapes": [
+    {
+     "titre": "Assieds-toi",
+     "cap_bassin_fin": 0,
+     "appui": "bassin",
+     "pied_gauche": "tendu devant",
+     "pied_droit": "tendu devant",
+     "corps": "buste droit",
+     "deplacement": "arrêté ou lent",
+     "origine": "V",
+     "contact_glace": "fesses, mollets",
+     "bassin": "au sol"
+    },
+    {
+     "titre": "Roule en arrière",
+     "cap_bassin_fin": 0,
+     "appui": "haut du dos",
+     "pied_gauche": "ramené au-dessus de la tête, genou plié",
+     "pied_droit": "ramené au-dessus de la tête, genou plié",
+     "corps": "dos rond, menton rentré",
+     "deplacement": "roule vers l'arrière",
+     "origine": "V",
+     "contact_glace": "haut du dos, épaules",
+     "bassin": "40 à 60 cm, à l'envers",
+     "penche": "sur le dos"
+    },
+    {
+     "titre": "Place les mains",
+     "cap_bassin_fin": 0,
+     "appui": "épaules et mains",
+     "pied_gauche": "genoux près du visage",
+     "pied_droit": "genoux près du visage",
+     "corps": "paumes à côté des oreilles, coudes pliés",
+     "deplacement": "immobile un instant",
+     "origine": "V",
+     "contact_glace": "épaules, tête, deux mains",
+     "bassin": "60 cm, à l'envers",
+     "penche": "sur les épaules",
+     "main": "paumes de chaque côté de la tête"
+    },
+    {
+     "titre": "Détends les jambes",
+     "cap_bassin_fin": 0,
+     "appui": "mains",
+     "pied_gauche": "lancé vers le haut et l'avant, tendu",
+     "pied_droit": "lancé vers le haut et l'avant, tendu",
+     "corps": "pousse sur les mains, dos creusé",
+     "deplacement": "vers l'avant, 1 m",
+     "origine": "V",
+     "contact_glace": "deux mains puis rien",
+     "bassin": "60 cm, corps en arc",
+     "penche": "à plat, face au ciel"
+    },
+    {
+     "titre": "Ramène les pieds dessous",
+     "cap_bassin_fin": 0,
+     "appui": "en l'air puis deux pieds",
+     "pied_gauche": "replié, talon vers les fesses",
+     "pied_droit": "replié, talon vers les fesses",
+     "corps": "bassin poussé vers l'avant, bras devant",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "au ras, 40 cm",
+     "penche": "30° vers l'arrière puis vers l'avant"
+    },
+    {
+     "titre": "Redresse-toi",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "plié puis tendu",
+     "pied_droit": "plié puis tendu",
+     "corps": "bras devant pour l'équilibre",
+     "deplacement": "glisse",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout",
+     "penche": "20° vers l'avant"
+    }
+   ],
+   "erreurs": [
+    "Jambes lancées trop vers le haut ou trop tôt.",
+    "Pieds posés trop loin devant : tu retombes assis."
+   ],
+   "fiabilite": "Bonne : une vidéo sous trois angles, sans explication.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=7FoqJiusIk0"
+   ]
+  },
+  {
+   "id": "butterfly",
+   "nom": "Butterfly",
+   "categorie": "Acrobaties",
+   "niveau": 4,
+   "prerequis": [],
+   "version": "Saut presque à l'horizontale, les jambes passent l'une après l'autre. Tour à gauche, la jambe droite part la première.",
+   "duree": "0,4 à 0,5 s en l'air",
+   "etapes": [
+    {
+     "titre": "Quart de tour",
+     "cap_bassin_fin": -90,
+     "appui": "droit",
+     "pied_gauche": "suit",
+     "pied_droit": "devant",
+     "corps": "bras armés à droite",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Demi-tour, buste en bas",
+     "cap_bassin_fin": -180,
+     "appui": "gauche",
+     "pied_gauche": "se pose devant, plié",
+     "pied_droit": "reste derrière, prêt à balancer",
+     "corps": "le buste descend en même temps, bras en U vers le bas, regard par-dessus l'épaule gauche",
+     "deplacement": "pivote",
+     "origine": "S",
+     "contact_glace": "lame gauche",
+     "bassin": "au-dessus du genou",
+     "penche": "70° vers l'avant"
+    },
+    {
+     "titre": "Lance la jambe droite",
+     "cap_bassin_fin": -240,
+     "appui": "gauche",
+     "pied_gauche": "pousse",
+     "pied_droit": "balance vers l'arrière et le haut, tendu",
+     "corps": "bras qui remontent, poitrine relevée",
+     "deplacement": "vers le haut",
+     "origine": "S",
+     "contact_glace": "lame gauche",
+     "bassin": "debout",
+     "penche": "90° vers l'avant"
+    },
+    {
+     "titre": "À plat en l'air",
+     "cap_bassin_fin": -330,
+     "appui": "en l'air",
+     "pied_gauche": "suit, tendu, monte à son tour",
+     "pied_droit": "déjà haut, commence à redescendre",
+     "corps": "corps à l'horizontale, dos creusé, bras ouverts, regard vers l'épaule gauche",
+     "deplacement": "vers l'avant",
+     "origine": "S et V",
+     "contact_glace": "rien",
+     "bassin": "1 à 1,2 m, corps à plat",
+     "penche": "90° vers l'avant"
+    },
+    {
+     "titre": "Reçois sur le pied droit",
+     "cap_bassin_fin": -450,
+     "appui": "droit",
+     "pied_gauche": "encore en l'air derrière",
+     "pied_droit": "se pose, plié",
+     "corps": "buste qui se redresse ; une main peut toucher la glace pour t'aider",
+     "deplacement": "vers l'arrière",
+     "origine": "S et V",
+     "contact_glace": "lame droite",
+     "bassin": "au genou",
+     "penche": "60° vers l'avant"
+    },
+    {
+     "titre": "Finis",
+     "cap_bassin_fin": -540,
+     "appui": "deux pieds",
+     "pied_gauche": "se pose",
+     "pied_droit": "plié",
+     "corps": "redresse-toi, bras ouverts",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "À maîtriser d'abord sur l'herbe.",
+    "Lancer la jambe à fond dès le premier essai.",
+    "Buste qui tombe : garde la poitrine relevée."
+   ],
+   "fiabilite": "Très bonne : deux tutoriels parlés qui concordent et une vidéo.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=ISgXZU-BNnk",
+    "https://www.youtube.com/watch?v=xibQVI-6WVY",
+    "https://www.youtube.com/watch?v=AmZFtgm9Is4"
+   ]
+  },
+  {
+   "id": "backflip",
+   "nom": "Backflip",
+   "categorie": "Acrobaties",
+   "niveau": 5,
+   "prerequis": [],
+   "version": "Salto arrière groupé, départ et arrivée sur deux pieds, en glissant doucement.",
+   "duree": "environ 0,5 s en l'air",
+   "etapes": [
+    {
+     "titre": "Glisse lentement, bras en haut",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "à plat, écart des hanches",
+     "pied_droit": "à plat",
+     "corps": "bras tendus vers le ciel",
+     "deplacement": "vers l'arrière, lent",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Plie, bras en arrière",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "plié",
+     "pied_droit": "plié",
+     "corps": "bras qui descendent et passent derrière",
+     "deplacement": "lent",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "au genou",
+     "penche": "25° vers l'avant"
+    },
+    {
+     "titre": "Lance les bras et saute",
+     "cap_bassin_fin": 0,
+     "appui": "avant des lames puis en l'air",
+     "pied_gauche": "pousse",
+     "pied_droit": "pousse",
+     "corps": "bras lancés vers le haut, corps tendu, regard devant",
+     "deplacement": "vers le haut",
+     "origine": "V",
+     "contact_glace": "avant des deux lames puis rien",
+     "bassin": "debout",
+     "penche": "10° vers l'arrière"
+    },
+    {
+     "titre": "Groupe",
+     "cap_bassin_fin": 0,
+     "appui": "en l'air",
+     "pied_gauche": "genou vers la poitrine",
+     "pied_droit": "genou vers la poitrine",
+     "corps": "mains vers les genoux, tête en arrière ; à l'envers à mi-chemin",
+     "deplacement": "presque sur place",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "1,2 à 1,5 m, à l'envers",
+     "penche": "180° puis 270° vers l'arrière"
+    },
+    {
+     "titre": "Ouvre et reçois",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "se tend puis plie",
+     "pied_droit": "se tend puis plie",
+     "corps": "buste penché en avant, bras vers la glace",
+     "deplacement": "glisse",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "au genou",
+     "penche": "50° vers l'avant"
+    },
+    {
+     "titre": "Redresse-toi",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "se tend",
+     "pied_droit": "se tend",
+     "corps": "bras devant",
+     "deplacement": "glisse",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Figure dangereuse : à apprendre en salle avec un entraîneur et des tapis, jamais seul sur la glace."
+   ],
+   "fiabilite": "Moyenne : une vidéo nette, relue au ralenti, sans explication.",
+   "non_visible": "Le sens de glisse au départ.",
+   "videos": [
+    "https://www.youtube.com/watch?v=853hRI0UoMM"
+   ]
+  },
+  {
+   "id": "sliding-headstand",
+   "nom": "Sliding Headstand",
+   "categorie": "Acrobaties",
+   "niveau": 5,
+   "prerequis": [],
+   "version": "Équilibre sur la tête en glissant, mains de chaque côté.",
+   "duree": "2 à 6 s de glisse",
+   "etapes": [
+    {
+     "titre": "Patine à vitesse modérée",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse",
+     "pied_droit": "glisse",
+     "corps": "bonnet ou casque, glace lisse et neuve",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Glisse sur les genoux",
+     "cap_bassin_fin": 0,
+     "appui": "deux genoux",
+     "pied_gauche": "derrière",
+     "pied_droit": "derrière",
+     "corps": "genouillères qui glissent, buste droit",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "deux genoux",
+     "bassin": "au genou"
+    },
+    {
+     "titre": "Pose la tête et les mains",
+     "cap_bassin_fin": 0,
+     "appui": "tête, mains, pieds",
+     "pied_gauche": "tendu derrière, avant de la lame posé",
+     "pied_droit": "tendu derrière",
+     "corps": "tête et mains en triangle, ventre serré",
+     "deplacement": "vers l'avant",
+     "origine": "S et V",
+     "contact_glace": "haut du crâne, deux mains, avant des lames",
+     "bassin": "à hauteur de hanche, au-dessus de la tête",
+     "penche": "130° vers l'avant",
+     "main": "mains en arrière de la tête, écart des épaules"
+    },
+    {
+     "titre": "Monte les genoux groupés",
+     "cap_bassin_fin": 0,
+     "appui": "tête et mains",
+     "pied_gauche": "genou plié contre la poitrine",
+     "pied_droit": "genou plié contre la poitrine",
+     "corps": "presque tout le poids sur la tête",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "haut du crâne, deux mains",
+     "bassin": "80 cm, à l'envers",
+     "penche": "180°, tête en bas"
+    },
+    {
+     "titre": "Tends les jambes",
+     "cap_bassin_fin": 0,
+     "appui": "tête et mains",
+     "pied_gauche": "tendu vers le haut, serré ou écarté",
+     "pied_droit": "tendu vers le haut",
+     "corps": "corps droit",
+     "deplacement": "vers l'avant",
+     "origine": "S et V",
+     "contact_glace": "haut du crâne, deux mains",
+     "bassin": "80 cm, à l'envers",
+     "penche": "180°, tête en bas",
+     "main": "mains qui frôlent la glace"
+    },
+    {
+     "titre": "Redescends",
+     "cap_bassin_fin": 0,
+     "appui": "genoux puis pieds",
+     "pied_gauche": "plié, genou au sol",
+     "pied_droit": "plié",
+     "corps": "même chemin en sens inverse",
+     "deplacement": "lent",
+     "origine": "V",
+     "contact_glace": "genoux, mains",
+     "bassin": "au genou puis debout"
+    }
+   ],
+   "erreurs": [
+    "Glace abîmée : coupures et arrêt brutal.",
+    "Ne pas savoir tenir un équilibre sur la tête au sol.",
+    "Le cou porte presque tout : progresse lentement."
+   ],
+   "fiabilite": "Très bonne : tutoriel parlé et deux vidéos.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=gfNIkS6wuBc",
+    "https://www.youtube.com/watch?v=hXUuTnMaTio"
+   ]
+  },
+  {
+   "id": "b-twist",
+   "nom": "B-Twist",
+   "categorie": "Acrobaties",
+   "niveau": 5,
+   "prerequis": [
+    "Butterfly"
+   ],
+   "version": "Butterfly avec une vrille complète en l'air. Tour à gauche.",
+   "duree": "0,5 à 0,6 s en l'air",
+   "etapes": [
+    {
+     "titre": "Entre comme un Butterfly",
+     "cap_bassin_fin": -90,
+     "appui": "droit",
+     "pied_gauche": "suit",
+     "pied_droit": "glisse, plié",
+     "corps": "bras armés à droite",
+     "deplacement": "vers l'avant, courbe",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Demi-tour, buste en bas",
+     "cap_bassin_fin": -180,
+     "appui": "gauche",
+     "pied_gauche": "se pose, plié",
+     "pied_droit": "reste derrière",
+     "corps": "buste qui passe bas, bras qui balayent",
+     "deplacement": "pivote",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "au-dessus du genou",
+     "penche": "70° vers l'avant"
+    },
+    {
+     "titre": "Lance la jambe droite",
+     "cap_bassin_fin": -250,
+     "appui": "gauche",
+     "pied_gauche": "pousse",
+     "pied_droit": "balance haut derrière",
+     "corps": "bras gauche qui ouvre vers le haut",
+     "deplacement": "vers le haut",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "debout",
+     "penche": "80° vers l'avant"
+    },
+    {
+     "titre": "À plat, vrille",
+     "cap_bassin_fin": -360,
+     "appui": "en l'air",
+     "pied_gauche": "rejoint, tendu",
+     "pied_droit": "tendu",
+     "corps": "corps à l'horizontale, bras serrés sur la poitrine ; un tour complet autour de l'axe du corps, vers la gauche",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "rien",
+     "bassin": "1 à 1,3 m, corps à plat",
+     "penche": "90°, face au ciel à mi-vrille"
+    },
+    {
+     "titre": "Ouvre et reçois sur un pied",
+     "cap_bassin_fin": -470,
+     "appui": "droit",
+     "pied_gauche": "encore en l'air",
+     "pied_droit": "se pose, plié",
+     "corps": "buste penché, bras qui s'ouvrent",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "au genou",
+     "penche": "70° vers l'avant"
+    },
+    {
+     "titre": "Redresse-toi",
+     "cap_bassin_fin": -540,
+     "appui": "deux pieds",
+     "pied_gauche": "se pose",
+     "pied_droit": "plié",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "À apprendre au sol d'abord, Butterfly acquis."
+   ],
+   "fiabilite": "Moyenne : une vidéo au ralenti très nette, sans explication ; les pieds suivent la fiche Butterfly.",
+   "non_visible": "Le pied exact à la réception.",
+   "videos": [
+    "https://www.youtube.com/watch?v=PlfMsc67YCM"
+   ]
+  }
+ ]
+}

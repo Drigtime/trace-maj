@@ -1,0 +1,416 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "double-boucle-pique",
+   "nom": "Double boucle piqué",
+   "anglais": "Double toe loop",
+   "categorie": "Sauts",
+   "lame": "Patin National 7e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 7 : double boucle piquée ; deux essais possibles",
+   "prerequis": [
+    "Boucle piqué",
+    "Double salchow"
+   ],
+   "version": "Rotation vers la gauche. Même appel que le simple : dehors arrière droit, piqué de la pointe gauche.",
+   "etapes": [
+    {
+     "titre": "Passe le trois",
+     "appui": "droit",
+     "sens": "avant puis arrière",
+     "carre": "dedans, puis dehors",
+     "autre_pied": "le gauche derrière",
+     "buste": "droit, bloqué",
+     "bras": "un bras devant, un bras derrière",
+     "cap_bassin_fin": -210,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas. Entrée au choix, comme pour le simple.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Va chercher droit derrière",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'allonge droit derrière",
+     "buste": "droit",
+     "bras": "le gauche devant, le droit sur le côté",
+     "cap_bassin_fin": -235,
+     "deplacement": "recule en ligne",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Pique et fais passer le pied droit",
+     "appui": "droit, puis pointe gauche",
+     "sens": "arrière, puis en l'air",
+     "carre": "dehors, puis aucune",
+     "autre_pied": "la pointe gauche pique, le pied droit glisse et monte devant, pointe tirée vers le haut",
+     "buste": "droit",
+     "bras": "montent devant",
+     "cap_bassin_fin": -380,
+     "deplacement": "vers le haut",
+     "pique": true,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Serre vite",
+     "appui": "aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le gauche se croise devant le droit",
+     "buste": "droit, axe côté droit",
+     "bras": "serrés devant la poitrine",
+     "cap_bassin_fin": -800,
+     "deplacement": "en l'air",
+     "pique": false,
+     "origine": "S",
+     "genou": "en l'air",
+     "hauteur_libre": "en l'air"
+    },
+    {
+     "titre": "Reçois et tiens",
+     "appui": "droit, pointe puis lame",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'ouvre et se tend derrière",
+     "buste": "droit, bloqué",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -970,
+     "deplacement": "longue courbe arrière",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "Tu piques sur le côté ou en contournant : pique droit derrière toi, sinon l'axe part de travers.",
+    "Tu te tournes vers l'avant avant de décoller, comme un saut de valse : fais glisser le pied droit devant toi avant de tourner."
+   ],
+   "fiabilite": "Bonne : une patineuse l'explique avec des exercices progressifs. Les images du saut n'ont pas été étudiées, les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=vZE0C0riWrk",
+    "https://www.youtube.com/watch?v=vS_W7EsenSE"
+   ],
+   "tours": "2 tours, dont une partie se fait sur la glace à l'appel",
+   "pied_reception": "droit, dehors arrière"
+  },
+  {
+   "id": "pirouette-sautee",
+   "nom": "Pirouette sautée",
+   "anglais": "Flying spin",
+   "categorie": "Pirouettes",
+   "lame": "Patin National 7e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 7 : pirouette sautée, six tours au moins",
+   "prerequis": [
+    "Pirouette allongée (horizontale)",
+    "Pirouette debout dehors arrière"
+   ],
+   "version": "Exemple choisi par Claude : l'allongée sautée (flying camel). Tu sautes du pied gauche et tu tournes sur le pied droit, vers la gauche.",
+   "etapes": [
+    {
+     "titre": "Tiens la carre, buste bas",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit derrière",
+     "buste": "penché, poitrine basse",
+     "bras": "le gauche devant",
+     "cap_bassin_fin": -90,
+     "deplacement": "courbe à gauche qui se resserre",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas. L'entrée peut partir d'un trois dedans avant.",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Balaie et saute",
+     "appui": "gauche, qui finit sur ses pointes",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le droit suit le bras et contourne",
+     "buste": "reste bas",
+     "bras": "le gauche balaie à plat vers la gauche",
+     "cap_bassin_fin": -240,
+     "deplacement": "petit saut par-dessus la trace, hors du cercle",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "tendu",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Pose le pied droit",
+     "appui": "droit, pointe puis avant arrondi de la lame",
+     "sens": "sur place",
+     "carre": "dehors",
+     "autre_pied": "le gauche monte peu à peu, comme un escalier en colimaçon",
+     "buste": "parallèle à la glace",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -450,
+     "deplacement": "la glisse s'arrête",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Tourne à l'horizontale",
+     "appui": "droit",
+     "sens": "sur place",
+     "carre": "dehors",
+     "autre_pied": "le gauche tendu derrière",
+     "buste": "parallèle à la glace",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -2610,
+     "deplacement": "sur place, 6 tours",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "tendu",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Sors",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche redescend derrière",
+     "buste": "se redresse, rotation bloquée",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -2700,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "V",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "Tu sautes buste droit et la pirouette manque d'élan : garde la poitrine basse et à plat dès l'entrée.",
+    "Tu sautes trop tôt ou en tournant autour de la trace : tiens la carre, puis saute par-dessus la ligne.",
+    "Tu lances la jambe gauche d'un coup vers le haut : fais-la monter progressivement."
+   ],
+   "fiabilite": "Bonne : une patineuse l'explique, comparé à ses images, petites. Les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=dTWndXzMKgE",
+    "https://www.youtube.com/watch?v=Z5aYvq_3xi8"
+   ],
+   "tours": "6 tours au moins",
+   "pied_reception": "droit, dehors arrière (sortie)"
+  },
+  {
+   "id": "pirouette-cambree",
+   "nom": "Pirouette cambrée",
+   "anglais": "Layback spin",
+   "categorie": "Pirouettes",
+   "lame": "Patin National 7e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 7 : pirouette cambrée, six tours au moins (test des filles)",
+   "prerequis": [
+    "Pirouette debout sur un pied",
+    "Pirouette attitude"
+   ],
+   "version": "Rotation vers la gauche sur le pied gauche.",
+   "etapes": [
+    {
+     "titre": "Installe l'attitude",
+     "appui": "gauche, avant arrondi de la lame",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit derrière, genou plié et haut, lame parallèle à la glace",
+     "buste": "droit",
+     "bras": "en rond devant toi, à hauteur des côtes",
+     "cap_bassin_fin": -720,
+     "deplacement": "sur place, 2 tours pour centrer",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "tendu",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Tourne le buste à l'opposé de la jambe",
+     "appui": "gauche",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit reste haut derrière",
+     "buste": "tourné vers la gauche, l'épaule gauche tire vers la hanche droite",
+     "bras": "en rond devant toi",
+     "cap_bassin_fin": -1080,
+     "deplacement": "sur place",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Pousse les hanches devant",
+     "appui": "gauche",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit reste haut derrière",
+     "buste": "les hanches avancent au-delà de la pointe, menton rentré",
+     "bras": "en rond devant toi",
+     "cap_bassin_fin": -1440,
+     "deplacement": "sur place",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "tendu",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Laisse partir la tête",
+     "appui": "gauche",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit reste haut derrière",
+     "buste": "cambré, la tête bascule en dernier",
+     "bras": "en rond, ils peuvent monter",
+     "cap_bassin_fin": -2520,
+     "deplacement": "sur place, 6 tours au total",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "tendu",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Remonte et sors",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'ouvre derrière",
+     "buste": "se redresse, rotation bloquée",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -2700,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "V",
+     "doute": "Sortie peu détaillée par la source.",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "Les hanches tombent sur la carre dedans et tu fais un grand cercle : tourne le buste à l'opposé de la jambe libre.",
+    "Tu cambres avec les côtes, hanches en arrière : le mouvement part des hanches, qui avancent.",
+    "Tu lâches la tête avant d'être centré : attends que les hanches soient en place, sinon la chute est dangereuse."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en quatre temps, comparé à ses images. Les angles sont déduits. Position exigeante pour le dos : échauffement nécessaire.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=7suDzMRowC0"
+   ],
+   "tours": "6 tours au moins",
+   "pied_reception": "droit, dehors arrière (sortie)"
+  },
+  {
+   "id": "ina-bauer",
+   "nom": "Fente Ina Bauer",
+   "anglais": "Ina Bauer",
+   "categorie": "Attitudes",
+   "lame": "Patin National 7e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 7 : fente Ina Bauer",
+   "prerequis": [
+    "Petit aigle (dedans)",
+    "Croisé arrière"
+   ],
+   "version": "Pied gauche devant, déplacement vers ta gauche, sur la carre dedans.",
+   "etapes": [
+    {
+     "titre": "Prends de la vitesse en arrière",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le gauche derrière, prêt à s'ouvrir",
+     "buste": "tourné vers le centre du cercle",
+     "bras": "ouverts",
+     "cap_bassin_fin": 40,
+     "deplacement": "courbe arrière à droite, après des croisés arrière",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Ouvre et pose le pied gauche",
+     "appui": "deux pieds, lames parallèles, pointes opposées",
+     "sens": "de côté",
+     "carre": "dedans",
+     "autre_pied": "aucun, les deux pieds portent",
+     "buste": "face au centre du cercle",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -30,
+     "deplacement": "glisse vers ta gauche en courbe",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Charge la jambe avant",
+     "appui": "deux pieds, les deux tiers du poids sur le gauche",
+     "sens": "de côté",
+     "carre": "dedans",
+     "autre_pied": "aucun ; genou gauche plié, jambe droite tendue derrière",
+     "buste": "droit ou légèrement cambré, épaule gauche tirée en arrière",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 5,
+     "deplacement": "longue courbe",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Reviens en arrière",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le gauche se rapproche",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 110,
+     "deplacement": "courbe arrière à droite",
+     "pique": false,
+     "origine": "D",
+     "doute": "La sortie n'est pas décrite par la source.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Le poids reste sur la jambe arrière et tu te tords : mets 60 à 70 % du poids sur le pied avant.",
+    "Les pieds ne sont pas parallèles et le cercle se resserre : aligne les lames comme sur deux rails.",
+    "Le genou et l'épaule avant rentrent : ouvre-les vers le sens du déplacement."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail et Wikipédia confirme la position. Les images n'ont pas été étudiées de près, les angles et la sortie sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_attitudes_et_mouvements_de_transition_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=ffbE0b_X49M",
+    "https://www.youtube.com/watch?v=URGCqSUtTEA"
+   ],
+   "tours": null,
+   "pied_reception": null
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite (sens horaire vu de dessus), négatif vers la gauche. S = dit ou écrit dans une source, V = vu sur les images d'une vidéo, D = déduit. Une seule version est décrite, l'autre est son miroir. Les carres ne sont données que si une source les nomme. bassin : debout, demi-plié, au genou, au ras. penche : inclinaison du corps estimée à l'œil.",
+ "note": "Rotations, 8 figures sur 9. Inverse Pendulum : aucune source nommée ainsi. Le sens de rotation décrit est un choix ; quand la fiche ne dit pas S, le pied d'appui peut être l'autre dans la vidéo.",
+ "fiches": [
+  {
+   "id": "knee-spin",
+   "nom": "Knee Spin",
+   "categorie": "Rotations",
+   "niveau": 1,
+   "prerequis": [],
+   "version": "Toupie sur les deux genoux. Décrite vers la gauche.",
+   "duree": "3 à 4 s de rotation",
+   "etapes": [
+    {
+     "titre": "Glisse en grande fente",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "tendu derrière, posé",
+     "pied_droit": "devant, genou très plié",
+     "corps": "buste droit, bras ouverts à hauteur d'épaules",
+     "deplacement": "vers l'avant, courbe à gauche",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "10° vers l'avant"
+    },
+    {
+     "titre": "Pose un genou",
+     "cap_bassin_fin": -90,
+     "appui": "droit et genou gauche",
+     "pied_gauche": "genou sur la glace, patin derrière",
+     "pied_droit": "à plat, freine et fait tourner",
+     "corps": "descends sans tomber sur le genou, bras encore ouverts",
+     "deplacement": "courbe serrée",
+     "origine": "V",
+     "contact_glace": "genou gauche, lame droite",
+     "bassin": "au genou"
+    },
+    {
+     "titre": "Pose l'autre genou",
+     "cap_bassin_fin": -180,
+     "appui": "deux genoux",
+     "pied_gauche": "patin derrière, au ras",
+     "pied_droit": "le genou rejoint l'autre, serré",
+     "corps": "buste droit, bras ramenés vers la poitrine",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "deux genoux",
+     "bassin": "au genou"
+    },
+    {
+     "titre": "Tourne",
+     "cap_bassin_fin": -1080,
+     "appui": "deux genoux",
+     "pied_gauche": "immobile derrière",
+     "pied_droit": "immobile derrière",
+     "corps": "buste vertical ; bras serrés pour accélérer, ouverts pour ralentir",
+     "deplacement": "sur place",
+     "origine": "V et D",
+     "contact_glace": "deux genoux",
+     "bassin": "au genou"
+    },
+    {
+     "titre": "Relève-toi",
+     "cap_bassin_fin": -1080,
+     "appui": "droit",
+     "pied_gauche": "genou encore posé puis debout",
+     "pied_droit": "se pose à plat devant",
+     "corps": "mains sur la cuisse au besoin",
+     "deplacement": "arrêté",
+     "origine": "D",
+     "contact_glace": "genou gauche, lame droite",
+     "bassin": "remonte de au genou à debout"
+    }
+   ],
+   "erreurs": [
+    "Sans genouillères, le choc et le froid font mal."
+   ],
+   "fiabilite": "Moyenne : une vidéo sans explication.",
+   "non_visible": "Le nombre exact de tours ; environ 3 à 5.",
+   "videos": [
+    "https://www.youtube.com/watch?v=QNoOStwZ5q0"
+   ]
+  },
+  {
+   "id": "v-spin-avant",
+   "nom": "Forward V-Spin",
+   "categorie": "Rotations",
+   "niveau": 2,
+   "prerequis": [
+    "2 Feet Spin"
+   ],
+   "version": "Toupie sur deux pieds, talons proches, pointes ouvertes en V. Décrite vers la gauche.",
+   "duree": "2 à 3 s",
+   "etapes": [
+    {
+     "titre": "Entre en courbe",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "glisse sur la courbe",
+     "pied_droit": "pousse puis reste derrière",
+     "corps": "debout, bras un peu ouverts",
+     "deplacement": "vers l'avant, courbe à gauche",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Ramène le pied droit",
+     "cap_bassin_fin": -180,
+     "appui": "deux pieds",
+     "pied_gauche": "freine en pivotant",
+     "pied_droit": "contourne et vient à côté, écart d'un patin",
+     "corps": "jambes presque tendues",
+     "deplacement": "courbe qui se referme",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Ferme le V",
+     "cap_bassin_fin": -360,
+     "appui": "deux pieds",
+     "pied_gauche": "talon contre l'autre talon, pointe ouverte",
+     "pied_droit": "talon contre l'autre talon, pointe ouverte",
+     "corps": "genoux à peine pliés, bras bas",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Tourne en V",
+     "cap_bassin_fin": -1080,
+     "appui": "deux pieds",
+     "pied_gauche": "pivote",
+     "pied_droit": "pivote",
+     "corps": "corps bien vertical, bras le long du corps",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Sors",
+     "cap_bassin_fin": -1080,
+     "appui": "droit",
+     "pied_gauche": "se lève à peine",
+     "pied_droit": "glisse",
+     "corps": "bras ouverts",
+     "deplacement": "glisse douce",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication, pieds visibles.",
+   "non_visible": "La part talon ou pointe de l'appui. Les pieds semblent parfois se croiser un instant à l'entrée.",
+   "videos": [
+    "https://www.youtube.com/watch?v=yJrcTFon_DE"
+   ]
+  },
+  {
+   "id": "pirouette",
+   "nom": "Pirouette",
+   "categorie": "Rotations",
+   "niveau": 3,
+   "prerequis": [
+    "2 Feet Spin"
+   ],
+   "version": "Toupie debout sur un pied. Décrite vers la gauche, sur le pied gauche.",
+   "duree": "5 à 8 s, 1,5 à 2 tours par seconde",
+   "etapes": [
+    {
+     "titre": "Prends l'élan bas",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "tendu sur le côté",
+     "pied_droit": "glisse, genou très plié",
+     "corps": "buste un peu penché, bras croisés d'un côté pour armer",
+     "deplacement": "courbe",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Monte sur le pied gauche",
+     "cap_bassin_fin": -90,
+     "appui": "gauche",
+     "pied_gauche": "entre sur une courbe serrée",
+     "pied_droit": "pousse puis reste loin sur le côté, à hauteur de genou",
+     "corps": "te redresses, bras grands ouverts",
+     "deplacement": "courbe serrée à gauche",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "presque debout"
+    },
+    {
+     "titre": "Balance la jambe libre devant",
+     "cap_bassin_fin": -360,
+     "appui": "gauche",
+     "pied_gauche": "pivote sur place",
+     "pied_droit": "passe de l'arrière à l'avant, tendu, à hauteur de genou",
+     "corps": "bras à l'horizontale",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Serre",
+     "cap_bassin_fin": -720,
+     "appui": "gauche",
+     "pied_gauche": "pivote",
+     "pied_droit": "ramené contre le mollet ou le genou gauche",
+     "corps": "coudes pliés, mains sur la poitrine : la rotation accélère",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Tiens",
+     "cap_bassin_fin": -2160,
+     "appui": "gauche",
+     "pied_gauche": "pivote, jambe tendue",
+     "pied_droit": "contre la jambe d'appui",
+     "corps": "corps vertical, regard droit",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Ouvre et sors",
+     "cap_bassin_fin": -2340,
+     "appui": "droit",
+     "pied_gauche": "se lève et part derrière",
+     "pied_droit": "se pose et glisse en arrière",
+     "corps": "bras ouverts d'un coup pour freiner la rotation",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "V et D",
+     "contact_glace": "lame droite",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo longue et nette, sans explication.",
+   "non_visible": "La sortie exacte ; la partie de la lame.",
+   "videos": [
+    "https://www.youtube.com/watch?v=iVzdUXbFT88"
+   ]
+  },
+  {
+   "id": "deux-pieds-talons",
+   "nom": "2 Feet Heel Spin",
+   "categorie": "Rotations",
+   "niveau": 3,
+   "prerequis": [
+    "Pirouette"
+   ],
+   "version": "Toupie sur les deux talons. Décrite vers la gauche.",
+   "duree": "environ 1,5 s de rotation",
+   "etapes": [
+    {
+     "titre": "Arrive jambes écartées",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "écarté d'environ deux patins",
+     "pied_droit": "écarté",
+     "corps": "genoux pliés, buste un peu penché, bras armés",
+     "deplacement": "courbe",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "demi-plié",
+     "penche": "15° vers l'avant"
+    },
+    {
+     "titre": "Lance le tour",
+     "cap_bassin_fin": -180,
+     "appui": "deux pieds",
+     "pied_gauche": "se rapproche",
+     "pied_droit": "se rapproche en pivotant",
+     "corps": "les épaules partent d'abord",
+     "deplacement": "courbe serrée",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Monte sur les talons",
+     "cap_bassin_fin": -270,
+     "appui": "deux talons",
+     "pied_gauche": "pointe levée de quelques centimètres, sous le bassin",
+     "pied_droit": "pointe levée, à côté",
+     "corps": "jambes tendues, bras à l'horizontale",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "arrière des deux lames",
+     "bassin": "debout",
+     "penche": "5° vers l'arrière"
+    },
+    {
+     "titre": "Tourne",
+     "cap_bassin_fin": -720,
+     "appui": "deux talons",
+     "pied_gauche": "pivote sur le talon",
+     "pied_droit": "pivote sur le talon",
+     "corps": "corps vertical, bras ouverts",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "arrière des deux lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Repose les pointes",
+     "cap_bassin_fin": -810,
+     "appui": "deux pieds",
+     "pied_gauche": "à plat, s'écarte",
+     "pied_droit": "à plat",
+     "corps": "genoux pliés pour absorber",
+     "deplacement": "repart en glisse",
+     "origine": "V",
+     "contact_glace": "deux lames",
+     "bassin": "demi-plié"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication ; les pointes levées se voient mal de loin.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=6JjoKM-Ds70"
+   ]
+  },
+  {
+   "id": "twizzle",
+   "nom": "Twizzle",
+   "categorie": "Rotations",
+   "niveau": 3,
+   "prerequis": [
+    "Pirouette"
+   ],
+   "version": "Suite rapide de tours sur un seul pied en avançant. Version : pied droit, vers l'avant, carre intérieure, tours à gauche.",
+   "duree": "environ 0,4 s par tour",
+   "etapes": [
+    {
+     "titre": "Arme les épaules",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "prêt à pousser",
+     "pied_droit": "à côté",
+     "corps": "bras gauche devant, bras droit un peu en arrière",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Pousse sur le pied droit",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "pousse, puis se lève",
+     "pied_droit": "glisse, carre intérieure",
+     "corps": "tout le poids au-dessus de la jambe droite",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lame droite",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Premier demi-tour",
+     "cap_bassin_fin": -180,
+     "appui": "droit",
+     "pied_gauche": "ramené contre la jambe droite, à hauteur de cheville",
+     "pied_droit": "appui qui passe du talon à l'avant",
+     "corps": "les épaules se bloquent après l'élan, bras serrés",
+     "deplacement": "continue tout droit",
+     "origine": "S",
+     "contact_glace": "lame droite",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Deuxième demi-tour",
+     "cap_bassin_fin": -360,
+     "appui": "droit",
+     "pied_gauche": "reste collé",
+     "pied_droit": "appui qui repasse de l'avant au talon",
+     "corps": "corps vertical",
+     "deplacement": "continue tout droit",
+     "origine": "S",
+     "contact_glace": "lame droite",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Enchaîne",
+     "cap_bassin_fin": -720,
+     "appui": "droit",
+     "pied_gauche": "reste collé",
+     "pied_droit": "talon, avant, talon, sans pause",
+     "corps": "idem",
+     "deplacement": "continue tout droit",
+     "origine": "S",
+     "contact_glace": "lame droite",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Repose le pied gauche",
+     "cap_bassin_fin": -720,
+     "appui": "passe à gauche",
+     "pied_gauche": "se pose et glisse",
+     "pied_droit": "se lève",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'avant",
+     "origine": "S",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié"
+    }
+   ],
+   "erreurs": [
+    "Rester sur l'avant de la lame : le tour devient une toupie sur place.",
+    "Laisser le poids entre les deux pieds."
+   ],
+   "fiabilite": "Bonne pour les pieds : tutoriel parlé de patinage artistique, valable tel quel ; pas de vidéo freestyle.",
+   "non_visible": "Si l'espace artistique a déjà un Twizzle, les deux doivent rester cohérents.",
+   "videos": [
+    "https://www.youtube.com/watch?v=57e3vAkCxHk"
+   ]
+  },
+  {
+   "id": "backwards-toe-spin",
+   "nom": "Backwards Toe Spin",
+   "categorie": "Rotations",
+   "niveau": 4,
+   "prerequis": [
+    "Toe Donut"
+   ],
+   "version": "Toupie sur l'avant d'une lame après une entrée en arrière. Pied droit au sol, vers la gauche.",
+   "duree": "3 à 6 s",
+   "etapes": [
+    {
+     "titre": "Recule en courbe",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "recule",
+     "pied_droit": "croise ou suit derrière",
+     "corps": "bras ouverts, genou plié",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Ouvre et fais un pas",
+     "cap_bassin_fin": -180,
+     "appui": "passe à droite",
+     "pied_gauche": "pousse puis passe derrière",
+     "pied_droit": "se pose à l'intérieur de la courbe",
+     "corps": "un bras devant, l'autre derrière",
+     "deplacement": "courbe serrée",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Monte sur l'avant de la lame",
+     "cap_bassin_fin": -360,
+     "appui": "droit",
+     "pied_gauche": "se lève, genou plié, pied derrière le mollet droit",
+     "pied_droit": "talon levé de quelques centimètres",
+     "corps": "te grandis, bras qui montent",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "avant de la lame droite",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Tourne serré",
+     "cap_bassin_fin": -1800,
+     "appui": "droit",
+     "pied_gauche": "reste contre le mollet ou le genou droit",
+     "pied_droit": "pivote sur l'avant de la lame",
+     "corps": "bras repliés devant ou au-dessus de la tête, corps vertical",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "avant de la lame droite",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Redescends",
+     "cap_bassin_fin": -1980,
+     "appui": "droit",
+     "pied_gauche": "s'ouvre derrière",
+     "pied_droit": "à plat, glisse en arrière",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'arrière",
+     "origine": "V et D",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication, patineur petit à l'image.",
+   "non_visible": "Le pied exact et la courbe d'entrée.",
+   "videos": [
+    "https://www.youtube.com/watch?v=BbTYCdpPse8"
+   ]
+  },
+  {
+   "id": "heel-spin",
+   "nom": "Heel Spin",
+   "categorie": "Rotations",
+   "niveau": 4,
+   "prerequis": [
+    "Pirouette"
+   ],
+   "version": "Toupie sur un seul talon. Pied gauche au sol, vers la gauche.",
+   "duree": "2 à 4 s",
+   "etapes": [
+    {
+     "titre": "Entre jambes ouvertes",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "tendu devant, prêt à se poser",
+     "pied_droit": "glisse, genou plié",
+     "corps": "bras grands ouverts",
+     "deplacement": "courbe",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié",
+     "penche": "15° vers l'avant"
+    },
+    {
+     "titre": "Passe sur le pied gauche",
+     "cap_bassin_fin": -120,
+     "appui": "gauche",
+     "pied_gauche": "prend la courbe serrée",
+     "pied_droit": "pousse et reste sur le côté",
+     "corps": "te redresses",
+     "deplacement": "courbe serrée",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "presque debout"
+    },
+    {
+     "titre": "Bascule sur le talon",
+     "cap_bassin_fin": -360,
+     "appui": "gauche",
+     "pied_gauche": "pointe levée, seul l'arrière de la lame touche",
+     "pied_droit": "levé, ramené près de la cheville",
+     "corps": "bras qui se referment",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "arrière de la lame gauche",
+     "bassin": "debout",
+     "penche": "5° vers l'arrière"
+    },
+    {
+     "titre": "Tourne",
+     "cap_bassin_fin": -1440,
+     "appui": "gauche",
+     "pied_gauche": "pivote sur le talon, jambe tendue",
+     "pied_droit": "contre la jambe gauche, à hauteur de cheville ou de mollet",
+     "corps": "mains devant la poitrine",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "arrière de la lame gauche",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Sors",
+     "cap_bassin_fin": -1620,
+     "appui": "droit",
+     "pied_gauche": "se repose à plat puis se lève",
+     "pied_droit": "se pose et glisse",
+     "corps": "bras ouverts, genou plié",
+     "deplacement": "glisse",
+     "origine": "V et D",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication, avec des gros plans des pieds.",
+   "non_visible": "Le pied exact.",
+   "videos": [
+    "https://www.youtube.com/watch?v=X92ffU_ZRfk"
+   ]
+  },
+  {
+   "id": "pendulum",
+   "nom": "Pendulum",
+   "categorie": "Rotations",
+   "niveau": 4,
+   "prerequis": [],
+   "version": "Tu tournes en rond sur une jambe qui pompe, l'autre balance comme un pendule. Version vers l'avant, plus facile. Pied gauche au sol, vers la gauche.",
+   "duree": "environ 1 s par balancier",
+   "etapes": [
+    {
+     "titre": "Lance la rotation à deux pieds",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse sur un petit cercle",
+     "pied_droit": "glisse sur le cercle",
+     "corps": "bras écartés et tendus pour l'équilibre",
+     "deplacement": "petit cercle à gauche",
+     "origine": "S",
+     "contact_glace": "deux lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Plie et recule la jambe libre",
+     "cap_bassin_fin": -90,
+     "appui": "gauche",
+     "pied_gauche": "genou plié, prêt à pomper",
+     "pied_droit": "se lève et part derrière, genou plié",
+     "corps": "buste un peu penché en avant",
+     "deplacement": "cercle",
+     "origine": "S et V",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié",
+     "penche": "15° vers l'avant"
+    },
+    {
+     "titre": "Pousse et lance devant",
+     "cap_bassin_fin": -180,
+     "appui": "gauche",
+     "pied_gauche": "pousse la glace, appui entre le milieu et l'avant de la lame",
+     "pied_droit": "lancé tout droit devant, à hauteur de genou ou plus haut",
+     "corps": "tout le poids sur la jambe gauche",
+     "deplacement": "cercle",
+     "origine": "S et V",
+     "contact_glace": "lame gauche",
+     "bassin": "remonte presque debout",
+     "penche": "10° vers l'arrière"
+    },
+    {
+     "titre": "Laisse revenir le balancier",
+     "cap_bassin_fin": -270,
+     "appui": "gauche",
+     "pied_gauche": "replie",
+     "pied_droit": "redescend et repart derrière",
+     "corps": "bras toujours écartés",
+     "deplacement": "cercle",
+     "origine": "S et V",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Recommence",
+     "cap_bassin_fin": -360,
+     "appui": "gauche",
+     "pied_gauche": "pousse encore",
+     "pied_droit": "repart devant",
+     "corps": "même rythme pour les deux jambes",
+     "deplacement": "cercle",
+     "origine": "S",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié"
+    }
+   ],
+   "erreurs": [
+    "Cercle trop grand au début : les jambes se désynchronisent.",
+    "Trop ou pas assez d'élan : tu bascules vers l'extérieur ou l'intérieur.",
+    "Pour débuter, repose le pied libre après chaque balancier."
+   ],
+   "fiabilite": "Bonne : deux tutoriels parlés ; hauteurs estimées.",
+   "non_visible": "Un tour demande un ou deux balanciers selon la vitesse. La version arrière existe, plus spectaculaire.",
+   "videos": [
+    "https://www.youtube.com/watch?v=HkiklmpZDac",
+    "https://www.youtube.com/watch?v=v9FYh_wcHBY"
+   ]
+  }
+ ]
+}

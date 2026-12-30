@@ -1,0 +1,506 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "contre-rocking",
+   "nom": "Contre-rocking",
+   "anglais": "Counter",
+   "categorie": "Pas",
+   "lame": "Patin National 8e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 8 : contre rockings avant et arrière, dehors et dedans, gauche et droit",
+   "prerequis": [
+    "Accolade avant (bracket)",
+    "Accolade arrière (bracket)"
+   ],
+   "version": "Départ en dehors avant gauche. Tu gardes la même carre et tu changes de cercle. Tu tournes à droite, comme pour une accolade.",
+   "etapes": [
+    {
+     "titre": "Entre en dehors",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit derrière",
+     "buste": "tourné vers l'extérieur du premier cercle",
+     "bras": "le gauche devant, le droit derrière",
+     "cap_bassin_fin": -40,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Tourne vers le nouveau cercle",
+     "appui": "gauche, avant puis arrondi de la lame",
+     "sens": "avant puis arrière",
+     "carre": "dehors, puis dehors",
+     "autre_pied": "le droit aide à tirer la rotation",
+     "buste": "tourne à droite, puis se bloque",
+     "bras": "freinent la rotation",
+     "cap_bassin_fin": 140,
+     "deplacement": "demi-tour à droite, juste sur l'axe entre les deux cercles",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Tiens la même carre",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le droit tendu",
+     "buste": "droit, épaules bloquées",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 180,
+     "deplacement": "courbe arrière à droite, sur un nouveau cercle",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Tu sors en dedans : c'est alors une accolade. Reviens bien jusqu'à l'axe, puis incline-toi sur le nouveau cercle.",
+    "Tu tournes à plat : garde la pression sur la carre dehors avant et après le demi-tour.",
+    "Le poids reste au mauvais endroit de la lame : déplace-le pendant le demi-tour."
+   ],
+   "fiabilite": "Moyenne : une entraîneuse résume les quatre versions. L'angle de la carre et le corps sont en partie déduits, les images n'ont pas été étudiées de près.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_pas_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=iPMvnw1bpaA"
+   ],
+   "tours": null,
+   "pied_reception": null
+  },
+  {
+   "id": "double-boucle",
+   "nom": "Double boucle",
+   "anglais": "Double loop",
+   "categorie": "Sauts",
+   "lame": "Patin National 8e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 8 : double boucle ; deux essais possibles",
+   "prerequis": [
+    "Boucle",
+    "Double boucle piqué"
+   ],
+   "version": "Rotation vers la gauche. Même appel que la boucle, avec un tour de plus.",
+   "etapes": [
+    {
+     "titre": "Prends la même entrée que la simple",
+     "appui": "droit",
+     "sens": "avant puis arrière",
+     "carre": "dedans, puis dehors",
+     "autre_pied": "le gauche croisé devant",
+     "buste": "côté gauche gardé devant",
+     "bras": "le gauche devant, le droit en arrière",
+     "cap_bassin_fin": -210,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Attends le crochet",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche croisé devant",
+     "buste": "gainé, les hanches guident la courbe",
+     "bras": "le droit pousse fort vers l'arrière",
+     "cap_bassin_fin": -330,
+     "deplacement": "la trace se referme en crochet",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Monte puis serre",
+     "appui": "droit, qui finit sur ses pointes, puis aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le genou gauche monte, puis redescend croisé serré contre le droit",
+     "buste": "droit, axe côté droit",
+     "bras": "le droit passe par le bas et remonte, puis tous deux se serrent",
+     "cap_bassin_fin": -810,
+     "deplacement": "en l'air",
+     "pique": false,
+     "origine": "S",
+     "genou": "en l'air",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Reçois sur le même pied",
+     "appui": "droit, pointe puis lame",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche encore devant, puis il s'ouvre",
+     "buste": "droit, bloqué",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -930,
+     "deplacement": "recule en courbe",
+     "pique": false,
+     "origine": "D",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Tiens la sortie",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche tendu derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -970,
+     "deplacement": "longue courbe arrière",
+     "pique": false,
+     "origine": "D",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "L'épaule gauche part avant le saut : garde-la devant jusqu'à l'appel.",
+    "Tu ouvres trop tôt : entraîne d'abord la boucle suivie d'une pirouette arrière."
+   ],
+   "fiabilite": "Moyenne : appel repris de la boucle simple, que l'entraîneur relie lui-même à la double. Le vol et la réception viennent des autres doubles. À faire confirmer.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=M-hZOwdwzXk"
+   ],
+   "tours": "2 tours, dont une partie se fait sur la glace dans le crochet",
+   "pied_reception": "droit, dehors arrière"
+  },
+  {
+   "id": "thoren",
+   "nom": "Thoren (Euler, demi-boucle)",
+   "anglais": "Euler / half loop",
+   "categorie": "Sauts",
+   "lame": "Patin National 8e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 8 : combinaison axel, thoren, double salchow",
+   "prerequis": [
+    "Boucle",
+    "Saut de valse"
+   ],
+   "version": "Rotation vers la gauche. Départ comme une boucle sur le pied droit, réception sur l'autre pied, en dedans arrière. Il sert à relier deux sauts.",
+   "etapes": [
+    {
+     "titre": "Installe la position de boucle",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche devant, légèrement croisé",
+     "buste": "épaule droite en arrière",
+     "bras": "le gauche devant, le droit en arrière",
+     "cap_bassin_fin": -30,
+     "deplacement": "courbe arrière à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Plie et lève le pied avant",
+     "appui": "droit, milieu de la lame, puis ses pointes",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche quitte la glace devant",
+     "buste": "tête au-dessus du talon droit",
+     "bras": "le bras ouvre d'abord les épaules",
+     "cap_bassin_fin": -130,
+     "deplacement": "la courbe se resserre",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Saute et change de pied",
+     "appui": "aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le gauche se prépare dessous, le droit passe derrière",
+     "buste": "droit",
+     "bras": "près du corps",
+     "cap_bassin_fin": -290,
+     "deplacement": "petit saut, presque un tour",
+     "pique": false,
+     "origine": "S",
+     "genou": "en l'air",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Reçois sur le gauche",
+     "appui": "gauche, milieu de la lame",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le droit derrière, au-dessus de la trace",
+     "buste": "droit, bloqué, tête vers l'arrière de la lame",
+     "bras": "le gauche devant, le droit derrière",
+     "cap_bassin_fin": -390,
+     "deplacement": "recule en courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Enchaîne",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "le droit tendu derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -415,
+     "deplacement": "prêt pour un salchow ou un flip",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "Tu grattes ou tu glisses sur la pointe : garde le poids au milieu de la lame avant et après le saut.",
+    "Les épaules continuent de tourner et tu ne peux pas enchaîner : aligne-les avec la trace à la réception."
+   ],
+   "fiabilite": "Bonne : un entraîneur l'explique étape par étape. Les images n'ont pas été étudiées de près, les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=lVII7SPS7Yo",
+    "https://www.youtube.com/watch?v=3hUA8Az_4vs"
+   ],
+   "tours": "1 tour au plus : le nom de demi-boucle trompe, il en fait presque un complet",
+   "pied_reception": "gauche, dedans arrière"
+  },
+  {
+   "id": "pirouette-attitude",
+   "nom": "Pirouette attitude",
+   "anglais": "Attitude spin",
+   "categorie": "Pirouettes",
+   "lame": "Patin National 8e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 8 : pirouette attitude, position simple, six tours au moins",
+   "prerequis": [
+    "Pirouette debout sur un pied",
+    "Arabesque avant"
+   ],
+   "version": "Rotation vers la gauche sur le pied gauche. À travailler avant la pirouette cambrée, même si le règlement la place après.",
+   "etapes": [
+    {
+     "titre": "Prends l'élan",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche prêt à avancer",
+     "buste": "fortement enroulé vers la droite",
+     "bras": "changent de côté, armés",
+     "cap_bassin_fin": -30,
+     "deplacement": "courbe arrière à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Avance sur le dehors gauche",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit tendu derrière",
+     "buste": "droit",
+     "bras": "le gauche devant",
+     "cap_bassin_fin": -300,
+     "deplacement": "courbe à gauche qui se resserre",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Ouvre le bras et monte",
+     "appui": "gauche, avant arrondi de la lame",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit s'élève derrière",
+     "buste": "droit, omoplate gauche engagée",
+     "bras": "le gauche pousse vers la gauche puis l'arrière, le droit monte en arrondi au-dessus de la tête",
+     "cap_bassin_fin": -540,
+     "deplacement": "la glisse s'arrête, tu commences à tourner",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Tourne en attitude",
+     "appui": "gauche",
+     "sens": "sur place",
+     "carre": "dedans",
+     "autre_pied": "le droit derrière, genou plié, genou et pied à la même hauteur",
+     "buste": "droit",
+     "bras": "le droit arrondi en haut, le gauche ouvert",
+     "cap_bassin_fin": -2700,
+     "deplacement": "sur place, 6 tours",
+     "pique": false,
+     "origine": "S",
+     "genou": "tendu",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Sors",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'ouvre derrière",
+     "buste": "droit, rotation bloquée",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -2880,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "genou"
+    }
+   ],
+   "erreurs": [
+    "Le genou libre part sur le côté : pousse-le derrière toi.",
+    "Le pied monte plus haut que le genou, ou pend vers le bas : imagine toute la jambe posée à plat sur une table.",
+    "Tu serres les bras par réflexe et tu perds la position : l'élan vient du bras gauche qui pousse, pas des bras serrés."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail. La position est la même que celle vue au début de la cambrée. Les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=NqK6TcriMHE"
+   ],
+   "tours": "6 tours au moins",
+   "pied_reception": "droit, dehors arrière (sortie)"
+  },
+  {
+   "id": "demi-flip-ecarte",
+   "nom": "Demi-flip écarté",
+   "anglais": "Split half flip",
+   "categorie": "Sauts",
+   "lame": "Patin National 8e degré",
+   "source_lame": "Règlement 2026-2027, p. 52, PN 8 : attitude, demi-flip écarté",
+   "prerequis": [
+    "Demi-flip",
+    "Mohawk dedans avant ouvert"
+   ],
+   "version": "Rotation d'un demi-tour vers la gauche, avec un grand écart en l'air. Entrée par un mohawk très droit.",
+   "etapes": [
+    {
+     "titre": "Entre en ligne droite",
+     "appui": "droit, puis gauche",
+     "sens": "avant puis arrière",
+     "carre": "dedans, puis dedans de l'autre pied",
+     "autre_pied": "le droit s'étend derrière après le mohawk",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -185,
+     "deplacement": "mohawk presque sans courbe, puis recule en ligne",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Pique loin et plie",
+     "appui": "gauche, puis pointe droite",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "la pointe droite pique loin derrière",
+     "buste": "ramassé, prêt à se détendre",
+     "bras": "se rapprochent",
+     "cap_bassin_fin": -200,
+     "deplacement": "recule, puis tire le pied gauche vers toi",
+     "pique": true,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Ouvre le grand écart",
+     "appui": "aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le gauche est lancé devant, pointe vers le haut ; le droit est lancé derrière presque en même temps",
+     "buste": "tourne à gauche, puis reste droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -285,
+     "deplacement": "en l'air, face au côté",
+     "pique": false,
+     "origine": "S",
+     "genou": "en l'air",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Reçois et repars en avant",
+     "appui": "pointe gauche, puis droit",
+     "sens": "avant",
+     "carre": "aucune, puis dedans",
+     "autre_pied": "le gauche pousse, puis passe derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -370,
+     "deplacement": "repart vers l'avant",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Tiens la sortie",
+     "appui": "droit",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le gauche derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -400,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "La source ajoute souvent un trois dedans pour absorber l'élan.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Le mohawk tourne et le saut part de travers : fais-le sur une ligne presque droite.",
+    "Tu ne plies pas assez : ramasse-toi avant de lancer les deux jambes comme un ressort.",
+    "Tu lances une jambe puis l'autre avec un temps d'arrêt : les deux doivent partir presque ensemble."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail sous le nom de « split jump ». Les images n'ont pas été étudiées de près, les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=ejjFTrTqZrg",
+    "https://www.youtube.com/watch?v=ioA_MPRElPk"
+   ],
+   "tours": "1/2 tour",
+   "pied_reception": "pointe gauche, puis droit en dedans avant"
+  }
+ ]
+}

@@ -1,0 +1,755 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "fente-avant",
+   "nom": "Fente avant",
+   "anglais": "Forward lunge (drag)",
+   "categorie": "Attitudes",
+   "lame": "3e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, exercice 6 : fente en avant ou glissade sur un genou, puis révérence ou salut",
+   "prerequis": [
+    "Cigogne avant (glisser 3 s sur un pied, 2e Lame)",
+    "Glisse accroupie sur deux pieds (1re Lame)"
+   ],
+   "version": "Appui sur le pied gauche, en ligne droite.",
+   "etapes": [
+    {
+     "titre": "Prends un peu d'élan",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "à côté",
+     "buste": "droit",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Passe sur le pied gauche",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "droit tendu derrière, juste au-dessus de la glace, tourné vers l'extérieur",
+     "buste": "droit, gainé",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S",
+     "doute": "Aucune source ne nomme la carre : ne pas en afficher."
+    },
+    {
+     "titre": "Descends",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "droit derrière dans l'axe ; l'intérieur de la bottine se pose et traîne, lame couchée hors de la glace",
+     "buste": "droit, comme assis",
+     "bras": "sur les côtés, à hauteur d'épaules",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Tiens la fente",
+     "appui": "gauche, cuisse proche de l'horizontale, genou au-dessus du pied",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "droit loin derrière, jambe tendue, bottine sur le côté",
+     "buste": "droit, regard devant",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Remonte",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "droit décollé depuis la hanche, puis ramené à côté",
+     "buste": "à peine penché en avant le temps de remonter, puis droit",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "La jambe arrière part sur le côté : garde-la derrière toi.",
+    "La lame ou la pointe arrière accroche la glace : seule la bottine doit traîner.",
+    "Le buste tombe en avant et la glisse tremble.",
+    "Tu te laisses tomber dans la fente au lieu de descendre en contrôlant."
+   ],
+   "fiabilite": "Bonne : un texte et une vidéo concordent. Une source demande la hanche plus basse que le genou, la vidéo montre la cuisse à peu près horizontale.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_attitudes_et_mouvements_de_transition_de_patinage_artistique",
+    "https://theartoflivingandskating.blogspot.com/2018/11/skating-technique-lunge_10.html"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=829RxnKTRq4",
+    "https://www.youtube.com/watch?v=uugr7OSG164"
+   ]
+  },
+  {
+   "id": "arabesque-avant",
+   "nom": "Arabesque avant",
+   "anglais": "Forward spiral",
+   "categorie": "Attitudes",
+   "lame": "5e Lame",
+   "source_lame": "Règlement 2026-2027, p. 47, exercice 3 : arabesque avant en carre, tenue au moins 3 s, avec port de bras",
+   "prerequis": [
+    "Cigogne avant (2e Lame)",
+    "Tenir une carre dehors avant au moins 3 s (4e Lame)"
+   ],
+   "version": "Appui sur le pied gauche, carre dehors, grande courbe vers la gauche. Pour apprendre : d'abord en ligne droite.",
+   "etapes": [
+    {
+     "titre": "Glisse sur le pied gauche",
+     "appui": "gauche, genou souple",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "droit tendu derrière, bas, pointe tournée vers l'extérieur",
+     "buste": "droit, omoplates serrées",
+     "bras": "sur les côtés, paumes vers la glace",
+     "cap_bassin_fin": -10,
+     "deplacement": "courbe large à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Bascule depuis les hanches",
+     "appui": "gauche, appui vers l'arrière de la lame",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "droit monte derrière en premier, presque à hauteur de hanche ; le buste descend ensuite",
+     "buste": "penché d'environ 45°, dos tenu, tête haute",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": -25,
+     "deplacement": "courbe large à gauche",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Buste vers 45° quand la jambe est déjà presque à l'horizontale : lu à l'œil sur la vidéo."
+    },
+    {
+     "titre": "Tiens l'arabesque 3 secondes",
+     "appui": "gauche, jambe tendue",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "droit tendu derrière, genou et pied au moins à hauteur de hanche (dans la vidéo de Coach Julia, jambe environ 25° au-dessus de l'horizontale)",
+     "buste": "presque à l'horizontale, poitrine un peu relevée (15 à 20° dans la vidéo), regard devant",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": -55,
+     "deplacement": "courbe large à gauche",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Reviens",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "droit redescend en contrôlant et revient à côté",
+     "buste": "se redresse en même temps que la jambe descend",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": -70,
+     "deplacement": "courbe large à gauche",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Le buste descend avant la jambe : le poids part sur la pointe et tu risques d'accrocher.",
+    "La hanche de la jambe libre s'ouvre : garde les hanches face à la glace et la jambe au-dessus de ta trace.",
+    "La jambe libre est pliée : mieux vaut tendue et moins haute.",
+    "Tu regardes la glace : garde la tête haute."
+   ],
+   "fiabilite": "Bonne : trois textes et une vidéo concordent. La quantité de courbe est déduite.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_attitudes_et_mouvements_de_transition_de_patinage_artistique",
+    "https://gofigureskating.com/figure-skating-spirals/",
+    "https://theartoflivingandskating.blogspot.com/2019/01/skating-technique-spiral-or-arabesc.html"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=hNJxPMIBQpo",
+    "https://www.youtube.com/watch?v=pJh-NE4IfQg"
+   ]
+  },
+  {
+   "id": "croise-arriere",
+   "nom": "Croisé arrière",
+   "anglais": "Backward crossover",
+   "categorie": "Pas",
+   "lame": "4e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, exercice 6 : enchaînement de croisés arrière sur un cercle, dans les deux sens",
+   "prerequis": [
+    "Croisé avant (3e Lame)",
+    "Fentes latérales arrière sur un cercle (3e Lame)",
+    "Cigogne arrière (3e Lame)"
+   ],
+   "version": "Marche arrière sur un cercle, sens antihoraire vu du dessus : le centre est à ta droite, le pied gauche croise devant. Cap de départ 0 = dos au déplacement.",
+   "etapes": [
+    {
+     "titre": "Installe-toi sur le cercle",
+     "appui": "droit (intérieur), genou plié",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "gauche à côté, au sol, carre dedans",
+     "buste": "incliné vers le centre avec tout le corps, sans plier la taille ; regard derrière par-dessus l'épaule droite",
+     "bras": "gauche devant, droit derrière, le long du cercle",
+     "cap_bassin_fin": 0,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Pousse avec le pied gauche",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "gauche pousse vers l'extérieur du cercle sur la carre dedans, sans quitter la glace",
+     "buste": "stable, tourné vers le centre",
+     "bras": "inchangés",
+     "cap_bassin_fin": -20,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Croise le pied gauche devant",
+     "appui": "droit, puis le poids passe sur le gauche",
+     "sens": "arrière",
+     "carre": "dehors (droit), dedans (gauche)",
+     "autre_pied": "gauche revient et glisse par-dessus, son talon passe devant la pointe du droit",
+     "buste": "stable",
+     "bras": "inchangés",
+     "cap_bassin_fin": -40,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "S",
+     "doute": "Vidéo de Coach Mary : lever un peu le pied qui croise. Wikipédia et wikiHow : le garder sur la glace. Montrer un passage au ras de la glace."
+    },
+    {
+     "titre": "Pousse par-dessous",
+     "appui": "gauche, genou plié",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "droit pousse sous le corps vers l'extérieur du cercle, sur la carre dehors, jambe allongée",
+     "buste": "stable",
+     "bras": "inchangés",
+     "cap_bassin_fin": -60,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Ramène le pied droit",
+     "appui": "gauche, puis droit",
+     "sens": "arrière",
+     "carre": "dedans (gauche), puis dehors (droit)",
+     "autre_pied": "droit revient à l'intérieur du cercle, près de la glace, à côté du gauche",
+     "buste": "stable",
+     "bras": "inchangés",
+     "cap_bassin_fin": -80,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Tu pousses avec la pointe (cause d'échec fédérale).",
+    "Tu te penches en avant depuis la taille au lieu de plier les genoux.",
+    "Tes bras suivent les jambes et te sortent du cercle.",
+    "Tu lèves trop le pied : les lames se cognent."
+   ],
+   "fiabilite": "Bonne pour les pieds et les carres (Wikipédia en anglais, Broadmoor, vidéo). wikiHow dit de garder tout le poids sur le pied intérieur ; les autres décrivent un transfert de poids, retenu ici. Degrés déduits.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_pas_de_patinage_artistique",
+    "https://en.wikipedia.org/wiki/Crossover_(figure_skating)",
+    "https://www.broadmoorworldarena.com/assets/doc/Basic-Skating-Techniques-871b010801.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=3iOqaiKEv6k",
+    "https://www.youtube.com/watch?v=9mhnUmSCTUY"
+   ]
+  },
+  {
+   "id": "trois-dedans-avant",
+   "nom": "Trois dedans avant",
+   "anglais": "Forward inside three-turn",
+   "categorie": "Pas",
+   "lame": "Patin National 1er degré",
+   "source_lame": "Règlement 2026-2027, p. 50 : trois dedans avant gauche ou droit, parmi les retournements tirés au sort",
+   "prerequis": [
+    "Trois dehors avant (5e Lame)",
+    "Tenir une carre dedans avant et une carre dehors arrière"
+   ],
+   "version": "Pied droit, courbe et rotation vers la gauche.",
+   "etapes": [
+    {
+     "titre": "Pousse sur le pied droit",
+     "appui": "droit, genou plié",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "gauche tendu derrière, bas, au-dessus de la trace",
+     "buste": "droit, épaules le long de la trace",
+     "bras": "droit devant, gauche derrière",
+     "cap_bassin_fin": -20,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Tourne les épaules vers le centre",
+     "appui": "droit",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "gauche derrière, près du pied d'appui",
+     "buste": "tourne vers le centre du cercle avant le bassin",
+     "bras": "le bras droit vient pointer vers le centre",
+     "cap_bassin_fin": -60,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Retourne le pied",
+     "appui": "droit, genou qui se tend",
+     "sens": "avant puis arrière",
+     "carre": "dedans, puis dehors",
+     "autre_pied": "gauche resserré près du pied d'appui, juste au-dessus de la glace, tourne avec la hanche sans balancer",
+     "buste": "droit, au-dessus du pied",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -200,
+     "deplacement": "demi-tour sur l'avant de la lame, talon allégé, en haut de la courbe",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Le demi-tour vaut environ 180° ; le découpage exact est déduit."
+    },
+    {
+     "titre": "Bloque la sortie",
+     "appui": "droit, genou plié",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "gauche tendu derrière à environ 45° vers le bas, pied entre la cheville et le genou",
+     "buste": "les épaules reviennent à l'opposé de la rotation et la stoppent",
+     "bras": "gauche devant, droit derrière",
+     "cap_bassin_fin": -240,
+     "deplacement": "courbe arrière tenue",
+     "pique": false,
+     "origine": "S et V"
+    }
+   ],
+   "erreurs": [
+    "Tu te presses : les épaules n'ont pas assez tourné avant le pied.",
+    "La jambe libre balance et t'emporte.",
+    "Tu ne bloques pas les épaules à la sortie, et tu continues de tourner.",
+    "Tu creuses trop le demi-tour vers le centre : il doit rester en haut de la courbe."
+   ],
+   "fiabilite": "Bonne : un texte et une vidéo concordent.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_pas_de_patinage_artistique",
+    "https://theartoflivingandskating.blogspot.com/2018/11/skating-technique-turns-forward-inside.html"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=lw07ZD2STJw",
+    "https://www.youtube.com/watch?v=slpBOdrlPoc"
+   ]
+  },
+  {
+   "id": "pirouette-un-pied",
+   "nom": "Pirouette debout sur un pied",
+   "anglais": "One-foot upright spin",
+   "categorie": "Pirouettes",
+   "lame": "6e Lame",
+   "source_lame": "Règlement 2026-2027, p. 47, exercice 4 : 2 tours minimum sur un pied (3 tours en 7e Lame, 4 au Patin National 1er degré)",
+   "prerequis": [
+    "Pirouette sur deux pieds (4e Lame)",
+    "Trois dehors avant (5e Lame)"
+   ],
+   "version": "Pied gauche, rotation vers la gauche.",
+   "etapes": [
+    {
+     "titre": "Entre sur une courbe serrée",
+     "appui": "gauche, genou bien plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "droit tendu derrière, au-dessus de la glace",
+     "buste": "incliné vers le centre avec tout le corps",
+     "bras": "gauche devant, droit derrière",
+     "cap_bassin_fin": -60,
+     "deplacement": "courbe à gauche qui se resserre, forme de demi-cœur",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Tiens la courbe",
+     "appui": "gauche, encore plus plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "droit reste derrière",
+     "buste": "droit, les épaules attendent",
+     "bras": "inchangés",
+     "cap_bassin_fin": -180,
+     "deplacement": "jusqu'à ce que la pointe regarde le point de départ",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Accroche la rotation",
+     "appui": "gauche, un petit trois",
+     "sens": "avant puis arrière",
+     "carre": "dehors, puis dedans",
+     "autre_pied": "droit fait un large arc par le côté, jambe presque tendue, à peu près à hauteur de genou ou un peu plus",
+     "buste": "se redresse au-dessus du pied gauche",
+     "bras": "le gauche tire en arrière, le droit vient devant : les deux ouverts sur les côtés",
+     "cap_bassin_fin": -450,
+     "deplacement": "la glisse s'arrête, tu tournes sur place",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Tourne",
+     "appui": "gauche, jambe presque tendue (cuisse d'appui verticale), appui sur l'avant arrondi de la lame",
+     "sens": "arrière, sur place",
+     "carre": "dedans",
+     "autre_pied": "droit plié devant : genou levé presque à hauteur de hanche, pied près du genou gauche",
+     "buste": "vertical, hanche droite légèrement levée",
+     "bras": "ramenés sur la poitrine une fois centré",
+     "cap_bassin_fin": -1170,
+     "deplacement": "sur place, 2 tours",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "La pointe frôle la glace sans s'y planter."
+    },
+    {
+     "titre": "Sors",
+     "appui": "droit, genou plié",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "gauche pousse puis se tend derrière",
+     "buste": "droit, dos tenu",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -1260,
+     "deplacement": "longue courbe arrière",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Tu te déplaces en tournant : tiens la courbe d'entrée plus longtemps, genou plus plié.",
+    "La pointe se plante : reste sur l'avant arrondi de la lame.",
+    "Le pied libre reste derrière et te déséquilibre : genou devant.",
+    "Tu serres les bras avant d'être centré."
+   ],
+   "fiabilite": "Bonne : deux textes et une vidéo regardée image par image. Les caps sont déduits.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_pirouettes_de_patinage_artistique",
+    "https://gofigureskating.com/skills/spins/figure-skating-two-foot-and-one-foot-spin/"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=zyat2c-5MXw",
+    "https://www.youtube.com/watch?v=JLJEKxR3m30"
+   ]
+  },
+  {
+   "id": "pirouette-assise",
+   "nom": "Pirouette assise",
+   "anglais": "Sit spin",
+   "categorie": "Pirouettes",
+   "lame": "Patin National 3e degré",
+   "source_lame": "Règlement 2026-2027, p. 51 : pirouette assise, 3 tours minimum",
+   "prerequis": [
+    "Pirouette debout sur un pied (6e Lame)",
+    "Canon avant (shoot the duck), conseillé par la vidéo"
+   ],
+   "version": "Pied gauche, rotation vers la gauche.",
+   "etapes": [
+    {
+     "titre": "Entre sur une courbe serrée",
+     "appui": "gauche, genou déjà bien plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "droit tendu derrière, au-dessus de la glace",
+     "buste": "incliné vers le centre avec tout le corps",
+     "bras": "gauche devant, droit derrière",
+     "cap_bassin_fin": -180,
+     "deplacement": "courbe à gauche qui se resserre",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Lance la jambe droite",
+     "appui": "gauche, un petit trois",
+     "sens": "avant puis arrière",
+     "carre": "dehors, puis dedans",
+     "autre_pied": "droit tourne par le côté jusque devant, jambe tendue, à peu près à hauteur de hanche",
+     "buste": "commence à se pencher en avant",
+     "bras": "le bras droit avance en même temps que la jambe droite, parallèles",
+     "cap_bassin_fin": -400,
+     "deplacement": "la glisse s'arrête",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Assieds-toi",
+     "appui": "gauche, cheville et genou très pliés, genou au-dessus de la pointe",
+     "sens": "arrière, sur place",
+     "carre": "dedans",
+     "autre_pied": "droit tendu devant, bas",
+     "buste": "hanches vers le bas et l'arrière, buste penché au-dessus du genou, dos tenu",
+     "bras": "tendus devant",
+     "cap_bassin_fin": -720,
+     "deplacement": "sur place",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Tiens la position",
+     "appui": "gauche, cuisse d'appui à l'horizontale ou plus bas",
+     "sens": "arrière, sur place",
+     "carre": "dedans",
+     "autre_pied": "droit tendu devant, talon juste au-dessus de la glace, un peu ouvert",
+     "buste": "penché en avant, ventre vers la cuisse",
+     "bras": "devant, mains vers le bas",
+     "cap_bassin_fin": -1440,
+     "deplacement": "sur place, environ 3 tours assis avec l'étape précédente",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Remonte et sors",
+     "appui": "gauche, puis droit",
+     "sens": "arrière",
+     "carre": "dedans, puis dehors (droit)",
+     "autre_pied": "le droit se pose en arrière, puis le gauche se tend derrière",
+     "buste": "se redresse",
+     "bras": "serrés, puis ouverts sur les côtés",
+     "cap_bassin_fin": -1620,
+     "deplacement": "longue courbe arrière",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Tu ne descends pas assez : la cuisse doit arriver à l'horizontale.",
+    "Tu t'assieds en arrière : le genou doit rester au-dessus de l'avant du pied.",
+    "Tu arrondis le dos.",
+    "Tu descends avant que la jambe libre soit passée devant."
+   ],
+   "fiabilite": "Bonne : un texte et une vidéo regardée image par image. Effort important pour le genou. Caps déduits.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_pirouettes_de_patinage_artistique",
+    "https://gofigureskating.com/skills/spins/figure-skating-sit-spin",
+    "https://en.wikipedia.org/wiki/Sit_spin"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=ZUOlBvkxiRU",
+    "https://www.youtube.com/watch?v=EHjE-1I7Fw8"
+   ]
+  },
+  {
+   "id": "saut-de-valse",
+   "nom": "Saut de valse",
+   "anglais": "Waltz jump",
+   "categorie": "Sauts",
+   "lame": "5e Lame",
+   "source_lame": "Règlement 2026-2027, p. 47, exercice 6",
+   "prerequis": [
+    "Saut d'un demi-tour sur deux pieds (4e Lame)",
+    "Pas de géant (5e Lame)",
+    "Tenir une carre dehors arrière"
+   ],
+   "version": "Un demi-tour vers la gauche. Départ pied gauche, réception pied droit.",
+   "etapes": [
+    {
+     "titre": "Glisse sur le pied gauche",
+     "appui": "gauche, genou plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "droit tendu derrière",
+     "buste": "droit, regard devant",
+     "bras": "les deux tirés derrière les hanches",
+     "cap_bassin_fin": -20,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Lance la jambe droite",
+     "appui": "gauche, genou qui se tend, déroule jusqu'à la pointe",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "droit passe près du gauche puis monte devant",
+     "buste": "droit",
+     "bras": "montent devant, pas plus haut que les épaules",
+     "cap_bassin_fin": -35,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "doute": "Ce n'est pas un saut piqué. Une source dit de ne pas utiliser la pointe, deux autres disent que la lame quitte la glace en déroulant sur elle."
+    },
+    {
+     "titre": "Vole",
+     "appui": "aucun",
+     "sens": "avant puis arrière",
+     "carre": null,
+     "autre_pied": "jambes écartées : la droite devant devient la jambe de réception, la gauche reste derrière",
+     "buste": "vertical, tête haute",
+     "bras": "devant, près du corps",
+     "cap_bassin_fin": -200,
+     "deplacement": "vers le haut et l'avant, demi-tour en l'air",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Reçois sur le pied droit",
+     "appui": "droit, genou plié : pointe d'abord, puis toute la lame",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "gauche se tend derrière",
+     "buste": "droit, dos tenu",
+     "bras": "s'ouvrent sur les côtés",
+     "cap_bassin_fin": -225,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Tiens la réception",
+     "appui": "droit, genou plié",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "gauche tendu derrière, légèrement sur le côté",
+     "buste": "droit",
+     "bras": "sur les côtés",
+     "cap_bassin_fin": -255,
+     "deplacement": "longue courbe arrière",
+     "pique": false,
+     "origine": "S et V"
+    }
+   ],
+   "erreurs": [
+    "Tu sautes vers l'avant au lieu de monter.",
+    "La jambe libre part sur le côté au lieu de passer tout droit.",
+    "Tu te reçois jambe raide et la carre ne tient pas.",
+    "Tu te reçois sur deux pieds, faute d'avoir assez tourné."
+   ],
+   "fiabilite": "Bonne : trois textes et une vidéo regardée image par image. Wikipédia décrit les bras à l'horizontale en vol, la vidéo les ramène devant.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique",
+    "https://gofigureskating.com/skills/jumps/figure-skating-waltz-jump",
+    "https://adultsskatetoo.com/pages/waltz-jump-guide-beginners"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=lajRteZxQxU",
+    "https://www.youtube.com/watch?v=6_kN32PMNCo"
+   ]
+  },
+  {
+   "id": "boucle-piquee",
+   "nom": "Boucle piqué",
+   "anglais": "Toe loop",
+   "categorie": "Sauts",
+   "lame": "Patin National 1er degré",
+   "source_lame": "Règlement 2026-2027, p. 50 (« Boucle Piquée »)",
+   "prerequis": [
+    "Trois dedans avant (Patin National 1er degré)",
+    "Saut de valse (5e Lame)",
+    "Pivot dehors arrière, conseillé par la vidéo"
+   ],
+   "version": "Entrée par un trois dedans avant pied droit. Un tour vers la gauche, piqué du pied gauche, réception pied droit.",
+   "etapes": [
+    {
+     "titre": "Fais un trois dedans",
+     "appui": "droit",
+     "sens": "avant puis arrière",
+     "carre": "dedans, puis dehors",
+     "autre_pied": "gauche derrière",
+     "buste": "droit, épaules bloquées à la sortie",
+     "bras": "à la sortie : gauche devant, droit derrière",
+     "cap_bassin_fin": -200,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Recule et allonge la jambe gauche",
+     "appui": "droit, genou plié",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "gauche tendu loin derrière, juste au-dessus de la glace, dans l'axe de la hanche gauche",
+     "buste": "droit, poids au-dessus du pied droit",
+     "bras": "gauche devant, droit derrière",
+     "cap_bassin_fin": -220,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Pique et tire le pied droit",
+     "appui": "droit, puis la pointe gauche",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "gauche plante sa pointe loin derrière ; le droit recule vers elle, talon d'abord",
+     "buste": "droit, dos tenu",
+     "bras": "se rapprochent devant la poitrine",
+     "cap_bassin_fin": -310,
+     "deplacement": "ralentit autour de la pointe",
+     "pique": true,
+     "origine": "S",
+     "doute": "Le début de rotation sur la glace est réel, mais l'angle est déduit."
+    },
+    {
+     "titre": "Vole",
+     "appui": "aucun",
+     "sens": "arrière",
+     "carre": null,
+     "autre_pied": "jambes presque tendues et proches, la droite prête pour la réception",
+     "buste": "vertical",
+     "bras": "serrés devant la poitrine",
+     "cap_bassin_fin": -560,
+     "deplacement": "vers le haut et l'arrière",
+     "pique": false,
+     "origine": "S (geste), D (jambes)",
+     "doute": "Les entraîneurs divergent sur la position de la jambe libre en l'air."
+    },
+    {
+     "titre": "Reçois sur le pied droit",
+     "appui": "droit, genou plié : pointe d'abord",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "gauche tendu derrière",
+     "buste": "droit, dos tenu",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -600,
+     "deplacement": "longue courbe arrière",
+     "pique": false,
+     "origine": "S et V"
+    }
+   ],
+   "erreurs": [
+    "Tu te tournes vers l'avant sur la pointe avant de décoller : c'est un saut de valse déguisé. Pars talon en premier.",
+    "Tu piques trop près de toi.",
+    "Le pied qui pique croise derrière ou part sur le côté.",
+    "Tu forces la rotation avec les bras au lieu de monter."
+   ],
+   "fiabilite": "Bonne pour l'entrée, le piqué et la réception (deux textes, une vidéo). Rotation totale du saut : un tour, dont une partie sur la glace.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique",
+    "https://gofigureskating.com/skills/jumps/figure-skating-toe-loop-jump"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=6a3URzAHPGQ",
+    "https://www.youtube.com/watch?v=2N1L5vYyY_0"
+   ]
+  }
+ ]
+}

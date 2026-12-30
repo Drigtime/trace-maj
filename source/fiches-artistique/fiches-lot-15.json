@@ -1,0 +1,367 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "demi-lutz",
+   "nom": "Demi-lutz",
+   "anglais": "Half Lutz",
+   "categorie": "Sauts",
+   "lame": null,
+   "source_lame": "Règlement 2026-2027, hors tests : la figure n'est demandée à aucun échelon",
+   "prerequis": [
+    "Demi-flip",
+    "Croisé arrière"
+   ],
+   "version": "Rotation d'un demi-tour vers la gauche. Même entrée que le lutz : la courbe d'appel va contre la rotation.",
+   "etapes": [
+    {
+     "titre": "Pose le dehors gauche",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le droit s'étend derrière, bas",
+     "buste": "droit, grandi",
+     "bras": "passent près des hanches, puis le gauche devant et le droit derrière",
+     "cap_bassin_fin": 20,
+     "deplacement": "après un croisé arrière, légère courbe à droite",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Pique loin derrière",
+     "appui": "gauche, puis pointe droite",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "la pointe droite glisse vers l'arrière et pique, sans frapper",
+     "buste": "très droit, dos gainé",
+     "bras": "le gauche devant, le droit derrière",
+     "cap_bassin_fin": 25,
+     "deplacement": "recule sur la carre dehors, puis tire le pied gauche",
+     "pique": true,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Saute sans serrer",
+     "appui": "aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "les pointes se tournent l'une vers l'autre, puis le gauche passe devant",
+     "buste": "tourne à gauche",
+     "bras": "gardent leur place",
+     "cap_bassin_fin": -65,
+     "deplacement": "petit saut, un demi-tour",
+     "pique": false,
+     "origine": "S",
+     "genou": "en l'air",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Reçois et repars en avant",
+     "appui": "pointe gauche, puis droit",
+     "sens": "avant",
+     "carre": "aucune, puis dedans",
+     "autre_pied": "le gauche touche, pousse, puis s'étend en arrière sur le côté",
+     "buste": "droit, bloqué",
+     "bras": "le gauche devant, le droit sur le côté",
+     "cap_bassin_fin": -175,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Tu passes en dedans avant de piquer : c'est alors un demi-flip. Travaille la glisse sur le dehors gauche contre la balustrade.",
+    "Tu lèves haut le pied droit et tu frappes la glace : garde-le bas, l'élan doit monter.",
+    "Tu serres les bras et tu tournes trop : garde-les ouverts, il n'y a qu'un demi-tour."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail. Pour la réception, Wikipédia donne les pieds inverses ; la version retenue est celle de l'entraîneuse, la même que pour le demi-flip. Les images n'ont pas été étudiées de près.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=cKeDfjiMziE",
+    "https://www.youtube.com/watch?v=Uhj59Nt1bPU"
+   ],
+   "tours": "1/2 tour",
+   "pied_reception": "pointe gauche, puis droit en dedans avant"
+  },
+  {
+   "id": "tour-jete",
+   "nom": "Tour jeté",
+   "anglais": "Falling leaf",
+   "categorie": "Sauts",
+   "lame": null,
+   "source_lame": "Règlement 2026-2027, hors tests : la figure n'est demandée à aucun échelon",
+   "prerequis": [
+    "Trois dedans avant",
+    "Demi-flip"
+   ],
+   "version": "Rotation d'un demi-tour vers la gauche. Départ comme une boucle, sans piqué, jambes tendues.",
+   "etapes": [
+    {
+     "titre": "Recule en dehors",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche devant, prêt à s'ouvrir",
+     "buste": "droit, épaules et hanches alignées",
+     "bras": "le gauche devant, le droit derrière",
+     "cap_bassin_fin": -30,
+     "deplacement": "courbe arrière à gauche, après un trois dedans ou des croisés arrière",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Ouvre les épaules et plie",
+     "appui": "droit, avant de la lame",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche s'écarte et contourne le corps",
+     "buste": "s'ouvre vers la gauche, hanches avec",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -70,
+     "deplacement": "la courbe continue",
+     "pique": false,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Lance une jambe, puis l'autre",
+     "appui": "aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le gauche est lancé tendu devant, le droit juste après derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -150,
+     "deplacement": "comme si tu enjambais un obstacle",
+     "pique": false,
+     "origine": "S",
+     "genou": "en l'air",
+     "hauteur_libre": "genou"
+    },
+    {
+     "titre": "Reçois et repars en avant",
+     "appui": "pointe gauche, puis droit",
+     "sens": "avant",
+     "carre": "aucune, puis dedans",
+     "autre_pied": "le gauche touche, pousse, puis passe derrière",
+     "buste": "droit, bloqué",
+     "bras": "le gauche devant, le droit sur le côté",
+     "cap_bassin_fin": -260,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Le genou de devant plie parce que tu cherches la glace avec la pointe : garde la jambe tendue.",
+    "Les épaules partent sans les hanches : ouvre les deux ensemble avant de sauter."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail. Avec un écart d'environ 90 degrés ou plus, elle parle d'un saut écarté. Les images n'ont pas été étudiées de près, les angles sont déduits.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=RcJb4v0ch0E",
+    "https://www.youtube.com/watch?v=u8M-IQJW3dg"
+   ],
+   "tours": "1/2 tour",
+   "pied_reception": "pointe gauche, puis droit en dedans avant"
+  },
+  {
+   "id": "saut-de-biche",
+   "nom": "Saut de biche",
+   "anglais": "Stag jump",
+   "categorie": "Sauts",
+   "lame": null,
+   "source_lame": "Règlement 2026-2027, hors tests : la figure n'est demandée à aucun échelon",
+   "prerequis": [
+    "Demi-flip",
+    "Flip"
+   ],
+   "version": "Rotation d'un demi-tour vers la gauche. Départ piqué comme un demi-flip : genou gauche plié devant, jambe droite tendue derrière.",
+   "etapes": [
+    {
+     "titre": "Entre par un long mohawk",
+     "appui": "droit, puis gauche",
+     "sens": "avant puis arrière",
+     "carre": "dedans, puis dedans de l'autre pied",
+     "autre_pied": "le droit revient près du gauche",
+     "buste": "droit",
+     "bras": "le droit devant, puis le gauche devant",
+     "cap_bassin_fin": -185,
+     "deplacement": "presque en ligne droite",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Pique droit derrière",
+     "appui": "gauche, puis pointe droite",
+     "sens": "arrière",
+     "carre": "dedans",
+     "autre_pied": "la pointe droite pique loin derrière, dans l'axe du corps",
+     "buste": "droit, poids sur le gauche",
+     "bras": "le gauche devant, le droit derrière",
+     "cap_bassin_fin": -200,
+     "deplacement": "recule, puis tire le pied gauche vers toi",
+     "pique": true,
+     "origine": "S et V",
+     "genou": "très plié",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Monte le genou, lance l'arrière",
+     "appui": "aucun",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le genou gauche monte plié devant, le droit est lancé tendu derrière un instant après",
+     "buste": "droit, grandi",
+     "bras": "le gauche suit le genou, ou les deux montent",
+     "cap_bassin_fin": -285,
+     "deplacement": "en l'air",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "en l'air",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Reçois et repars en avant",
+     "appui": "pointe gauche, puis droit",
+     "sens": "avant",
+     "carre": "aucune, puis dedans",
+     "autre_pied": "le droit descend comme un pendule, puis le gauche passe derrière",
+     "buste": "droit, bloqué",
+     "bras": "le gauche devant, le droit sur le côté",
+     "cap_bassin_fin": -385,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S et V",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "La jambe arrière plie : garde-la tendue, pointe étirée.",
+    "Tu reposes le pied gauche avant de lancer la jambe droite : les deux gestes se font en l'air, presque ensemble.",
+    "Les pieds restent écartés après le mohawk et tu tombes sur la pointe : rapproche-les, puis pique droit derrière."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail, et la position en l'air a été vérifiée sur des images arrêtées. Les angles sont déduits.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=xJ6jr4aMiNQ"
+   ],
+   "tours": "1/2 tour",
+   "pied_reception": "pointe gauche, puis droit en dedans avant"
+  },
+  {
+   "id": "saut-ecarte",
+   "nom": "Saut écarté",
+   "anglais": "Split jump",
+   "categorie": "Sauts",
+   "lame": null,
+   "source_lame": "Règlement 2026-2027, hors tests : la figure n'est demandée à aucun échelon",
+   "prerequis": [
+    "Demi-flip écarté",
+    "Demi-lutz"
+   ],
+   "version": "Version au départ de demi-lutz, pour la distinguer du demi-flip écarté. Rotation d'un demi-tour vers la gauche, grand écart en l'air.",
+   "etapes": [
+    {
+     "titre": "Pose le dehors gauche",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le droit s'étend derrière, bas",
+     "buste": "très droit",
+     "bras": "le gauche devant, le droit derrière",
+     "cap_bassin_fin": 20,
+     "deplacement": "légère courbe à droite",
+     "pique": false,
+     "origine": "S",
+     "doute": "Hauteur du pied libre et genou estimés, les sources ne chiffrent pas.",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    },
+    {
+     "titre": "Pique loin derrière",
+     "appui": "gauche, puis pointe droite",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "la pointe droite pique loin derrière",
+     "buste": "droit, gainé, prêt à se détendre",
+     "bras": "se rapprochent",
+     "cap_bassin_fin": 25,
+     "deplacement": "recule, puis tire le pied gauche vers toi",
+     "pique": true,
+     "origine": "S",
+     "genou": "très plié",
+     "hauteur_libre": "au sol"
+    },
+    {
+     "titre": "Ouvre le grand écart",
+     "appui": "aucun, après la pointe droite",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "le gauche monte tendu devant, le droit suit aussitôt derrière",
+     "buste": "droit, tête un peu vers la droite pour freiner la rotation",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -65,
+     "deplacement": "en l'air, face au côté",
+     "pique": false,
+     "origine": "S",
+     "genou": "en l'air",
+     "hauteur_libre": "hanche"
+    },
+    {
+     "titre": "Reçois et repars en avant",
+     "appui": "pointe gauche, puis droit",
+     "sens": "avant",
+     "carre": "aucune, puis dedans",
+     "autre_pied": "le gauche touche, pousse, puis passe derrière",
+     "buste": "droit, bloqué",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -175,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S",
+     "genou": "souple",
+     "hauteur_libre": "cheville"
+    }
+   ],
+   "erreurs": [
+    "Tu sautes des deux pieds : c'est la pointe droite seule qui lance, après la fermeture des jambes.",
+    "Tu cherches l'écart sans échauffement : étire-toi d'abord hors glace, puis à la balustrade."
+   ],
+   "fiabilite": "Moyenne : Wikipédia dit que le départ se fait comme un flip ou un lutz. Les tutoriels lus montrent le départ de flip ; l'entrée de lutz est reprise du demi-lutz. Les images n'ont pas été étudiées de près.",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Liste_des_sauts_de_patinage_artistique"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=ioA_MPRElPk",
+    "https://www.youtube.com/watch?v=ejjFTrTqZrg"
+   ],
+   "tours": "1/2 tour. Wikipédia cite aussi une version d'un tour, non décrite ici",
+   "pied_reception": "pointe gauche, puis droit en dedans avant"
+  }
+ ]
+}

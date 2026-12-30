@@ -1,0 +1,612 @@
+{
+ "source": "https://www.youtube.com/watch?v=U4cfIdFkM48, 1:46,2 à 1:51,2 (version avant, ralentie, caméra devant le patineur)",
+ "repere": "x vers la droite du patineur, y vers son avant, unité = 1 patin (longueur de lame), origine = milieu des pieds à 1:46,2. Pointe et bassin : 0 = vers l'avant, positif = vers la droite, cumulé. Repère fixe sur la glace. pos = milieu de la lame.",
+ "precision": "Caméra recalée sur les marques de la glace (400 à 1000 points par image). La perspective est redressée d'après la longueur constante des lames : longueurs dispersées de 16 %, donc compter environ 0,2 patin et 15 degrés. bassin_estime n'est PAS mesuré : déduit des deux pieds.",
+ "version_conseillee": {
+  "nom": "arrière, celle de la vidéo Freestylepedia (qixbnkAfe2A, 0:40 à 0:44,8)",
+  "comment": "Lire le relevé à l'envers, de 110,6 à 106,4. L'ordre des passages a été vérifié image par image sur la vidéo Freestylepedia ; les distances viennent de la version avant.",
+  "source_du_principe": "U4cfIdFkM48 (0:32 à 1:35) : on coupe le Grapevine en deux et on répète une seule moitié, à gauche puis à droite. Deuxième moitié = version arrière, première moitié = version avant, plus lente."
+ },
+ "cycle_arriere": [
+  {
+   "t": "110,6",
+   "titre": "Pieds en V",
+   "appui": "passe à gauche"
+  },
+  {
+   "t": "110,6 à 110,2",
+   "titre": "Le droit passe DERRIÈRE le gauche, pointe à droite",
+   "appui": "gauche, qui pivote vers la droite"
+  },
+  {
+   "t": "110,0 à 109,4",
+   "titre": "Pieds en file, tournés à droite, le gauche devant",
+   "appui": "passe au droit"
+  },
+  {
+   "t": "109,2 à 108,8",
+   "titre": "Le gauche passe DEVANT le droit en grand arc et revient à gauche, sa pointe fait environ un demi-tour",
+   "appui": "droit, qui revient vers le centre"
+  },
+  {
+   "t": "108,6",
+   "titre": "Pieds en V",
+   "appui": "droit"
+  },
+  {
+   "t": "108,4 à 108,0",
+   "titre": "Le gauche passe DERRIÈRE le droit, pointe à gauche",
+   "appui": "droit, qui pivote vers la gauche"
+  },
+  {
+   "t": "107,8 à 107,2",
+   "titre": "Pieds en file, tournés à gauche, le droit devant",
+   "appui": "passe au gauche"
+  },
+  {
+   "t": "107,0 à 106,6",
+   "titre": "Le droit passe DEVANT le gauche en grand arc et revient à droite",
+   "appui": "gauche"
+  },
+  {
+   "t": "106,4",
+   "titre": "Pieds en V, on recommence",
+   "appui": "gauche"
+  }
+ ],
+ "bilan": {
+  "rotation": "Les deux pieds vont jusqu'à environ 90 à 120 degrés de chaque côté. Le pied libre tourne d'environ 180 degrés pendant son passage devant. Le bassin fait environ 80 à 90 degrés de chaque côté (estimé), le buste moins.",
+  "croisements": "Par côté : un passage derrière PUIS un passage devant, dans le même sens de rotation. Le pied libre fait le tour complet du pied d'appui ; il ne revient jamais par où il est venu.",
+  "pied_leve": "Aucun décollage net visible. Le pied libre reste au ras de la glace ou posé sans poids.",
+  "deplacement": "Environ 4 patins de côté à chaque demi-cycle dans cette prise ample ; presque sur place chez Freestylepedia. Progression d'environ 0,3 patin par cycle.",
+  "duree": "4,2 s par cycle dans cette prise ralentie ; viser environ 1 s par côté à vitesse normale (estimé)."
+ },
+ "releve": [
+  {
+   "t": 106.2,
+   "bassin_estime": 2,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.8,
+     0.18
+    ],
+    "pointe": -46,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     0.8,
+     -0.18
+    ],
+    "pointe": 51,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 106.4,
+   "bassin_estime": 3,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.66,
+     0.07
+    ],
+    "pointe": -45,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     1.02,
+     -0.05
+    ],
+    "pointe": 52,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 106.6,
+   "bassin_estime": -17,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.61,
+     -0.01
+    ],
+    "pointe": -44,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     1.44,
+     0.7
+    ],
+    "pointe": 5,
+    "mesure": "en partie caché, estimé"
+   }
+  },
+  {
+   "t": 106.8,
+   "bassin_estime": -47,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.56,
+     -0.13
+    ],
+    "pointe": -37,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     0.47,
+     1.56
+    ],
+    "pointe": -74,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 107.0,
+   "bassin_estime": -63,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.54,
+     -0.0
+    ],
+    "pointe": -43,
+    "mesure": "en partie caché, estimé"
+   },
+   "droit": {
+    "pos": [
+     -1.16,
+     1.38
+    ],
+    "pointe": -106,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 107.2,
+   "bassin_estime": -91,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.83,
+     0.3
+    ],
+    "pointe": -84,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -2.4,
+     0.65
+    ],
+    "pointe": -130,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 107.4,
+   "bassin_estime": -95,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -1.3,
+     0.24
+    ],
+    "pointe": -104,
+    "mesure": "en partie caché, estimé"
+   },
+   "droit": {
+    "pos": [
+     -3.1,
+     0.09
+    ],
+    "pointe": -120,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 107.6,
+   "bassin_estime": -75,
+   "appui": "transfert (deux pieds)",
+   "gauche": {
+    "pos": [
+     -2.09,
+     -0.05
+    ],
+    "pointe": -104,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -3.71,
+     0.39
+    ],
+    "pointe": -72,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 107.8,
+   "bassin_estime": -58,
+   "appui": "droit",
+   "gauche": {
+    "pos": [
+     -2.78,
+     -0.07
+    ],
+    "pointe": -103,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -4.1,
+     0.91
+    ],
+    "pointe": -34,
+    "mesure": "en partie caché, estimé"
+   }
+  },
+  {
+   "t": 108.0,
+   "bassin_estime": -48,
+   "appui": "droit",
+   "gauche": {
+    "pos": [
+     -3.43,
+     -0.17
+    ],
+    "pointe": -91,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -4.13,
+     1.48
+    ],
+    "pointe": -23,
+    "mesure": "en partie caché, estimé"
+   }
+  },
+  {
+   "t": 108.2,
+   "bassin_estime": -39,
+   "appui": "droit",
+   "gauche": {
+    "pos": [
+     -4.32,
+     -0.27
+    ],
+    "pointe": -82,
+    "mesure": "en partie caché, estimé"
+   },
+   "droit": {
+    "pos": [
+     -4.18,
+     1.7
+    ],
+    "pointe": -10,
+    "mesure": "en partie caché, estimé"
+   }
+  },
+  {
+   "t": 108.4,
+   "bassin_estime": -18,
+   "appui": "droit",
+   "gauche": {
+    "pos": [
+     -5.28,
+     0.06
+    ],
+    "pointe": -56,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -4.31,
+     1.52
+    ],
+    "pointe": 13,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 108.6,
+   "bassin_estime": -5,
+   "appui": "droit",
+   "gauche": {
+    "pos": [
+     -6.07,
+     0.86
+    ],
+    "pointe": -30,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -4.36,
+     1.29
+    ],
+    "pointe": 18,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 108.8,
+   "bassin_estime": 20,
+   "appui": "droit",
+   "gauche": {
+    "pos": [
+     -6.34,
+     2.42
+    ],
+    "pointe": 8,
+    "mesure": "en partie caché, estimé"
+   },
+   "droit": {
+    "pos": [
+     -4.43,
+     1.45
+    ],
+    "pointe": 38,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 109.0,
+   "bassin_estime": 65,
+   "appui": "droit",
+   "gauche": {
+    "pos": [
+     -5.11,
+     3.23
+    ],
+    "pointe": 88,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -4.55,
+     1.53
+    ],
+    "pointe": 64,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 109.2,
+   "bassin_estime": 88,
+   "appui": "droit",
+   "gauche": {
+    "pos": [
+     -3.7,
+     2.66
+    ],
+    "pointe": 128,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -4.71,
+     1.69
+    ],
+    "pointe": 78,
+    "mesure": "en partie caché, estimé"
+   }
+  },
+  {
+   "t": 109.4,
+   "bassin_estime": 95,
+   "appui": "transfert (deux pieds)",
+   "gauche": {
+    "pos": [
+     -2.91,
+     1.42
+    ],
+    "pointe": 161,
+    "mesure": "en partie caché, estimé"
+   },
+   "droit": {
+    "pos": [
+     -4.6,
+     1.82
+    ],
+    "pointe": 84,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 109.6,
+   "bassin_estime": 93,
+   "appui": "transfert (deux pieds)",
+   "gauche": {
+    "pos": [
+     -2.8,
+     0.25
+    ],
+    "pointe": 169,
+    "mesure": "en partie caché, estimé"
+   },
+   "droit": {
+    "pos": [
+     -4.63,
+     1.49
+    ],
+    "pointe": 49,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 109.8,
+   "bassin_estime": 84,
+   "appui": "transfert (deux pieds)",
+   "gauche": {
+    "pos": [
+     -2.63,
+     -0.31
+    ],
+    "pointe": 131,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -3.54,
+     0.82
+    ],
+    "pointe": 67,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 110.0,
+   "bassin_estime": 95,
+   "appui": "transfert (deux pieds)",
+   "gauche": {
+    "pos": [
+     -1.55,
+     -0.77
+    ],
+    "pointe": 98,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -2.84,
+     -0.1
+    ],
+    "pointe": 125,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 110.2,
+   "bassin_estime": 73,
+   "appui": "transfert (deux pieds)",
+   "gauche": {
+    "pos": [
+     -0.55,
+     -0.21
+    ],
+    "pointe": 52,
+    "mesure": "en partie caché, estimé"
+   },
+   "droit": {
+    "pos": [
+     -1.72,
+     -0.88
+    ],
+    "pointe": 120,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 110.4,
+   "bassin_estime": 28,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.67,
+     0.53
+    ],
+    "pointe": -26,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -0.58,
+     -1.06
+    ],
+    "pointe": 92,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 110.6,
+   "bassin_estime": -5,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.58,
+     0.38
+    ],
+    "pointe": -52,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     0.54,
+     -0.42
+    ],
+    "pointe": 41,
+    "mesure": "en partie caché, estimé"
+   }
+  },
+  {
+   "t": 110.8,
+   "bassin_estime": -28,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.47,
+     0.3
+    ],
+    "pointe": -57,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     0.93,
+     0.76
+    ],
+    "pointe": -9,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 111.0,
+   "bassin_estime": -68,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.43,
+     0.11
+    ],
+    "pointe": -79,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -0.41,
+     1.68
+    ],
+    "pointe": -82,
+    "mesure": "lame visible"
+   }
+  },
+  {
+   "t": 111.2,
+   "bassin_estime": -88,
+   "appui": "gauche",
+   "gauche": {
+    "pos": [
+     -0.21,
+     0.3
+    ],
+    "pointe": -73,
+    "mesure": "lame visible"
+   },
+   "droit": {
+    "pos": [
+     -1.95,
+     0.83
+    ],
+    "pointe": -133,
+    "mesure": "lame visible"
+   }
+  }
+ ]
+}

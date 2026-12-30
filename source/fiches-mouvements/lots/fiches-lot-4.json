@@ -1,0 +1,1153 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite (sens horaire vu de dessus), négatif vers la gauche. S = dit ou écrit dans une source, V = vu sur les images d'une vidéo, D = déduit. Une seule version est décrite, l'autre est son miroir. Les carres ne sont données que si une source les nomme. bassin : debout, demi-plié, au genou, au ras. penche : inclinaison du corps estimée à l'œil.",
+ "note": "Hydroblading, 13 figures sur 15. Sans source : Bootslide Spin, Deep Compass. Hauteurs de bassin et inclinaisons estimées à l'œil. Pour un cercle dont le centre est à gauche, le bassin tourne vers la gauche en marche avant et vers la droite en marche arrière.",
+ "fiches": [
+  {
+   "id": "plank",
+   "nom": "Plank",
+   "categorie": "Hydroblading",
+   "niveau": 2,
+   "prerequis": [],
+   "version": "Glisse à plat ventre en gainage, sur les avant-bras et l'avant des patins.",
+   "duree": "2 à 4 s de glisse",
+   "etapes": [
+    {
+     "titre": "Glisse vers l'avant",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse",
+     "pied_droit": "glisse",
+     "corps": "debout, regard devant, piste libre",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Accroupis-toi",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "sous le bassin",
+     "pied_droit": "sous le bassin",
+     "corps": "buste penché, mains devant",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "au genou",
+     "penche": "50° vers l'avant",
+     "main": "deux mains devant les pieds, à 50 cm"
+    },
+    {
+     "titre": "Pose les mains puis les avant-bras",
+     "cap_bassin_fin": 0,
+     "appui": "avant-bras et pieds",
+     "pied_gauche": "commence à reculer",
+     "pied_droit": "commence à reculer",
+     "corps": "poids sur les bras, tête relevée",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "avant-bras, lames",
+     "bassin": "au ras, 40 cm",
+     "penche": "80° vers l'avant",
+     "main": "coudes sous les épaules"
+    },
+    {
+     "titre": "Allonge les jambes",
+     "cap_bassin_fin": 0,
+     "appui": "avant-bras et pieds",
+     "pied_gauche": "tendu derrière, écarté, posé sur l'avant du patin",
+     "pied_droit": "tendu derrière, écarté",
+     "corps": "corps droit de la tête aux talons, ventre serré",
+     "deplacement": "glisse tête la première",
+     "origine": "V",
+     "contact_glace": "deux avant-bras, avant des deux patins",
+     "bassin": "au ras, 25 à 30 cm",
+     "penche": "à plat, face vers la glace",
+     "main": "coudes sous les épaules, mains jointes devant"
+    },
+    {
+     "titre": "Relève-toi",
+     "cap_bassin_fin": 0,
+     "appui": "mains puis pieds",
+     "pied_gauche": "ramené sous le bassin",
+     "pied_droit": "ramené sous le bassin",
+     "corps": "pousse sur les mains",
+     "deplacement": "arrêté ou lent",
+     "origine": "D",
+     "contact_glace": "mains, lames",
+     "bassin": "au genou puis debout"
+    }
+   ],
+   "erreurs": [
+    "Sans coudières ni gants, c'est douloureux."
+   ],
+   "fiabilite": "Moyenne : une vidéo nette, sans explication.",
+   "non_visible": "La façon de se relever.",
+   "videos": [
+    "https://www.youtube.com/watch?v=xaPXpPtqQa0"
+   ]
+  },
+  {
+   "id": "knee-circle-avant",
+   "nom": "Forward Knee Circle",
+   "categorie": "Hydroblading",
+   "niveau": 2,
+   "prerequis": [],
+   "version": "Cercle avec un genou au ras de la glace et une main au centre. Vers la gauche.",
+   "duree": "2 à 3 s",
+   "etapes": [
+    {
+     "titre": "Entre en courbe",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse",
+     "pied_droit": "glisse",
+     "corps": "penche-toi vers la gauche",
+     "deplacement": "vers l'avant, courbe à gauche",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "15° à gauche"
+    },
+    {
+     "titre": "Descends le genou",
+     "cap_bassin_fin": -60,
+     "appui": "droit",
+     "pied_gauche": "genou et tibia au ras de la glace",
+     "pied_droit": "à plat devant, genou plié à angle droit",
+     "corps": "buste droit, bras gauche vers la glace",
+     "deplacement": "courbe",
+     "origine": "V",
+     "contact_glace": "lame droite, tibia gauche",
+     "bassin": "au genou",
+     "penche": "25° à gauche"
+    },
+    {
+     "titre": "Pose la main au centre",
+     "cap_bassin_fin": -120,
+     "appui": "droit et main gauche",
+     "pied_gauche": "replié sous toi",
+     "pied_droit": "continue la courbe",
+     "corps": "bras droit levé à l'opposé",
+     "deplacement": "cercle",
+     "origine": "V",
+     "contact_glace": "lame droite, tibia gauche, main gauche",
+     "bassin": "au genou",
+     "penche": "40° à gauche",
+     "main": "main gauche à 60 cm du genou, vers le centre"
+    },
+    {
+     "titre": "Tourne",
+     "cap_bassin_fin": -360,
+     "appui": "droit et main gauche",
+     "pied_gauche": "reste replié",
+     "pied_droit": "glisse sur le cercle",
+     "corps": "regard vers le centre",
+     "deplacement": "cercle d'environ 2 m",
+     "origine": "V",
+     "contact_glace": "lame droite, tibia gauche, main gauche",
+     "bassin": "au genou",
+     "penche": "40° à gauche",
+     "main": "la main reste au centre"
+    },
+    {
+     "titre": "Relève-toi",
+     "cap_bassin_fin": -400,
+     "appui": "droit",
+     "pied_gauche": "se repose à plat",
+     "pied_droit": "pousse",
+     "corps": "redresse-toi d'abord du buste",
+     "deplacement": "repart en courbe",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication.",
+   "non_visible": "Tibia posé ou au ras de la glace.",
+   "videos": [
+    "https://www.youtube.com/watch?v=DdDInpsHz2M"
+   ]
+  },
+  {
+   "id": "groundtouch-avant",
+   "nom": "Forward Groundtouch",
+   "categorie": "Hydroblading",
+   "niveau": 2,
+   "prerequis": [],
+   "version": "Glisse sur une jambe, la main du même côté touche la glace. Version à gauche.",
+   "duree": "1 à 3 s",
+   "etapes": [
+    {
+     "titre": "Grand cercle à vitesse moyenne",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "glisse, un peu plié",
+     "pied_droit": "se lève derrière",
+     "corps": "penche-toi vers l'intérieur",
+     "deplacement": "vers l'avant, courbe à gauche",
+     "origine": "S",
+     "contact_glace": "lame gauche",
+     "bassin": "debout",
+     "penche": "10° à gauche"
+    },
+    {
+     "titre": "Plie plus bas",
+     "cap_bassin_fin": -30,
+     "appui": "gauche",
+     "pied_gauche": "genou très plié, appuie sur les orteils",
+     "pied_droit": "tendu derrière en contrepoids",
+     "corps": "buste vers l'avant et un peu à gauche",
+     "deplacement": "courbe",
+     "origine": "S et V",
+     "contact_glace": "lame gauche",
+     "bassin": "au genou, un peu plus haut",
+     "penche": "45° vers l'avant, 20° à gauche"
+    },
+    {
+     "titre": "Touche la glace",
+     "cap_bassin_fin": -60,
+     "appui": "gauche",
+     "pied_gauche": "reste plié",
+     "pied_droit": "tendu derrière, à hauteur de bassin",
+     "corps": "bras gauche vers la glace, bras droit ouvert en l'air",
+     "deplacement": "courbe",
+     "origine": "S et V",
+     "contact_glace": "lame gauche, bout des doigts gauches",
+     "bassin": "au genou, un peu plus haut",
+     "penche": "70° vers l'avant, 25° à gauche",
+     "main": "main gauche à côté du pied gauche"
+    },
+    {
+     "titre": "Tiens",
+     "cap_bassin_fin": -120,
+     "appui": "gauche",
+     "pied_gauche": "reste plié",
+     "pied_droit": "reste haut derrière",
+     "corps": "regard devant",
+     "deplacement": "courbe",
+     "origine": "S",
+     "contact_glace": "lame gauche, main gauche",
+     "bassin": "au genou, un peu plus haut",
+     "penche": "70° vers l'avant",
+     "main": "main gauche à côté du pied, sans appuyer fort"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": -150,
+     "appui": "gauche",
+     "pied_gauche": "se tend",
+     "pied_droit": "redescend",
+     "corps": "le buste remonte en premier",
+     "deplacement": "courbe",
+     "origine": "D",
+     "contact_glace": "lame gauche",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Trop lent : tu tombes vers l'intérieur.",
+    "Buste droit et jambe libre basse : plus dur à tenir."
+   ],
+   "fiabilite": "Bonne : tutoriel parlé complet et deux vidéos.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=v1nfNJX-gmA",
+    "https://www.youtube.com/watch?v=Z33itM59Q2E"
+   ]
+  },
+  {
+   "id": "cannon-arriere",
+   "nom": "Backwards Cannon",
+   "categorie": "Hydroblading",
+   "niveau": 3,
+   "prerequis": [
+    "Forward Cannon"
+   ],
+   "version": "Assis sur un patin en reculant, l'autre jambe tendue devant. Pied gauche au sol.",
+   "duree": "2 à 4 s",
+   "etapes": [
+    {
+     "titre": "Recule tout droit",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "recule",
+     "pied_droit": "recule",
+     "corps": "vitesse moyenne à rapide, bras ouverts",
+     "deplacement": "vers l'arrière",
+     "origine": "S",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Passe sur le pied gauche",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "recule, appui au milieu de la lame",
+     "pied_droit": "se lève devant",
+     "corps": "commence à plier, bras largement ouverts",
+     "deplacement": "vers l'arrière",
+     "origine": "S et V",
+     "contact_glace": "lame gauche",
+     "bassin": "demi-plié",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Descends jusqu'en bas",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "genou plié à fond",
+     "pied_droit": "tendu devant, au-dessus de la glace",
+     "corps": "assieds-toi à côté du patin et un peu derrière, buste vers l'avant",
+     "deplacement": "vers l'arrière",
+     "origine": "S et V",
+     "contact_glace": "lame gauche",
+     "bassin": "au ras, 25 cm",
+     "penche": "40° vers l'avant"
+    },
+    {
+     "titre": "Tiens",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "le haut du patin touche la cuisse",
+     "pied_droit": "tendu, talon à 10-20 cm de la glace",
+     "corps": "bras tendus devant, ou main qui tient le pied droit",
+     "deplacement": "vers l'arrière",
+     "origine": "S et V",
+     "contact_glace": "lame gauche",
+     "bassin": "au ras, 25 cm",
+     "penche": "45° vers l'avant"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": 0,
+     "appui": "gauche puis deux pieds",
+     "pied_gauche": "se tend",
+     "pied_droit": "se replie et se pose",
+     "corps": "penche-toi en avant pour te relever",
+     "deplacement": "vers l'arrière",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Laçage trop serré : la cheville ne plie pas assez.",
+    "Buste en arrière : tu tombes assis."
+   ],
+   "fiabilite": "Bonne : tutoriel parlé et une vidéo.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=Esut7pZO924",
+    "https://www.youtube.com/watch?v=qVQYXi9jMSU"
+   ]
+  },
+  {
+   "id": "bootslide",
+   "nom": "Bootslide",
+   "categorie": "Hydroblading",
+   "niveau": 3,
+   "prerequis": [],
+   "version": "Glisse en fente, la jambe tendue traîne sur le côté de la chaussure. Jambe gauche pliée.",
+   "duree": "environ 2 s",
+   "etapes": [
+    {
+     "titre": "Prends de l'élan",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse",
+     "pied_droit": "pousse",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Écarte en grand",
+     "cap_bassin_fin": -45,
+     "appui": "gauche",
+     "pied_gauche": "devant, genou plié",
+     "pied_droit": "tendu loin sur le côté, pied tourné",
+     "corps": "bras à l'horizontale",
+     "deplacement": "courbe à gauche",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "15° en arrière"
+    },
+    {
+     "titre": "Couche la chaussure",
+     "cap_bassin_fin": -90,
+     "appui": "gauche",
+     "pied_gauche": "genou un peu plié, bassin haut",
+     "pied_droit": "jambe tendue, le côté intérieur de la chaussure glisse",
+     "corps": "le corps part en arrière du sens de marche, un bras en haut",
+     "deplacement": "glisse et tourne",
+     "origine": "V",
+     "contact_glace": "lame gauche, côté de la chaussure droite",
+     "bassin": "au genou",
+     "penche": "35° à l'opposé de la jambe tendue"
+    },
+    {
+     "titre": "Laisse tourner",
+     "cap_bassin_fin": -150,
+     "appui": "gauche",
+     "pied_gauche": "reste plié",
+     "pied_droit": "glisse sur le côté",
+     "corps": "un bras monte, l'autre équilibre",
+     "deplacement": "ralentit, courbe",
+     "origine": "V",
+     "contact_glace": "lame gauche, côté de la chaussure droite",
+     "bassin": "au genou",
+     "penche": "35° en arrière"
+    },
+    {
+     "titre": "Ramène et redresse-toi",
+     "cap_bassin_fin": -180,
+     "appui": "deux pieds",
+     "pied_gauche": "se tend",
+     "pied_droit": "revient à plat sous le bassin",
+     "corps": "bras ouverts",
+     "deplacement": "arrêté ou lent",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication ; côté exact de la chaussure lu sur les images.",
+   "non_visible": "Intérieur ou extérieur de la chaussure : intérieur le plus probable.",
+   "videos": [
+    "https://www.youtube.com/watch?v=9DDJj7PJyfw"
+   ]
+  },
+  {
+   "id": "spiderman",
+   "nom": "Spiderman",
+   "categorie": "Hydroblading",
+   "niveau": 4,
+   "prerequis": [
+    "Forward Cannon"
+   ],
+   "version": "Glisse arrière très basse sur la jambe extérieure, deux mains sur la glace. Cercle dont le centre est à gauche.",
+   "duree": "2 à 5 s",
+   "etapes": [
+    {
+     "titre": "Croisés arrière",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "vient de croiser",
+     "pied_droit": "jambe extérieure",
+     "corps": "penche-toi vers le centre",
+     "deplacement": "vers l'arrière, cercle à gauche",
+     "origine": "S et V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "15° à gauche"
+    },
+    {
+     "titre": "Reste sur la jambe extérieure",
+     "cap_bassin_fin": 40,
+     "appui": "droit",
+     "pied_gauche": "se lève et passe derrière la jambe droite",
+     "pied_droit": "recule, carre intérieure, genou qui plie",
+     "corps": "bras vers la glace",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "S et V",
+     "contact_glace": "lame droite",
+     "bassin": "au genou",
+     "penche": "40° à gauche"
+    },
+    {
+     "titre": "Pose les deux mains",
+     "cap_bassin_fin": 80,
+     "appui": "droit et mains",
+     "pied_gauche": "derrière la jambe droite, plié",
+     "pied_droit": "genou contre la poitrine",
+     "corps": "tourne la poitrine vers la glace, tête relevée",
+     "deplacement": "courbe",
+     "origine": "S et V",
+     "contact_glace": "lame droite, deux mains",
+     "bassin": "au ras, 40 cm",
+     "penche": "60° à gauche",
+     "main": "deux mains du côté du centre, une en face de la poitrine, une plus loin"
+    },
+    {
+     "titre": "Descends et tends la jambe",
+     "cap_bassin_fin": 140,
+     "appui": "droit et bout des doigts",
+     "pied_gauche": "tendu derrière la jambe droite, à ras de glace, côté de la chaussure permis",
+     "pied_droit": "plié à fond, cuisse contre le ventre",
+     "corps": "jambe tendue et buste font un angle droit ; bassin de côté",
+     "deplacement": "cercle",
+     "origine": "S et V",
+     "contact_glace": "lame droite, bout des doigts",
+     "bassin": "au ras, 20 cm",
+     "penche": "75° à gauche",
+     "main": "mains écartées, bras presque tendus"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": 180,
+     "appui": "droit",
+     "pied_gauche": "revient sous le bassin",
+     "pied_droit": "pousse",
+     "corps": "repousse la glace avec les mains",
+     "deplacement": "courbe",
+     "origine": "D",
+     "contact_glace": "lame droite, mains",
+     "bassin": "au genou puis debout"
+    }
+   ],
+   "erreurs": [
+    "Corps pas assez plié : tu tombes en arrière.",
+    "Genou d'appui loin du ventre : trop de poids sur les bras.",
+    "Paumes à plat : ça freine, glisse sur le bout des doigts.",
+    "Pour débuter : en ligne droite, l'autre pied laissé sur la glace.",
+    "Travaille les deux côtés pour ne pas te déséquilibrer le dos."
+   ],
+   "fiabilite": "Très bonne : deux tutoriels parlés et plusieurs vidéos.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=1Rt7HC1Pstg",
+    "https://www.youtube.com/watch?v=l5tVRffTzkY",
+    "https://www.youtube.com/watch?v=Ymh5bwfYAcs"
+   ]
+  },
+  {
+   "id": "spiderman-avant",
+   "nom": "Forward Spiderman",
+   "categorie": "Hydroblading",
+   "niveau": 4,
+   "prerequis": [
+    "Spiderman"
+   ],
+   "version": "Même position que Spiderman, mais en avançant. Cercle dont le centre est à gauche.",
+   "duree": "2 à 3 s",
+   "etapes": [
+    {
+     "titre": "Entre en courbe",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "suit",
+     "pied_droit": "jambe extérieure, glisse",
+     "corps": "penche-toi vers le centre",
+     "deplacement": "vers l'avant, courbe à gauche",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "demi-plié",
+     "penche": "20° à gauche"
+    },
+    {
+     "titre": "Accroupis-toi",
+     "cap_bassin_fin": -40,
+     "appui": "droit",
+     "pied_gauche": "se lève et passe derrière",
+     "pied_droit": "genou plié à fond",
+     "corps": "bras vers la glace",
+     "deplacement": "courbe",
+     "origine": "V",
+     "contact_glace": "lame droite",
+     "bassin": "au genou",
+     "penche": "45° à gauche"
+    },
+    {
+     "titre": "Pose les mains",
+     "cap_bassin_fin": -80,
+     "appui": "droit et mains",
+     "pied_gauche": "replié derrière la jambe droite",
+     "pied_droit": "plié",
+     "corps": "poitrine tournée vers la glace",
+     "deplacement": "courbe",
+     "origine": "V",
+     "contact_glace": "lame droite, une ou deux mains",
+     "bassin": "au ras, 35 cm",
+     "penche": "60° à gauche",
+     "main": "mains devant et vers le centre"
+    },
+    {
+     "titre": "Tends la jambe",
+     "cap_bassin_fin": -140,
+     "appui": "droit et mains",
+     "pied_gauche": "tendu à ras de glace",
+     "pied_droit": "plié à fond, contre le ventre",
+     "corps": "tête relevée",
+     "deplacement": "cercle",
+     "origine": "V",
+     "contact_glace": "lame droite, mains",
+     "bassin": "au ras, 20 à 25 cm",
+     "penche": "70° à gauche",
+     "main": "mains écartées"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": -180,
+     "appui": "droit",
+     "pied_gauche": "revient",
+     "pied_droit": "pousse",
+     "corps": "repousse la glace",
+     "deplacement": "courbe",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication ; placement du corps repris du Spiderman.",
+   "non_visible": "La jambe libre : parfois repliée et levée derrière au lieu d'être tendue.",
+   "videos": [
+    "https://www.youtube.com/watch?v=K7mM-kyIfLw"
+   ]
+  },
+  {
+   "id": "head-down",
+   "nom": "Head down",
+   "categorie": "Hydroblading",
+   "niveau": 4,
+   "prerequis": [
+    "Compass"
+   ],
+   "version": "En reculant sur le pied extérieur, tu poses la tête sur la glace. Cercle dont le centre est à gauche.",
+   "duree": "2 à 4 s",
+   "etapes": [
+    {
+     "titre": "Recule et entre en courbe",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "prêt à se lever",
+     "pied_droit": "jambe extérieure, recule",
+     "corps": "tourne de ton meilleur côté",
+     "deplacement": "vers l'arrière, cercle à gauche",
+     "origine": "S",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Lève la jambe intérieure",
+     "cap_bassin_fin": 40,
+     "appui": "droit",
+     "pied_gauche": "monte derrière, haut, pour laisser de la place à la tête",
+     "pied_droit": "genou plié",
+     "corps": "penche le buste vers l'avant",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "S et V",
+     "contact_glace": "lame droite",
+     "bassin": "demi-plié",
+     "penche": "50° vers l'avant"
+    },
+    {
+     "titre": "Pose les deux mains",
+     "cap_bassin_fin": 80,
+     "appui": "droit et mains",
+     "pied_gauche": "haut derrière, genou un peu plié",
+     "pied_droit": "plié à fond",
+     "corps": "mets un peu de poids sur les mains",
+     "deplacement": "courbe",
+     "origine": "S et V",
+     "contact_glace": "lame droite, deux mains",
+     "bassin": "à hauteur de genou, plus haut que la tête",
+     "penche": "90° vers l'avant",
+     "main": "mains devant le pied, écart des épaules"
+    },
+    {
+     "titre": "Baisse la tête",
+     "cap_bassin_fin": 120,
+     "appui": "droit et mains",
+     "pied_gauche": "reste haut",
+     "pied_droit": "plié",
+     "corps": "le haut du crâne effleure la glace entre les mains",
+     "deplacement": "courbe",
+     "origine": "S et V",
+     "contact_glace": "lame droite, deux mains, tête",
+     "bassin": "à hauteur de genou",
+     "penche": "120° vers l'avant",
+     "main": "de chaque côté de la tête"
+    },
+    {
+     "titre": "Tiens",
+     "cap_bassin_fin": 240,
+     "appui": "droit et mains",
+     "pied_gauche": "tendu : tu tournes moins vite ; replié : plus vite",
+     "pied_droit": "plié",
+     "corps": "la vitesse te tient",
+     "deplacement": "cercle",
+     "origine": "S",
+     "contact_glace": "lame droite, deux mains, tête",
+     "bassin": "à hauteur de genou",
+     "penche": "120° vers l'avant"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": 280,
+     "appui": "droit",
+     "pied_gauche": "redescend",
+     "pied_droit": "se tend",
+     "corps": "avant de perdre tout l'élan",
+     "deplacement": "courbe",
+     "origine": "S",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Essayer avant de tenir un Groundtouch arrière sur le pied extérieur.",
+    "Pas de poids sur les mains.",
+    "Glace rugueuse : une bosse arrête la tête."
+   ],
+   "fiabilite": "Très bonne : deux tutoriels parlés qui concordent.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=czKbXDxQgX8",
+    "https://www.youtube.com/watch?v=KjkKkh5eKiY",
+    "https://www.youtube.com/watch?v=5_4m1NnS7D0"
+   ]
+  },
+  {
+   "id": "couch-potato",
+   "nom": "Couch Potato",
+   "categorie": "Hydroblading",
+   "niveau": 4,
+   "prerequis": [
+    "Backwards Cannon"
+   ],
+   "version": "Canon arrière penché : une main sur la glace, la jambe libre tendue à hauteur de bassin. Pied gauche au sol.",
+   "duree": "2 à 4 s",
+   "etapes": [
+    {
+     "titre": "Recule",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "recule",
+     "pied_droit": "recule",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Descends en canon arrière",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "genou plié à fond",
+     "pied_droit": "tendu devant",
+     "corps": "buste vers l'avant",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lame gauche",
+     "bassin": "au ras, 30 cm",
+     "penche": "40° vers l'avant"
+    },
+    {
+     "titre": "Penche-toi et pose la main",
+     "cap_bassin_fin": 40,
+     "appui": "gauche et main",
+     "pied_gauche": "plié à fond",
+     "pied_droit": "monte, tendu, à hauteur de bassin",
+     "corps": "dos rond, corps incliné du côté opposé à la jambe",
+     "deplacement": "courbe",
+     "origine": "V",
+     "contact_glace": "lame gauche, une main",
+     "bassin": "au ras, 30 cm",
+     "penche": "50° sur le côté",
+     "main": "main à côté du pied gauche, à 40 cm"
+    },
+    {
+     "titre": "Tiens et tourne",
+     "cap_bassin_fin": 180,
+     "appui": "gauche et main",
+     "pied_gauche": "plié",
+     "pied_droit": "tendu à l'horizontale, au-dessus de la glace",
+     "corps": "tête près du genou",
+     "deplacement": "courbe large",
+     "origine": "V",
+     "contact_glace": "lame gauche, une main",
+     "bassin": "au ras, 30 cm",
+     "penche": "50° sur le côté",
+     "main": "la main suit"
+    },
+    {
+     "titre": "Reviens",
+     "cap_bassin_fin": 200,
+     "appui": "gauche",
+     "pied_gauche": "se tend",
+     "pied_droit": "se repose",
+     "corps": "repousse la glace",
+     "deplacement": "vers l'arrière",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Faible à moyenne : une seule vidéo, sans explication, patineur souvent loin.",
+   "non_visible": "Le côté exact de la main par moments.",
+   "videos": [
+    "https://www.youtube.com/watch?v=vfc2GukBBsk"
+   ]
+  },
+  {
+   "id": "venom",
+   "nom": "Venom",
+   "categorie": "Hydroblading",
+   "niveau": 4,
+   "prerequis": [],
+   "version": "Assis très bas sur une jambe, l'autre tendue sur le côté, une main au sol. Cercle dont le centre est à gauche.",
+   "duree": "2 à 5 s",
+   "etapes": [
+    {
+     "titre": "Croisés arrière",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "recule",
+     "pied_droit": "recule",
+     "corps": "prends de la vitesse",
+     "deplacement": "vers l'arrière, cercle à gauche",
+     "origine": "S",
+     "contact_glace": "lames",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Assieds-toi",
+     "cap_bassin_fin": 40,
+     "appui": "gauche",
+     "pied_gauche": "plié à fond sous toi",
+     "pied_droit": "s'écarte sur le côté, reste posé",
+     "corps": "buste bien vers l'avant",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "S et V",
+     "contact_glace": "deux lames",
+     "bassin": "au ras, 30 cm",
+     "penche": "45° vers l'avant"
+    },
+    {
+     "titre": "Pose la main",
+     "cap_bassin_fin": 80,
+     "appui": "gauche, droit et main",
+     "pied_gauche": "plié à fond",
+     "pied_droit": "tendu loin sur le côté : c'est lui qui stabilise",
+     "corps": "tourne le buste vers la gauche et vers le bas",
+     "deplacement": "courbe",
+     "origine": "S et V",
+     "contact_glace": "deux lames, main gauche",
+     "bassin": "au ras, 25 cm",
+     "penche": "60° vers l'avant et à gauche",
+     "main": "main gauche près du pied gauche, environ 30 % du poids"
+    },
+    {
+     "titre": "Penche-toi dans la courbe",
+     "cap_bassin_fin": 220,
+     "appui": "gauche, droit et main",
+     "pied_gauche": "plié",
+     "pied_droit": "tendu, glisse sur le cercle",
+     "corps": "plus tu te penches, plus ça tourne",
+     "deplacement": "cercle",
+     "origine": "S",
+     "contact_glace": "deux lames, main gauche",
+     "bassin": "au ras, 25 cm",
+     "penche": "70° vers la gauche",
+     "main": "main gauche près du pied"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": 260,
+     "appui": "deux pieds",
+     "pied_gauche": "se tend",
+     "pied_droit": "revient",
+     "corps": "repousse la glace",
+     "deplacement": "courbe",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Te pencher en arrière : tu tombes.",
+    "Commencer sans garder les deux pieds au sol."
+   ],
+   "fiabilite": "Bonne : un tutoriel parlé et une courte vidéo en 3 étapes.",
+   "non_visible": "Freestylepedia ne donne pas de vidéo ; une de ces vidéos est rangée par erreur sous Couch Potato.",
+   "videos": [
+    "https://www.youtube.com/watch?v=5Veqi6n1Rec",
+    "https://www.youtube.com/watch?v=32KWY9QDbds"
+   ]
+  },
+  {
+   "id": "cantilever",
+   "nom": "Cantilever",
+   "categorie": "Hydroblading",
+   "niveau": 5,
+   "prerequis": [
+    "Eagle"
+   ],
+   "version": "Glisse en Eagle, genoux pliés devant, dos presque à l'horizontale au-dessus de la glace. Pied droit devant dans la marche.",
+   "duree": "3 à 8 s",
+   "etapes": [
+    {
+     "titre": "Glisse en Eagle, tout droit",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "derrière, pointe vers l'arrière de la marche",
+     "pied_droit": "devant, pointe vers la marche",
+     "corps": "de face au bassin, de profil à la marche",
+     "deplacement": "vers la droite du corps",
+     "origine": "S et V",
+     "contact_glace": "lames, carres intérieures",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Assieds-toi vite",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "genou en avant de la cheville",
+     "pied_droit": "genou en avant de la cheville",
+     "corps": "bras devant ou sur les côtés",
+     "deplacement": "vers la droite du corps",
+     "origine": "S et V",
+     "contact_glace": "deux lames, carres intérieures",
+     "bassin": "au genou",
+     "penche": "20° en arrière"
+    },
+    {
+     "titre": "Pousse les genoux et descends le bassin",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "un peu décalé vers l'avant pour stabiliser",
+     "pied_droit": "guide la direction",
+     "corps": "penche-toi en arrière et un peu vers le pied arrière",
+     "deplacement": "vers la droite du corps",
+     "origine": "S et V",
+     "contact_glace": "deux lames, carres intérieures",
+     "bassin": "sous le genou, 30 à 40 cm",
+     "penche": "60° en arrière"
+    },
+    {
+     "titre": "Allonge le dos",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds, surtout le gauche",
+     "pied_gauche": "porte le poids",
+     "pied_droit": "guide",
+     "corps": "dos presque à plat, tête relevée, bras ouverts ; relâche les hanches",
+     "deplacement": "ligne droite ou léger arc",
+     "origine": "S et V",
+     "contact_glace": "deux lames, carres intérieures",
+     "bassin": "sous le genou, 30 cm",
+     "penche": "80° en arrière"
+    },
+    {
+     "titre": "Tourne avec le pied avant",
+     "cap_bassin_fin": 60,
+     "appui": "deux pieds",
+     "pied_gauche": "suit",
+     "pied_droit": "amène la courbe",
+     "corps": "reste couché",
+     "deplacement": "courbe vers le dos",
+     "origine": "S",
+     "contact_glace": "deux lames",
+     "bassin": "30 cm",
+     "penche": "80° en arrière"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": 60,
+     "appui": "deux pieds",
+     "pied_gauche": "se tend",
+     "pied_droit": "se tend",
+     "corps": "mains sur la glace si besoin",
+     "deplacement": "glisse",
+     "origine": "S et D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [
+    "Tourner avant d'être assis.",
+    "Trop de tension partout : relâche ce qui ne tient pas la position.",
+    "Tibias douloureux : séances courtes, une demi-heure au plus."
+   ],
+   "fiabilite": "Très bonne : tutoriel parlé complet et une vidéo.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=CLetSI4LIn8",
+    "https://www.youtube.com/watch?v=uQNzU8hD0u4"
+   ]
+  },
+  {
+   "id": "spiderman-180",
+   "nom": "Spiderman 180",
+   "categorie": "Hydroblading",
+   "niveau": 5,
+   "prerequis": [
+    "Spiderman",
+    "Forward Spiderman"
+   ],
+   "version": "Demi-tour au ras de la glace pour passer du Spiderman avant au Spiderman arrière.",
+   "duree": "3 à 5 s",
+   "etapes": [
+    {
+     "titre": "Tiens le Spiderman avant",
+     "cap_bassin_fin": 0,
+     "appui": "droit et mains",
+     "pied_gauche": "tendu à ras de glace",
+     "pied_droit": "plié à fond",
+     "corps": "mains au sol",
+     "deplacement": "vers l'avant, courbe à gauche",
+     "origine": "V",
+     "contact_glace": "lame droite, mains",
+     "bassin": "au ras, 25 cm",
+     "penche": "70° à gauche",
+     "main": "deux mains vers le centre"
+    },
+    {
+     "titre": "Ramasse-toi",
+     "cap_bassin_fin": -45,
+     "appui": "droit et mains",
+     "pied_gauche": "se replie sous toi",
+     "pied_droit": "plié",
+     "corps": "poids sur les mains, bassin qui monte un peu",
+     "deplacement": "courbe",
+     "origine": "V",
+     "contact_glace": "lame droite, mains",
+     "bassin": "au ras, 35 cm",
+     "penche": "60° vers l'avant",
+     "main": "mains devant"
+    },
+    {
+     "titre": "Pivote",
+     "cap_bassin_fin": -135,
+     "appui": "mains, change de pied",
+     "pied_gauche": "se pose et prend le poids",
+     "pied_droit": "se libère et passe",
+     "corps": "les mains se déplacent l'une après l'autre",
+     "deplacement": "pivote en glissant",
+     "origine": "V et D",
+     "contact_glace": "mains, une lame",
+     "bassin": "au ras, 35 cm",
+     "penche": "60° vers l'avant",
+     "main": "mains au centre du tour"
+    },
+    {
+     "titre": "Ouvre en Spiderman arrière",
+     "cap_bassin_fin": -180,
+     "appui": "gauche et mains",
+     "pied_gauche": "plié à fond, contre le ventre",
+     "pied_droit": "tendu à ras de glace",
+     "corps": "poitrine vers la glace",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lame gauche, mains",
+     "bassin": "au ras, 20 cm",
+     "penche": "75° vers le centre",
+     "main": "mains écartées"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": -200,
+     "appui": "gauche",
+     "pied_gauche": "pousse",
+     "pied_droit": "revient",
+     "corps": "repousse la glace",
+     "deplacement": "vers l'arrière",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo longue, sans explication ; le changement de pied est lu entre deux images.",
+   "non_visible": "Le moment exact du changement de pied.",
+   "videos": [
+    "https://www.youtube.com/watch?v=3B9rCmLAfpg"
+   ]
+  },
+  {
+   "id": "spiderman-360",
+   "nom": "Spiderman 360",
+   "categorie": "Hydroblading",
+   "niveau": 5,
+   "prerequis": [
+    "Spiderman 180"
+   ],
+   "version": "Deux demi-tours au ras de la glace, avec un Spiderman arrière tenu entre les deux. Décrit vers la gauche.",
+   "duree": "environ 1,5 s pour le tour",
+   "etapes": [
+    {
+     "titre": "Tiens le Spiderman avant",
+     "cap_bassin_fin": 0,
+     "appui": "droit et mains",
+     "pied_gauche": "tendu à ras de glace",
+     "pied_droit": "plié à fond",
+     "corps": "mains au sol",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "V",
+     "contact_glace": "lame droite, mains",
+     "bassin": "au ras, 20 cm",
+     "penche": "75° vers le centre",
+     "main": "deux mains vers le centre"
+    },
+    {
+     "titre": "Regroupe-toi, premier demi-tour",
+     "cap_bassin_fin": -180,
+     "appui": "droit et mains",
+     "pied_gauche": "se replie contre l'autre",
+     "pied_droit": "plié",
+     "corps": "bassin un peu plus haut, dos rond",
+     "deplacement": "tourne en glissant",
+     "origine": "V",
+     "contact_glace": "lame droite, mains",
+     "bassin": "au ras, 35 cm",
+     "penche": "60° vers l'avant",
+     "main": "mains rapprochées"
+    },
+    {
+     "titre": "Rouvre en Spiderman arrière",
+     "cap_bassin_fin": -180,
+     "appui": "droit et mains",
+     "pied_gauche": "tendu à ras de glace",
+     "pied_droit": "plié à fond",
+     "corps": "tiens environ 1 s",
+     "deplacement": "tourne sur place en glissant",
+     "origine": "V",
+     "contact_glace": "lame droite, une main",
+     "bassin": "au ras, 35 cm",
+     "penche": "60° vers l'avant",
+     "main": "la main change de côté"
+    },
+    {
+     "titre": "Regroupe-toi, second demi-tour, rouvre",
+     "cap_bassin_fin": -360,
+     "appui": "droit et mains",
+     "pied_gauche": "se tend de nouveau",
+     "pied_droit": "plié à fond",
+     "corps": "poitrine vers la glace",
+     "deplacement": "vers l'arrière",
+     "origine": "V",
+     "contact_glace": "lame droite, mains",
+     "bassin": "au ras, 20 cm",
+     "penche": "75° vers le centre",
+     "main": "mains écartées"
+    },
+    {
+     "titre": "Remonte",
+     "cap_bassin_fin": -380,
+     "appui": "droit",
+     "pied_gauche": "revient",
+     "pied_droit": "pousse",
+     "corps": "repousse la glace",
+     "deplacement": "vers l'arrière",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication.",
+   "non_visible": "L'ordre des mains.",
+   "videos": [
+    "https://www.youtube.com/watch?v=7ZHmF2sZxF0"
+   ]
+  }
+ ]
+}

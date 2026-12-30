@@ -1,0 +1,1125 @@
+{
+ "source": "https://www.youtube.com/watch?v=nMyNphKbk4A (vue plongeante de 2:06 à 2:36)",
+ "repere": "x vers la droite, y vers l'avant, unité = 1 patin ; origine et midi = milieu des pieds et bassin à 2:19,6. Degrés positifs vers la droite. pos = laçage du patin. Le repère ne tourne pas.",
+ "precision": "Rotation du bassin et trajets mesurés sur les marques de la glace (dérive possible 10 à 15 %, caméra portée à la tête). Pointes estimées à l'oeil, environ 10° près. Les arrêts 2:21,8-2:26 et 2:32,8-2:34,6 sont des pauses de démonstration.",
+ "bilan": {
+  "rotation_par_cycle": "163° mesurés à vitesse lente ; animer 180° par cycle, à droite",
+  "key_motion": "lame posée d'après les images ; le pied droit recule en ligne presque droite et finit derrière le talon du pied gauche, jamais devant",
+  "pied_leve": "droit levé de 2:27,2 à 2:28,6 (avance) ; gauche levé de 2:29,2 à 2:30,8 (passe derrière le mollet droit)"
+ },
+ "cycle": [
+  {
+   "etape": 1,
+   "t": "2:19,6",
+   "titre": "Pieds écartés, presque à angle droit",
+   "appui": "gauche",
+   "S": "le poids passe à gauche"
+  },
+  {
+   "etape": 2,
+   "t": "2:19,8-2:21,4",
+   "titre": "Key motion : tire le pied droit en arrière",
+   "appui": "gauche",
+   "S": "le pied droit, devant, s'arrête puis recule et dépasse la jambe gauche"
+  },
+  {
+   "etape": 3,
+   "t": "2:21,6-2:27,2",
+   "titre": "Poids à droite, petit recul",
+   "appui": "droit",
+   "S": "poids sur le droit, recule un peu"
+  },
+  {
+   "etape": 4,
+   "t": "2:27,2-2:28,6",
+   "titre": "Reviens sur le pied gauche, le droit repart devant",
+   "appui": "gauche",
+   "S": "pas sur le gauche pour relancer"
+  },
+  {
+   "etape": 5,
+   "t": "2:28,8-2:30,6",
+   "titre": "Avance sur le pied droit, le gauche passe derrière",
+   "appui": "droit",
+   "S": "poids sur le droit, vers l’avant"
+  },
+  {
+   "etape": 6,
+   "t": "2:30,8-2:32,8",
+   "titre": "Pose le pied gauche à angle droit et avance dessus",
+   "appui": "passe à gauche",
+   "S": "poids sur le gauche, vers l'avant, à 90°"
+  },
+  {
+   "etape": 7,
+   "t": "2:35,2-2:36,8",
+   "titre": "Key motion suivant",
+   "appui": "gauche",
+   "S": "on recommence"
+  }
+ ],
+ "releve": [
+  {
+   "t": 139.6,
+   "bassin": 0,
+   "gauche": {
+    "pos": [
+     -1.01,
+     -0.38
+    ],
+    "pointe": -35
+   },
+   "droit": {
+    "pos": [
+     1.01,
+     0.38
+    ],
+    "pointe": 40
+   }
+  },
+  {
+   "t": 139.8,
+   "bassin": 2,
+   "gauche": {
+    "pos": [
+     -1.08,
+     -0.32
+    ],
+    "pointe": -36
+   },
+   "droit": {
+    "pos": [
+     0.88,
+     0.25
+    ],
+    "pointe": 41
+   }
+  },
+  {
+   "t": 140.0,
+   "bassin": 5,
+   "gauche": {
+    "pos": [
+     -1.19,
+     -0.25
+    ],
+    "pointe": -37
+   },
+   "droit": {
+    "pos": [
+     0.68,
+     0.05
+    ],
+    "pointe": 44
+   }
+  },
+  {
+   "t": 140.2,
+   "bassin": 7,
+   "gauche": {
+    "pos": [
+     -1.25,
+     -0.21
+    ],
+    "pointe": -38
+   },
+   "droit": {
+    "pos": [
+     0.47,
+     -0.16
+    ],
+    "pointe": 45
+   }
+  },
+  {
+   "t": 140.4,
+   "bassin": 10,
+   "gauche": {
+    "pos": [
+     -1.33,
+     -0.17
+    ],
+    "pointe": -36
+   },
+   "droit": {
+    "pos": [
+     0.17,
+     -0.46
+    ],
+    "pointe": 41
+   }
+  },
+  {
+   "t": 140.6,
+   "bassin": 12,
+   "gauche": {
+    "pos": [
+     -1.39,
+     -0.12
+    ],
+    "pointe": -35
+   },
+   "droit": {
+    "pos": [
+     -0.19,
+     -0.74
+    ],
+    "pointe": 37
+   }
+  },
+  {
+   "t": 140.8,
+   "bassin": 14,
+   "gauche": {
+    "pos": [
+     -1.39,
+     -0.1
+    ],
+    "pointe": -34
+   },
+   "droit": {
+    "pos": [
+     -0.47,
+     -0.94
+    ],
+    "pointe": 32
+   }
+  },
+  {
+   "t": 141.0,
+   "bassin": 16,
+   "gauche": {
+    "pos": [
+     -1.37,
+     -0.15
+    ],
+    "pointe": -29
+   },
+   "droit": {
+    "pos": [
+     -0.63,
+     -1.07
+    ],
+    "pointe": 33
+   }
+  },
+  {
+   "t": 141.2,
+   "bassin": 17,
+   "gauche": {
+    "pos": [
+     -1.33,
+     -0.19
+    ],
+    "pointe": -24
+   },
+   "droit": {
+    "pos": [
+     -0.75,
+     -1.14
+    ],
+    "pointe": 33
+   }
+  },
+  {
+   "t": 141.4,
+   "bassin": 18,
+   "gauche": {
+    "pos": [
+     -1.3,
+     -0.25
+    ],
+    "pointe": -20
+   },
+   "droit": {
+    "pos": [
+     -0.9,
+     -1.26
+    ],
+    "pointe": 33
+   }
+  },
+  {
+   "t": 141.6,
+   "bassin": 18,
+   "gauche": {
+    "pos": [
+     -1.29,
+     -0.25
+    ],
+    "pointe": -19
+   },
+   "droit": {
+    "pos": [
+     -0.94,
+     -1.29
+    ],
+    "pointe": 33
+   }
+  },
+  {
+   "t": 141.8,
+   "bassin": 18,
+   "gauche": {
+    "pos": [
+     -1.29,
+     -0.25
+    ],
+    "pointe": -18
+   },
+   "droit": {
+    "pos": [
+     -0.93,
+     -1.29
+    ],
+    "pointe": 33
+   }
+  },
+  {
+   "t": 146.0,
+   "bassin": 19,
+   "gauche": {
+    "pos": [
+     -1.26,
+     -0.36
+    ],
+    "pointe": -1
+   },
+   "droit": {
+    "pos": [
+     -1.1,
+     -1.45
+    ],
+    "pointe": 29
+   }
+  },
+  {
+   "t": 146.2,
+   "bassin": 21,
+   "gauche": {
+    "pos": [
+     -1.28,
+     -0.45
+    ],
+    "pointe": 1
+   },
+   "droit": {
+    "pos": [
+     -1.16,
+     -1.49
+    ],
+    "pointe": 31
+   }
+  },
+  {
+   "t": 146.4,
+   "bassin": 22,
+   "gauche": {
+    "pos": [
+     -1.31,
+     -0.6
+    ],
+    "pointe": 2
+   },
+   "droit": {
+    "pos": [
+     -1.18,
+     -1.51
+    ],
+    "pointe": 33
+   }
+  },
+  {
+   "t": 146.6,
+   "bassin": 25,
+   "gauche": {
+    "pos": [
+     -1.37,
+     -0.73
+    ],
+    "pointe": 5
+   },
+   "droit": {
+    "pos": [
+     -1.25,
+     -1.56
+    ],
+    "pointe": 36
+   }
+  },
+  {
+   "t": 146.8,
+   "bassin": 27,
+   "gauche": {
+    "pos": [
+     -1.41,
+     -0.86
+    ],
+    "pointe": 7
+   },
+   "droit": {
+    "pos": [
+     -1.34,
+     -1.71
+    ],
+    "pointe": 39
+   }
+  },
+  {
+   "t": 147.0,
+   "bassin": 29,
+   "gauche": {
+    "pos": [
+     -1.46,
+     -1.05
+    ],
+    "pointe": 9
+   },
+   "droit": {
+    "pos": [
+     -1.46,
+     -1.93
+    ],
+    "pointe": 41
+   }
+  },
+  {
+   "t": 147.2,
+   "bassin": 31,
+   "gauche": {
+    "pos": [
+     -1.49,
+     -1.2
+    ],
+    "pointe": 9
+   },
+   "droit": {
+    "pos": [
+     -1.6,
+     -2.12
+    ],
+    "pointe": 48
+   }
+  },
+  {
+   "t": 147.4,
+   "bassin": 34,
+   "gauche": {
+    "pos": [
+     -1.54,
+     -1.35
+    ],
+    "pointe": 11
+   },
+   "droit": {
+    "pos": [
+     -1.78,
+     -2.31
+    ],
+    "pointe": 56
+   }
+  },
+  {
+   "t": 147.6,
+   "bassin": 37,
+   "gauche": {
+    "pos": [
+     -1.58,
+     -1.44
+    ],
+    "pointe": 12
+   },
+   "droit": {
+    "pos": [
+     -1.84,
+     -2.41
+    ],
+    "pointe": 64
+   }
+  },
+  {
+   "t": 147.8,
+   "bassin": 41,
+   "gauche": {
+    "pos": [
+     -1.6,
+     -1.43
+    ],
+    "pointe": 15
+   },
+   "droit": {
+    "pos": [
+     -1.85,
+     -2.43
+    ],
+    "pointe": 73
+   }
+  },
+  {
+   "t": 148.0,
+   "bassin": 46,
+   "gauche": {
+    "pos": [
+     -1.64,
+     -1.41
+    ],
+    "pointe": 18
+   },
+   "droit": {
+    "pos": [
+     -1.63,
+     -2.39
+    ],
+    "pointe": 83
+   }
+  },
+  {
+   "t": 148.2,
+   "bassin": 50,
+   "gauche": {
+    "pos": [
+     -1.67,
+     -1.39
+    ],
+    "pointe": 21
+   },
+   "droit": {
+    "pos": [
+     -1.37,
+     -2.32
+    ],
+    "pointe": 92
+   }
+  },
+  {
+   "t": 148.4,
+   "bassin": 55,
+   "gauche": {
+    "pos": [
+     -1.69,
+     -1.32
+    ],
+    "pointe": 25
+   },
+   "droit": {
+    "pos": [
+     -1.01,
+     -2.25
+    ],
+    "pointe": 99
+   }
+  },
+  {
+   "t": 148.6,
+   "bassin": 61,
+   "gauche": {
+    "pos": [
+     -1.66,
+     -1.25
+    ],
+    "pointe": 30
+   },
+   "droit": {
+    "pos": [
+     -0.75,
+     -2.28
+    ],
+    "pointe": 103
+   }
+  },
+  {
+   "t": 148.8,
+   "bassin": 66,
+   "gauche": {
+    "pos": [
+     -1.61,
+     -1.18
+    ],
+    "pointe": 34
+   },
+   "droit": {
+    "pos": [
+     -0.59,
+     -2.31
+    ],
+    "pointe": 106
+   }
+  },
+  {
+   "t": 149.0,
+   "bassin": 70,
+   "gauche": {
+    "pos": [
+     -1.55,
+     -1.16
+    ],
+    "pointe": 37
+   },
+   "droit": {
+    "pos": [
+     -0.38,
+     -2.35
+    ],
+    "pointe": 109
+   }
+  },
+  {
+   "t": 149.2,
+   "bassin": 75,
+   "gauche": {
+    "pos": [
+     -1.48,
+     -1.32
+    ],
+    "pointe": 41
+   },
+   "droit": {
+    "pos": [
+     -0.23,
+     -2.43
+    ],
+    "pointe": 112
+   }
+  },
+  {
+   "t": 149.4,
+   "bassin": 80,
+   "gauche": {
+    "pos": [
+     -1.25,
+     -1.7
+    ],
+    "pointe": 45
+   },
+   "droit": {
+    "pos": [
+     -0.03,
+     -2.5
+    ],
+    "pointe": 115
+   }
+  },
+  {
+   "t": 149.6,
+   "bassin": 85,
+   "gauche": {
+    "pos": [
+     -1.0,
+     -1.97
+    ],
+    "pointe": 52
+   },
+   "droit": {
+    "pos": [
+     0.15,
+     -2.57
+    ],
+    "pointe": 119
+   }
+  },
+  {
+   "t": 149.8,
+   "bassin": 90,
+   "gauche": {
+    "pos": [
+     -0.74,
+     -2.17
+    ],
+    "pointe": 59
+   },
+   "droit": {
+    "pos": [
+     0.3,
+     -2.64
+    ],
+    "pointe": 123
+   }
+  },
+  {
+   "t": 150.0,
+   "bassin": 94,
+   "gauche": {
+    "pos": [
+     -0.48,
+     -2.32
+    ],
+    "pointe": 65
+   },
+   "droit": {
+    "pos": [
+     0.43,
+     -2.69
+    ],
+    "pointe": 126
+   }
+  },
+  {
+   "t": 150.2,
+   "bassin": 96,
+   "gauche": {
+    "pos": [
+     -0.3,
+     -2.36
+    ],
+    "pointe": 70
+   },
+   "droit": {
+    "pos": [
+     0.56,
+     -2.76
+    ],
+    "pointe": 127
+   }
+  },
+  {
+   "t": 150.4,
+   "bassin": 99,
+   "gauche": {
+    "pos": [
+     -0.06,
+     -2.4
+    ],
+    "pointe": 75
+   },
+   "droit": {
+    "pos": [
+     0.72,
+     -2.85
+    ],
+    "pointe": 129
+   }
+  },
+  {
+   "t": 150.6,
+   "bassin": 103,
+   "gauche": {
+    "pos": [
+     0.3,
+     -2.44
+    ],
+    "pointe": 81
+   },
+   "droit": {
+    "pos": [
+     0.97,
+     -3.03
+    ],
+    "pointe": 132
+   }
+  },
+  {
+   "t": 150.8,
+   "bassin": 106,
+   "gauche": {
+    "pos": [
+     0.71,
+     -2.53
+    ],
+    "pointe": 86
+   },
+   "droit": {
+    "pos": [
+     1.19,
+     -3.22
+    ],
+    "pointe": 134
+   }
+  },
+  {
+   "t": 151.0,
+   "bassin": 110,
+   "gauche": {
+    "pos": [
+     1.14,
+     -2.68
+    ],
+    "pointe": 88
+   },
+   "droit": {
+    "pos": [
+     1.37,
+     -3.43
+    ],
+    "pointe": 139
+   }
+  },
+  {
+   "t": 151.2,
+   "bassin": 112,
+   "gauche": {
+    "pos": [
+     1.43,
+     -2.74
+    ],
+    "pointe": 88
+   },
+   "droit": {
+    "pos": [
+     1.55,
+     -3.62
+    ],
+    "pointe": 143
+   }
+  },
+  {
+   "t": 151.4,
+   "bassin": 116,
+   "gauche": {
+    "pos": [
+     1.67,
+     -2.77
+    ],
+    "pointe": 90
+   },
+   "droit": {
+    "pos": [
+     1.76,
+     -4.0
+    ],
+    "pointe": 148
+   }
+  },
+  {
+   "t": 151.6,
+   "bassin": 120,
+   "gauche": {
+    "pos": [
+     1.87,
+     -2.78
+    ],
+    "pointe": 92
+   },
+   "droit": {
+    "pos": [
+     1.92,
+     -4.37
+    ],
+    "pointe": 154
+   }
+  },
+  {
+   "t": 151.8,
+   "bassin": 123,
+   "gauche": {
+    "pos": [
+     2.07,
+     -2.79
+    ],
+    "pointe": 93
+   },
+   "droit": {
+    "pos": [
+     1.95,
+     -4.61
+    ],
+    "pointe": 158
+   }
+  },
+  {
+   "t": 152.0,
+   "bassin": 126,
+   "gauche": {
+    "pos": [
+     2.31,
+     -2.79
+    ],
+    "pointe": 95
+   },
+   "droit": {
+    "pos": [
+     1.94,
+     -4.8
+    ],
+    "pointe": 160
+   }
+  },
+  {
+   "t": 152.2,
+   "bassin": 129,
+   "gauche": {
+    "pos": [
+     2.5,
+     -2.79
+    ],
+    "pointe": 97
+   },
+   "droit": {
+    "pos": [
+     1.92,
+     -4.88
+    ],
+    "pointe": 162
+   }
+  },
+  {
+   "t": 152.4,
+   "bassin": 132,
+   "gauche": {
+    "pos": [
+     2.7,
+     -2.79
+    ],
+    "pointe": 99
+   },
+   "droit": {
+    "pos": [
+     1.91,
+     -4.94
+    ],
+    "pointe": 164
+   }
+  },
+  {
+   "t": 152.6,
+   "bassin": 136,
+   "gauche": {
+    "pos": [
+     2.96,
+     -2.78
+    ],
+    "pointe": 102
+   },
+   "droit": {
+    "pos": [
+     1.89,
+     -4.94
+    ],
+    "pointe": 167
+   }
+  },
+  {
+   "t": 152.8,
+   "bassin": 140,
+   "gauche": {
+    "pos": [
+     3.17,
+     -2.79
+    ],
+    "pointe": 105
+   },
+   "droit": {
+    "pos": [
+     1.86,
+     -4.85
+    ],
+    "pointe": 170
+   }
+  },
+  {
+   "t": 154.6,
+   "bassin": 141,
+   "gauche": {
+    "pos": [
+     3.22,
+     -2.8
+    ],
+    "pointe": 104
+   },
+   "droit": {
+    "pos": [
+     1.86,
+     -4.84
+    ],
+    "pointe": 168
+   }
+  },
+  {
+   "t": 154.8,
+   "bassin": 141,
+   "gauche": {
+    "pos": [
+     3.22,
+     -2.8
+    ],
+    "pointe": 104
+   },
+   "droit": {
+    "pos": [
+     1.86,
+     -4.84
+    ],
+    "pointe": 167
+   }
+  },
+  {
+   "t": 155.0,
+   "bassin": 141,
+   "gauche": {
+    "pos": [
+     3.22,
+     -2.8
+    ],
+    "pointe": 103
+   },
+   "droit": {
+    "pos": [
+     1.85,
+     -4.83
+    ],
+    "pointe": 167
+   }
+  },
+  {
+   "t": 155.2,
+   "bassin": 142,
+   "gauche": {
+    "pos": [
+     3.3,
+     -2.81
+    ],
+    "pointe": 104
+   },
+   "droit": {
+    "pos": [
+     1.85,
+     -4.77
+    ],
+    "pointe": 167
+   }
+  },
+  {
+   "t": 155.4,
+   "bassin": 147,
+   "gauche": {
+    "pos": [
+     3.52,
+     -2.83
+    ],
+    "pointe": 109
+   },
+   "droit": {
+    "pos": [
+     1.83,
+     -4.53
+    ],
+    "pointe": 172
+   }
+  },
+  {
+   "t": 155.6,
+   "bassin": 153,
+   "gauche": {
+    "pos": [
+     3.8,
+     -2.88
+    ],
+    "pointe": 113
+   },
+   "droit": {
+    "pos": [
+     1.86,
+     -4.14
+    ],
+    "pointe": 190
+   }
+  },
+  {
+   "t": 155.8,
+   "bassin": 158,
+   "gauche": {
+    "pos": [
+     4.03,
+     -2.94
+    ],
+    "pointe": 116
+   },
+   "droit": {
+    "pos": [
+     2.05,
+     -3.74
+    ],
+    "pointe": 208
+   }
+  },
+  {
+   "t": 156.0,
+   "bassin": 163,
+   "gauche": {
+    "pos": [
+     4.22,
+     -3.04
+    ],
+    "pointe": 123
+   },
+   "droit": {
+    "pos": [
+     2.4,
+     -3.26
+    ],
+    "pointe": 214
+   }
+  },
+  {
+   "t": 156.2,
+   "bassin": 167,
+   "gauche": {
+    "pos": [
+     4.29,
+     -3.11
+    ],
+    "pointe": 129
+   },
+   "droit": {
+    "pos": [
+     2.74,
+     -2.9
+    ],
+    "pointe": 219
+   }
+  },
+  {
+   "t": 156.4,
+   "bassin": 172,
+   "gauche": {
+    "pos": [
+     4.28,
+     -3.16
+    ],
+    "pointe": 138
+   },
+   "droit": {
+    "pos": [
+     3.1,
+     -2.53
+    ],
+    "pointe": 215
+   }
+  },
+  {
+   "t": 156.6,
+   "bassin": 177,
+   "gauche": {
+    "pos": [
+     4.19,
+     -3.08
+    ],
+    "pointe": 147
+   },
+   "droit": {
+    "pos": [
+     3.45,
+     -2.22
+    ],
+    "pointe": 212
+   }
+  },
+  {
+   "t": 156.8,
+   "bassin": 181,
+   "gauche": {
+    "pos": [
+     4.13,
+     -2.94
+    ],
+    "pointe": 159
+   },
+   "droit": {
+    "pos": [
+     3.7,
+     -1.98
+    ],
+    "pointe": 206
+   }
+  }
+ ]
+}

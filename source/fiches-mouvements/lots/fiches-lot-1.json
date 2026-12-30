@@ -1,0 +1,1287 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite (sens horaire vu de dessus), négatif vers la gauche. S = dit ou écrit dans une source, V = vu sur les images d'une vidéo, D = déduit. Une seule version est décrite, l'autre est son miroir. Les carres ne sont données que si une source les nomme. bassin : debout, demi-plié, au genou, au ras. penche : inclinaison du corps estimée à l'œil.",
+ "note": "Footwork, 17 figures. Pas de fiche pour Inverted Grapevine ni Inverted Drunken Sailor : une seule vidéo muette chacune, et je n'arrive pas à lire l'ordre des pieds avec assez de certitude.",
+ "fiches": [
+  {
+   "id": "huit-avant",
+   "nom": "Forward 8",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [],
+   "version": "D'abord un demi-tour à gauche autour du pied gauche, puis un demi-tour à droite autour du pied droit. Presque sur place.",
+   "duree": "environ 1 s par demi-tour",
+   "etapes": [
+    {
+     "titre": "Mets les pieds en ligne",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "glisse un peu en arrière, sous le bassin",
+     "pied_droit": "devant, tourné vers la gauche (environ 90° avec l'autre)",
+     "corps": "genoux souples, bras ouverts",
+     "deplacement": "sur place",
+     "origine": "S"
+    },
+    {
+     "titre": "Fais passer le pied droit devant",
+     "cap_bassin_fin": -90,
+     "appui": "gauche, presque tout le poids",
+     "pied_gauche": "pivote sur place",
+     "pied_droit": "décrit un demi-cercle autour du pied gauche, au ras de la glace ou posé sans poids",
+     "corps": "les épaules partent d'abord, puis les hanches ; buste un peu en arrière",
+     "deplacement": "sur place",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Finis le demi-tour",
+     "cap_bassin_fin": -180,
+     "appui": "gauche",
+     "pied_gauche": "a pivoté de 180°",
+     "pied_droit": "arrive derrière, dans l'axe de l'autre",
+     "corps": "bras ouverts",
+     "deplacement": "sur place",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Change d'appui",
+     "cap_bassin_fin": -180,
+     "appui": "passe à droite",
+     "pied_gauche": "s'allège, devant",
+     "pied_droit": "prend le poids ; la carre extérieure arrête l'élan",
+     "corps": "très court",
+     "deplacement": "sur place",
+     "origine": "S"
+    },
+    {
+     "titre": "Fais passer le pied gauche devant",
+     "cap_bassin_fin": -90,
+     "appui": "droit, presque tout le poids",
+     "pied_gauche": "décrit un demi-cercle autour du pied droit",
+     "pied_droit": "pivote sur place",
+     "corps": "les épaules repartent dans l'autre sens",
+     "deplacement": "sur place",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Finis l'autre demi-tour",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "arrive derrière, dans l'axe",
+     "pied_droit": "a pivoté de 180°",
+     "corps": "prêt à recommencer",
+     "deplacement": "sur place",
+     "origine": "S et V"
+    }
+   ],
+   "erreurs": [
+    "Le poids va sur le pied extérieur au lieu du pied intérieur.",
+    "Tu pousses la glace avec le pied extérieur au lieu de lancer le tour avec les épaules.",
+    "Le buste reste tout droit : penche-toi un peu en arrière."
+   ],
+   "fiabilite": "Bonne : deux tutoriels parlés et une vidéo Freestylepedia concordent.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=EAe764_8uBo",
+    "https://www.youtube.com/watch?v=hlDx5X_Ej-E",
+    "https://www.youtube.com/watch?v=mg7hCXAQBPY"
+   ]
+  },
+  {
+   "id": "huit-arriere",
+   "nom": "Backwards 8",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [],
+   "version": "Tu ne fais que reculer. Premier cercle vers la droite, puis cercle vers la gauche.",
+   "duree": "",
+   "etapes": [
+    {
+     "titre": "Recule et entre dans le cercle de droite",
+     "cap_bassin_fin": -20,
+     "appui": "deux pieds",
+     "pied_gauche": "recule",
+     "pied_droit": "recule, prêt à se lever",
+     "corps": "regard par-dessus l'épaule du côté du cercle",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "S et D"
+    },
+    {
+     "titre": "Lève le pied droit en premier",
+     "cap_bassin_fin": -60,
+     "appui": "gauche",
+     "pied_gauche": "recule en courbe",
+     "pied_droit": "se lève puis se pose en arrière, dans le cercle",
+     "corps": "bras ouverts, corps penché vers l'intérieur du cercle",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Le pied gauche suit",
+     "cap_bassin_fin": -140,
+     "appui": "droit",
+     "pied_gauche": "se lève et croise vers le cercle",
+     "pied_droit": "recule en courbe",
+     "corps": "penché vers l'intérieur",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Reviens au croisement",
+     "cap_bassin_fin": -180,
+     "appui": "deux pieds",
+     "pied_gauche": "recule",
+     "pied_droit": "recule",
+     "corps": "se redresse",
+     "deplacement": "vers l'arrière",
+     "origine": "S"
+    },
+    {
+     "titre": "Change de cercle : pied gauche en premier",
+     "cap_bassin_fin": -120,
+     "appui": "droit",
+     "pied_gauche": "se lève puis se pose en arrière, dans l'autre cercle",
+     "pied_droit": "recule en courbe",
+     "corps": "s'incline de l'autre côté",
+     "deplacement": "vers l'arrière, courbe dans l'autre sens",
+     "origine": "S et D"
+    },
+    {
+     "titre": "Le pied droit suit",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "recule en courbe",
+     "pied_droit": "se lève et croise",
+     "corps": "prêt à recommencer",
+     "deplacement": "vers l'arrière, courbe",
+     "origine": "S et D"
+    }
+   ],
+   "erreurs": [
+    "Changer de cercle avec le même pied : on change de jambe au croisement."
+   ],
+   "fiabilite": "Moyenne : le principe et l'ordre des pieds sont dits dans une vidéo ; les angles sont estimés.",
+   "non_visible": "La manière de lever le pied est libre, selon le tutoriel.",
+   "videos": [
+    "https://www.youtube.com/watch?v=U4cfIdFkM48",
+    "https://www.youtube.com/watch?v=mg7hCXAQBPY"
+   ]
+  },
+  {
+   "id": "double-grapevine",
+   "nom": "Double Grapevine",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [
+    "Grapevine"
+   ],
+   "version": "Version arrière, celle de la vidéo Freestylepedia : la deuxième moitié du Grapevine, répétée à droite puis à gauche. De chaque côté, un pied passe derrière, les deux pieds se mettent en file, puis l'autre pied passe devant.",
+   "duree": "environ 1 s par côté (estimé)",
+   "etapes": [
+    {
+     "titre": "Pars pieds en V",
+     "cap_bassin_fin": 0,
+     "appui": "passe à gauche",
+     "pied_gauche": "pointe ouverte vers la gauche, environ 45°",
+     "pied_droit": "pointe ouverte vers la droite, environ 45°",
+     "corps": "genoux souples, bras ouverts",
+     "deplacement": "lentement vers l'arrière",
+     "origine": "V"
+    },
+    {
+     "titre": "Passe le pied droit derrière",
+     "cap_bassin_fin": 30,
+     "appui": "gauche",
+     "pied_gauche": "pivote, la pointe part vers la droite",
+     "pied_droit": "passe derrière le pied gauche en reculant, pointe vers la droite",
+     "corps": "les hanches tournent à droite, le buste tourne moins",
+     "deplacement": "un peu de côté",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Mets les pieds en file",
+     "cap_bassin_fin": 90,
+     "appui": "passe à droite",
+     "pied_gauche": "devant, pointe vers la droite (90° ou un peu plus)",
+     "pied_droit": "derrière, même direction",
+     "corps": "pieds l'un derrière l'autre, tournés à droite",
+     "deplacement": "glisse courte vers l'arrière",
+     "origine": "V"
+    },
+    {
+     "titre": "Passe le pied gauche devant",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "fait un grand arc devant le pied droit et revient à gauche, sa pointe tourne d'environ 180°",
+     "pied_droit": "la pointe revient vers l'avant",
+     "corps": "les hanches reviennent de face",
+     "deplacement": "le pied libre va loin, le pied d'appui presque pas",
+     "origine": "V"
+    },
+    {
+     "titre": "Passe le pied gauche derrière",
+     "cap_bassin_fin": -30,
+     "appui": "droit",
+     "pied_gauche": "sans s'arrêter, passe derrière le pied droit, pointe vers la gauche",
+     "pied_droit": "pivote, la pointe part vers la gauche",
+     "corps": "les hanches tournent à gauche",
+     "deplacement": "un peu de côté",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Mets les pieds en file",
+     "cap_bassin_fin": -90,
+     "appui": "passe à gauche",
+     "pied_gauche": "derrière, pointe vers la gauche",
+     "pied_droit": "devant, pointe vers la gauche (90° ou un peu plus)",
+     "corps": "pieds l'un derrière l'autre, tournés à gauche",
+     "deplacement": "glisse courte vers l'arrière",
+     "origine": "V"
+    },
+    {
+     "titre": "Passe le pied droit devant",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "la pointe revient vers l'avant",
+     "pied_droit": "fait un grand arc devant le pied gauche et revient à droite, sa pointe tourne d'environ 180°",
+     "corps": "les hanches reviennent de face ; recommence",
+     "deplacement": "le pied libre va loin, le pied d'appui presque pas",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [
+    "Savoir le Grapevine d'un seul côté : il faut les deux.",
+    "Ramener le pied par le même chemin après l'avoir passé derrière : c'est l'autre pied qui passe devant.",
+    "Trop tourner les épaules : ce sont surtout les pieds et les hanches qui tournent."
+   ],
+   "fiabilite": "Bonne pour l'ordre, le trajet et l'angle des pieds : relevé image par image sur la version avant ralentie, relue à l'envers, et ordre vérifié sur la vidéo Freestylepedia. Bassin estimé d'après les pieds.",
+   "non_visible": "Si le pied libre quitte la glace : il reste au ras. La version avant est la même, dans l'ordre inverse.",
+   "videos": [
+    "https://www.youtube.com/watch?v=qixbnkAfe2A",
+    "https://www.youtube.com/watch?v=U4cfIdFkM48",
+    "https://www.youtube.com/watch?v=hlDx5X_Ej-E"
+   ]
+  },
+  {
+   "id": "scissors",
+   "nom": "Scissors",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [
+    "Insanity"
+   ],
+   "version": "Le pied droit reste sur la glace, la jambe gauche se balance.",
+   "duree": "environ 1,4 s l'aller-retour",
+   "etapes": [
+    {
+     "titre": "Pars d'un pas en mouvement",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "prêt à se lever",
+     "pied_droit": "carre intérieure",
+     "corps": "ne pars pas de l'arrêt",
+     "deplacement": "lentement vers l'avant",
+     "origine": "S"
+    },
+    {
+     "titre": "Balaye vers l'avant",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "part derrière, haut, genou plié (pied à hauteur du genou ou plus)",
+     "pied_droit": "glisse vers l'avant en balayant sur la carre intérieure",
+     "corps": "genou d'appui plié, bras opposés aux jambes",
+     "deplacement": "le pied avance d'environ 40 cm",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Croise le retour",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "redescend et passe près du pied droit, sans toucher",
+     "pied_droit": "inverse son balayage, la pointe tourne vers l'extérieur",
+     "corps": "buste stable",
+     "deplacement": "sur place",
+     "origine": "V"
+    },
+    {
+     "titre": "Balaye vers l'arrière",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "monte devant, jambe presque tendue, à hauteur de genou ou de hanche",
+     "pied_droit": "glisse vers l'arrière en balayant sur la carre intérieure",
+     "corps": "buste un peu en arrière",
+     "deplacement": "le pied recule d'environ 40 cm",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Reviens",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "redescend et repasse près du pied droit",
+     "pied_droit": "inverse encore",
+     "corps": "prêt à recommencer",
+     "deplacement": "sur place",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [
+    "Partir à l'arrêt.",
+    "Pousser au lieu de balayer.",
+    "Poser la jambe libre : elle ne sert qu'à l'équilibre."
+   ],
+   "fiabilite": "Bonne : un tutoriel parlé et deux vidéos.",
+   "non_visible": "L'angle exact du pied d'appui.",
+   "videos": [
+    "https://www.youtube.com/watch?v=B3jtQ-bjFNs",
+    "https://www.youtube.com/watch?v=C2-Ioubk5SY",
+    "https://www.youtube.com/watch?v=ohdaWIY273Y"
+   ]
+  },
+  {
+   "id": "scissors-moonwalk",
+   "nom": "Scissors Moonwalk",
+   "categorie": "Footwork",
+   "niveau": 4,
+   "prerequis": [
+    "Scissors"
+   ],
+   "version": "Comme Scissors, mais le pied d'appui recule en continu. Appui à droite.",
+   "duree": "environ 2 s l'aller-retour",
+   "etapes": [
+    {
+     "titre": "Jambe libre derrière",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "derrière, genou plié, pied à hauteur de genou",
+     "pied_droit": "à plat, commence à glisser vers l'arrière",
+     "corps": "bras ouverts à l'horizontale",
+     "deplacement": "vers l'arrière",
+     "origine": "V"
+    },
+    {
+     "titre": "Ramène la jambe",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "passe au ras de la glace près du pied droit",
+     "pied_droit": "glisse vers l'arrière",
+     "corps": "genou d'appui plié, bras vers l'avant",
+     "deplacement": "vers l'arrière",
+     "origine": "V"
+    },
+    {
+     "titre": "Jambe libre devant",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "tendue devant, à hauteur de hanche",
+     "pied_droit": "glisse vers l'arrière",
+     "corps": "buste droit ou un peu en arrière",
+     "deplacement": "vers l'arrière",
+     "origine": "V"
+    },
+    {
+     "titre": "Ramène la jambe vers l'arrière",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "redescend et repasse près du pied droit",
+     "pied_droit": "glisse vers l'arrière",
+     "corps": "genou d'appui plié",
+     "deplacement": "vers l'arrière",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une seule vidéo, sans explication.",
+   "non_visible": "Comment le pied d'appui pousse : probablement le même balayage que Scissors (D).",
+   "videos": [
+    "https://www.youtube.com/watch?v=JCq0Fz3guL0"
+   ]
+  },
+  {
+   "id": "toe-donut",
+   "nom": "Toe Donut",
+   "categorie": "Footwork",
+   "niveau": 2,
+   "prerequis": [],
+   "version": "Rotation à gauche, accroupi sur la pointe gauche, jambe droite tendue sur le côté.",
+   "duree": "1,1 à 1,4 s par tour, environ 3 tours",
+   "etapes": [
+    {
+     "titre": "Lance le tour",
+     "cap_bassin_fin": -90,
+     "appui": "gauche",
+     "pied_gauche": "pivote",
+     "pied_droit": "la jambe tendue s'écarte et fait le tour",
+     "corps": "bras ouverts",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    },
+    {
+     "titre": "Assieds-toi",
+     "cap_bassin_fin": -270,
+     "appui": "gauche, avant de la lame",
+     "pied_gauche": "sous les fesses, talon levé",
+     "pied_droit": "se tend sur le côté, lame posée",
+     "corps": "buste penché en avant, mains devant",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "avant de la lame gauche, lame droite",
+     "bassin": "au genou",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Tourne",
+     "cap_bassin_fin": -630,
+     "appui": "gauche, avant de la lame",
+     "pied_gauche": "pivote sur place",
+     "pied_droit": "fait un grand cercle autour, jambe tendue, au ras de la glace",
+     "corps": "mains au-dessus de la jambe droite",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "avant de la lame gauche, lame droite",
+     "bassin": "juste sous le genou",
+     "penche": "20° vers l'avant"
+    },
+    {
+     "titre": "Continue",
+     "cap_bassin_fin": -990,
+     "appui": "gauche",
+     "pied_gauche": "pivote",
+     "pied_droit": "poursuit le cercle",
+     "corps": "la vitesse baisse petit à petit",
+     "deplacement": "sur place",
+     "origine": "V",
+     "contact_glace": "idem",
+     "bassin": "juste sous le genou"
+    },
+    {
+     "titre": "Relève-toi",
+     "cap_bassin_fin": -1080,
+     "appui": "deux pieds",
+     "pied_gauche": "se pose à plat",
+     "pied_droit": "revient à côté",
+     "corps": "remonte en poussant sur la jambe gauche",
+     "deplacement": "sur place",
+     "origine": "D",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication, mais très lisible.",
+   "non_visible": "La façon dont la lame droite touche la glace (à plat ou sur le côté).",
+   "videos": [
+    "https://www.youtube.com/watch?v=GBdYeRkjkos",
+    "https://www.youtube.com/watch?v=T4Dehm969_Y"
+   ]
+  },
+  {
+   "id": "knee-kick",
+   "nom": "Knee Kick",
+   "categorie": "Footwork",
+   "niveau": 2,
+   "prerequis": [
+    "Knee Stop"
+   ],
+   "version": "Un genou au sol, un tour complet à gauche avec la jambe gauche lancée haut, puis genou au sol à nouveau.",
+   "duree": "environ 4 s",
+   "etapes": [
+    {
+     "titre": "Glisse et descends",
+     "cap_bassin_fin": 0,
+     "appui": "droit puis deux appuis",
+     "pied_gauche": "devant, à plat, genou plié",
+     "pied_droit": "derrière, le genou descend",
+     "corps": "buste penché en avant, bras ouverts",
+     "deplacement": "vers l'avant",
+     "origine": "V",
+     "contact_glace": "lame gauche, genou droit",
+     "bassin": "au genou",
+     "penche": "30° vers l'avant"
+    },
+    {
+     "titre": "Pose le genou et la main droite",
+     "cap_bassin_fin": -90,
+     "appui": "genou droit et main droite",
+     "pied_gauche": "devant, à plat",
+     "pied_droit": "genou posé, lame derrière",
+     "corps": "buste presque à l'horizontale",
+     "deplacement": "la glisse devient une rotation",
+     "origine": "V",
+     "contact_glace": "genou droit, main droite, lame gauche",
+     "bassin": "au genou",
+     "penche": "70° vers l'avant",
+     "main": "droite, à un bras devant l'épaule"
+    },
+    {
+     "titre": "Remonte sur le pied droit",
+     "cap_bassin_fin": -180,
+     "appui": "droit et main droite",
+     "pied_gauche": "quitte la glace",
+     "pied_droit": "se repose à plat, genou très plié",
+     "corps": "le bras gauche s'ouvre",
+     "deplacement": "rotation",
+     "origine": "V",
+     "contact_glace": "lame droite, main droite",
+     "bassin": "juste au-dessus du genou",
+     "penche": "60° vers la main"
+    },
+    {
+     "titre": "Lance la jambe gauche",
+     "cap_bassin_fin": -240,
+     "appui": "droit et main droite",
+     "pied_gauche": "tendue sur le côté, à hauteur d'épaule",
+     "pied_droit": "pivote sous le corps, jambe pliée",
+     "corps": "bras gauche levé",
+     "deplacement": "rotation",
+     "origine": "V",
+     "contact_glace": "lame droite, main droite",
+     "bassin": "au genou",
+     "penche": "45° vers la main"
+    },
+    {
+     "titre": "Repose le genou",
+     "cap_bassin_fin": -330,
+     "appui": "genou droit",
+     "pied_gauche": "redescend devant en faisant le tour",
+     "pied_droit": "le genou se pose, lame derrière",
+     "corps": "la main droite quitte la glace, bras gauche en haut",
+     "deplacement": "rotation",
+     "origine": "V",
+     "contact_glace": "genou droit, lame gauche",
+     "bassin": "au genou"
+    },
+    {
+     "titre": "De face, pied gauche devant",
+     "cap_bassin_fin": -360,
+     "appui": "genou droit et pied gauche",
+     "pied_gauche": "à plat devant",
+     "pied_droit": "genou au sol",
+     "corps": "buste droit, bras ouverts",
+     "deplacement": "glisse lente",
+     "origine": "V",
+     "contact_glace": "genou droit, lame gauche",
+     "bassin": "au genou"
+    },
+    {
+     "titre": "Relève-toi en tournant",
+     "cap_bassin_fin": -540,
+     "appui": "deux pieds",
+     "pied_gauche": "pousse",
+     "pied_droit": "quitte le genou et se pose",
+     "corps": "se redresse",
+     "deplacement": "s'éloigne en reculant",
+     "origine": "V",
+     "contact_glace": "lames",
+     "bassin": "debout"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Bonne pour l'ordre des appuis, lu au ralenti sur une vidéo sans explication.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=2MfvW-CmLI0"
+   ]
+  },
+  {
+   "id": "brush-avant",
+   "nom": "Forward Brush",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [
+    "Brush"
+   ],
+   "version": "Le pied gauche glisse vers l'avant, le pied droit brosse.",
+   "duree": "environ 2 s l'aller-retour",
+   "etapes": [
+    {
+     "titre": "Ouvre le pied droit",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "glisse vers l'avant",
+     "pied_droit": "à droite, pointe tournée vers la droite, presque sans poids",
+     "corps": "genoux souples, bras ouverts",
+     "deplacement": "lentement vers l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Brosse vers l'intérieur",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "glisse",
+     "pied_droit": "glisse vers le pied gauche, la pointe tourne vers l'avant puis vers la gauche",
+     "deplacement": "vers l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Croise devant",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "derrière, pointe un peu vers la droite",
+     "pied_droit": "croisé devant le pied gauche, pointe basse vers la gauche",
+     "corps": "hanches presque de face",
+     "deplacement": "vers l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Reviens",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "glisse",
+     "pied_droit": "repasse devant le pied gauche, la pointe retourne vers la droite",
+     "deplacement": "vers l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Ouvre à nouveau",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "glisse",
+     "pied_droit": "revient à droite, pointe vers la droite, peut se lever un peu",
+     "corps": "prêt à recommencer",
+     "deplacement": "vers l'avant",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Bonne pour le trajet des pieds, une seule vidéo sans explication.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=bS6_Cx_OES8"
+   ]
+  },
+  {
+   "id": "double-brush",
+   "nom": "Double Brush",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [
+    "Brush"
+   ],
+   "version": "Deux Brush enchaînés, un pied puis l'autre.",
+   "duree": "environ 1,5 s par pied",
+   "etapes": [
+    {
+     "titre": "Ouvre le pied gauche",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "devant, pointe tournée vers la gauche",
+     "pied_droit": "porte le poids",
+     "corps": "bras ouverts",
+     "deplacement": "lentement",
+     "origine": "V"
+    },
+    {
+     "titre": "Brosse et croise le pied gauche",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "revient et croise devant, la pointe tourne vers la droite, talon levé",
+     "pied_droit": "glisse dessous",
+     "deplacement": "lentement",
+     "origine": "V"
+    },
+    {
+     "titre": "Change d'appui",
+     "cap_bassin_fin": 0,
+     "appui": "passe à gauche",
+     "pied_gauche": "se pose à plat à côté",
+     "pied_droit": "s'allège",
+     "corps": "pieds serrés",
+     "origine": "V"
+    },
+    {
+     "titre": "Ouvre le pied droit",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "porte le poids",
+     "pied_droit": "devant, pointe tournée vers la droite",
+     "deplacement": "lentement",
+     "origine": "V"
+    },
+    {
+     "titre": "Brosse et croise le pied droit",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "glisse dessous",
+     "pied_droit": "revient et croise devant, la pointe tourne vers la gauche, talon levé",
+     "deplacement": "lentement",
+     "origine": "V"
+    },
+    {
+     "titre": "Change d'appui",
+     "cap_bassin_fin": 0,
+     "appui": "passe à droite",
+     "pied_gauche": "s'allège",
+     "pied_droit": "se pose à plat à côté",
+     "corps": "prêt à recommencer",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo de nuit, sans explication.",
+   "non_visible": "Le sens de déplacement exact.",
+   "videos": [
+    "https://www.youtube.com/watch?v=Pd_fowbKeBg"
+   ]
+  },
+  {
+   "id": "sweep-avant",
+   "nom": "Forward Sweep",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [
+    "Sweep"
+   ],
+   "version": "Tu glisses en biais vers la gauche ; le pied droit balaye derrière sans quitter la glace.",
+   "duree": "environ 2,8 s par balayage",
+   "etapes": [
+    {
+     "titre": "Pieds serrés",
+     "cap_bassin_fin": -20,
+     "appui": "deux pieds",
+     "pied_gauche": "devant, pointe vers la gauche",
+     "pied_droit": "collé au talon gauche",
+     "corps": "genoux souples",
+     "deplacement": "vers la gauche et l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Écarte le pied droit",
+     "cap_bassin_fin": -10,
+     "appui": "gauche",
+     "pied_gauche": "glisse",
+     "pied_droit": "s'écarte, la pointe tourne vers l'avant et l'extérieur",
+     "corps": "le bassin s'ouvre un peu",
+     "deplacement": "vers la gauche et l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Balaye",
+     "cap_bassin_fin": -30,
+     "appui": "gauche",
+     "pied_gauche": "glisse, pointe vers la gauche",
+     "pied_droit": "revient en arc, la pointe tourne vers la gauche, et pousse la glace",
+     "corps": "buste stable",
+     "deplacement": "vers la gauche et l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Referme",
+     "cap_bassin_fin": -20,
+     "appui": "deux pieds",
+     "pied_gauche": "glisse",
+     "pied_droit": "se recolle au pied gauche",
+     "corps": "prêt à recommencer",
+     "deplacement": "vers la gauche et l'avant",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication. Les deux lames restent sur la glace.",
+   "non_visible": "À quel moment exact le pied droit pousse.",
+   "videos": [
+    "https://www.youtube.com/watch?v=hqGZluT0ArQ",
+    "https://www.youtube.com/watch?v=K-dNrPLY7i0"
+   ]
+  },
+  {
+   "id": "sweep-spin",
+   "nom": "Sweep Spin",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [
+    "Sweep"
+   ],
+   "version": "Un Sweep qui finit par un tour sur place à gauche, jambes croisées.",
+   "duree": "environ 1,5 s le tour",
+   "etapes": [
+    {
+     "titre": "Balaye, pieds proches",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "derrière",
+     "pied_droit": "devant",
+     "corps": "genoux pliés",
+     "deplacement": "lentement",
+     "origine": "V"
+    },
+    {
+     "titre": "Croise largement",
+     "cap_bassin_fin": -20,
+     "appui": "deux pieds",
+     "pied_gauche": "derrière, pointe vers la gauche",
+     "pied_droit": "croisé devant, pointe vers la droite",
+     "corps": "pieds à environ deux patins l'un de l'autre, genoux souples",
+     "origine": "V",
+     "bassin": "demi-plié"
+    },
+    {
+     "titre": "Décroise en tournant",
+     "cap_bassin_fin": -150,
+     "appui": "droit surtout",
+     "pied_gauche": "pivote et suit",
+     "pied_droit": "pivote",
+     "corps": "les épaules lancent le tour à gauche",
+     "deplacement": "sur place",
+     "origine": "V"
+    },
+    {
+     "titre": "Pieds serrés",
+     "cap_bassin_fin": -270,
+     "appui": "deux pieds",
+     "pied_gauche": "serré, talon levé",
+     "pied_droit": "serré, talon levé",
+     "corps": "corps droit",
+     "deplacement": "sur place",
+     "origine": "V"
+    },
+    {
+     "titre": "Sors du tour",
+     "cap_bassin_fin": -360,
+     "appui": "deux pieds",
+     "pied_gauche": "s'écarte",
+     "pied_droit": "s'écarte",
+     "corps": "de face, puis recroise",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication ; le nombre de degrés est estimé.",
+   "non_visible": "Quel pied porte le poids au milieu du tour.",
+   "videos": [
+    "https://www.youtube.com/watch?v=V-Qj-V3Ov3k"
+   ]
+  },
+  {
+   "id": "drunken-sailor",
+   "nom": "Drunken Sailor",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [],
+   "version": "Texte du tutoriel polonais traduit et reformulé. Départ sur le pied droit.",
+   "duree": "environ 2,5 s",
+   "etapes": [
+    {
+     "titre": "Glisse sur le pied droit",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "levé, passe derrière",
+     "pied_droit": "glisse vers l'avant",
+     "corps": "corps penché du côté du pied libre",
+     "deplacement": "vers l'avant",
+     "origine": "S et V"
+    },
+    {
+     "titre": "Pose le pied gauche derrière, à angle droit",
+     "cap_bassin_fin": -60,
+     "appui": "passe à gauche",
+     "pied_gauche": "posé derrière, à 90° de l'autre pied",
+     "pied_droit": "freine en appuyant sur le talon",
+     "corps": "genou d'appui plié",
+     "deplacement": "ralentit",
+     "origine": "S"
+    },
+    {
+     "titre": "Forme un V et repars en arrière",
+     "cap_bassin_fin": -120,
+     "appui": "passe à droite",
+     "pied_gauche": "freine en appuyant sur le talon",
+     "pied_droit": "commence à reculer",
+     "corps": "les pieds forment un V",
+     "deplacement": "change de sens",
+     "origine": "S"
+    },
+    {
+     "titre": "Croise le pied gauche devant",
+     "cap_bassin_fin": -160,
+     "appui": "droit puis gauche",
+     "pied_gauche": "passe devant le pied droit, à angle droit",
+     "pied_droit": "recule",
+     "deplacement": "vers l'arrière",
+     "origine": "S"
+    },
+    {
+     "titre": "Glisse sur le pied gauche",
+     "cap_bassin_fin": -180,
+     "appui": "gauche",
+     "pied_gauche": "glisse",
+     "pied_droit": "levé, vient se poser à angle droit",
+     "corps": "les pieds forment un V",
+     "origine": "S"
+    },
+    {
+     "titre": "Reviens sur le pied droit",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "se lève et repart derrière",
+     "pied_droit": "glisse vers l'avant",
+     "corps": "le bassin revient ; recommence",
+     "deplacement": "vers l'avant",
+     "origine": "S et D"
+    }
+   ],
+   "erreurs": [
+    "Rester à plat : on tombe d'abord sur l'avant de la lame du pied de derrière, puis on revient à plat."
+   ],
+   "fiabilite": "Bonne pour l'ordre des pieds (texte à l'écran) ; caps estimés.",
+   "non_visible": "Le sens et l'ampleur des demi-tours varient d'une vidéo à l'autre.",
+   "videos": [
+    "https://www.youtube.com/watch?v=czIChFMUOeY",
+    "https://www.youtube.com/watch?v=03zZCrVV_m4",
+    "https://www.youtube.com/watch?v=ix3MadYj5WQ"
+   ]
+  },
+  {
+   "id": "jumped-x",
+   "nom": "Jumped X",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [],
+   "version": "Petits sauts en avançant : pieds ouverts devant et derrière, puis serrés. Le pied de devant change à chaque saut.",
+   "duree": "environ 0,75 s par cycle",
+   "etapes": [
+    {
+     "titre": "Pieds ouverts",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "derrière, sur la pointe, talon levé",
+     "pied_droit": "devant, sur le talon, pointe levée",
+     "corps": "buste droit, bras le long du corps, environ 2,5 patins entre les pieds",
+     "deplacement": "vers l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Petit saut",
+     "cap_bassin_fin": 0,
+     "appui": "en l'air",
+     "pied_gauche": "revient sous le corps",
+     "pied_droit": "revient sous le corps",
+     "corps": "très bas, quelques centimètres",
+     "deplacement": "vers l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Pieds serrés",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "à plat, dépasse le pied droit, parallèle",
+     "pied_droit": "à plat, passe derrière, parallèle",
+     "corps": "les pieds se dépassent côte à côte sans se croiser",
+     "deplacement": "vers l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Petit saut",
+     "cap_bassin_fin": 0,
+     "appui": "en l'air",
+     "pied_gauche": "part devant",
+     "pied_droit": "part derrière",
+     "deplacement": "vers l'avant",
+     "origine": "V"
+    },
+    {
+     "titre": "Pieds ouverts, inversés",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "devant, sur le talon, pointe levée",
+     "pied_droit": "derrière, sur la pointe, talon levé",
+     "corps": "un cycle complet compte deux ouvertures",
+     "deplacement": "vers l'avant",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une vidéo sans explication.",
+   "non_visible": "Si les pieds touchent la glace quand ils se dépassent.",
+   "videos": [
+    "https://www.youtube.com/watch?v=JbvdGJe0XSs"
+   ]
+  },
+  {
+   "id": "shuffle-side-step",
+   "nom": "Shuffle Side Step",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [
+    "Shuffle"
+   ],
+   "version": "Déplacement de côté, vers la gauche, en alternant les appuis.",
+   "duree": "environ 1,5 s par pas",
+   "etapes": [
+    {
+     "titre": "Appui à droite",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "levé, genou plié",
+     "pied_droit": "à plat, genou souple",
+     "corps": "bras ouverts",
+     "deplacement": "glisse de côté",
+     "origine": "V"
+    },
+    {
+     "titre": "Pose à gauche",
+     "cap_bassin_fin": 10,
+     "appui": "deux pieds",
+     "pied_gauche": "se pose loin sur le côté, pointe vers le déplacement (45° ou plus)",
+     "pied_droit": "pousse",
+     "corps": "pieds écartés",
+     "deplacement": "vers la gauche",
+     "origine": "V"
+    },
+    {
+     "titre": "Glisse à gauche",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "glisse",
+     "pied_droit": "se lève derrière, genou plié",
+     "corps": "petit rebond",
+     "deplacement": "vers la gauche",
+     "origine": "V"
+    },
+    {
+     "titre": "Croise devant",
+     "cap_bassin_fin": -10,
+     "appui": "passe à droite",
+     "pied_gauche": "s'allège",
+     "pied_droit": "passe devant le pied gauche et se pose croisé, pointe vers le déplacement",
+     "deplacement": "vers la gauche",
+     "origine": "V"
+    },
+    {
+     "titre": "Recommence",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "se lève",
+     "pied_droit": "à plat",
+     "corps": "petit rebond",
+     "deplacement": "vers la gauche",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Faible : une seule vidéo sans explication, pas toujours régulière. À animer seulement si le mouvement paraît cohérent.",
+   "non_visible": "Le glissement talon-pointe propre au Shuffle.",
+   "videos": [
+    "https://www.youtube.com/watch?v=rjtOog9ySVY"
+   ]
+  },
+  {
+   "id": "korean-arriere",
+   "nom": "Backwards Korean",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [
+    "Korean Spin"
+   ],
+   "version": "Tours continus à droite, jambes toujours croisées, en reculant sur un petit cercle. Pied gauche devant.",
+   "duree": "environ 2,4 s par tour",
+   "etapes": [
+    {
+     "titre": "Pars en reculant",
+     "cap_bassin_fin": 0,
+     "appui": "deux pieds",
+     "pied_gauche": "devant",
+     "pied_droit": "derrière",
+     "corps": "bras ouverts",
+     "deplacement": "vers l'arrière, petite courbe",
+     "origine": "V"
+    },
+    {
+     "titre": "Croise",
+     "cap_bassin_fin": 90,
+     "appui": "deux pieds",
+     "pied_gauche": "croisé devant, à plat",
+     "pied_droit": "croisé derrière, talon levé",
+     "corps": "genoux pliés, bras gauche en avant",
+     "deplacement": "petit cercle",
+     "origine": "V"
+    },
+    {
+     "titre": "Tourne jambes croisées",
+     "cap_bassin_fin": 180,
+     "appui": "passe à droite",
+     "pied_gauche": "pivote, s'allège",
+     "pied_droit": "pivote et prend le poids",
+     "corps": "le regard mène le tour",
+     "deplacement": "petit cercle",
+     "origine": "V"
+    },
+    {
+     "titre": "Écarte à peine et recroise",
+     "cap_bassin_fin": 270,
+     "appui": "passe à gauche",
+     "pied_gauche": "repasse devant et prend le poids",
+     "pied_droit": "reste derrière, sur la pointe",
+     "deplacement": "petit cercle",
+     "origine": "V"
+    },
+    {
+     "titre": "Tour complet",
+     "cap_bassin_fin": 360,
+     "appui": "deux pieds",
+     "pied_gauche": "croisé devant",
+     "pied_droit": "croisé derrière",
+     "corps": "recommence sans t'arrêter",
+     "deplacement": "petit cercle",
+     "origine": "V"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : une seule vidéo sans explication, mais sens et rythme nets.",
+   "non_visible": "Quel pied porte le poids à chaque quart de tour.",
+   "videos": [
+    "https://www.youtube.com/watch?v=lloqbwSq7jU"
+   ]
+  },
+  {
+   "id": "triangle-inverse",
+   "nom": "Inward Triangle",
+   "categorie": "Footwork",
+   "niveau": 2,
+   "prerequis": [
+    "Triangle"
+   ],
+   "version": "Rotation à gauche. Une fiche plus sûre que celle déjà donnée : elle la remplace.",
+   "duree": "environ 1 s par cycle, plus vite avec l'habitude",
+   "etapes": [
+    {
+     "titre": "Talons serrés, pointes ouvertes",
+     "cap_bassin_fin": 0,
+     "appui": "gauche",
+     "pied_gauche": "pointe vers la gauche",
+     "pied_droit": "pointe vers la droite, 90° entre les pieds",
+     "corps": "buste un peu en arrière, mains à hauteur de poitrine",
+     "deplacement": "sur place",
+     "origine": "S"
+    },
+    {
+     "titre": "Tourne le pied droit",
+     "cap_bassin_fin": -70,
+     "appui": "gauche",
+     "pied_gauche": "recule un peu",
+     "pied_droit": "pivote vers la gauche, talon levé, sur l'avant de la lame",
+     "corps": "genoux qui se rapprochent",
+     "deplacement": "petit déplacement",
+     "origine": "S"
+    },
+    {
+     "titre": "Pointes serrées, talons ouverts",
+     "cap_bassin_fin": -135,
+     "appui": "deux pieds",
+     "pied_gauche": "pointe vers l'intérieur",
+     "pied_droit": "pointe vers l'intérieur, 90° entre les pieds",
+     "corps": "genoux serrés, buste un peu en avant",
+     "origine": "S"
+    },
+    {
+     "titre": "Avance le pied droit",
+     "cap_bassin_fin": -200,
+     "appui": "droit",
+     "pied_gauche": "talon levé, commence à pivoter",
+     "pied_droit": "avance jusqu'à ce que son talon touche la pointe gauche",
+     "deplacement": "petit déplacement",
+     "origine": "S"
+    },
+    {
+     "titre": "Reviens talons serrés",
+     "cap_bassin_fin": -260,
+     "appui": "gauche",
+     "pied_gauche": "a pivoté sur l'avant de la lame",
+     "pied_droit": "pointe vers la droite",
+     "corps": "buste un peu en arrière ; recommence",
+     "deplacement": "le trajet dessine un pentagone",
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Tourner beaucoup moins de 270° : trop serré.",
+    "Tourner plus de 270° : c'est du carving, pas un Inward Triangle.",
+    "Mains trop près du corps : tu tournes trop vite."
+   ],
+   "fiabilite": "Bonne : un tutoriel parlé précis, confirmé par deux vidéos.",
+   "non_visible": "",
+   "videos": [
+    "https://www.youtube.com/watch?v=GprO5Fvc-d4",
+    "https://www.youtube.com/watch?v=yKWyPTtDCX8",
+    "https://www.youtube.com/watch?v=DeCh2nZgtbY"
+   ]
+  },
+  {
+   "id": "triangle-twist",
+   "nom": "Triangle Twist",
+   "categorie": "Footwork",
+   "niveau": 3,
+   "prerequis": [
+    "Triangle"
+   ],
+   "version": "Freestylepedia n'a pas de vidéo. Décrit ici d'après la « Triangle Spin » de deux tutoriels : sans doute la même figure.",
+   "duree": "",
+   "etapes": [
+    {
+     "titre": "Commence un Triangle",
+     "cap_bassin_fin": 0,
+     "appui": "droit",
+     "pied_gauche": "passe derrière le pied droit",
+     "pied_droit": "glisse vers l'avant",
+     "corps": "voir la fiche Triangle",
+     "deplacement": "vers l'avant",
+     "origine": "S"
+    },
+    {
+     "titre": "Bascule sur le pied gauche",
+     "cap_bassin_fin": 90,
+     "appui": "gauche",
+     "pied_gauche": "prend le poids",
+     "pied_droit": "se prépare à passer derrière",
+     "corps": "le buste tourne de 90°",
+     "deplacement": "de côté",
+     "origine": "S"
+    },
+    {
+     "titre": "Enjambe le pied droit",
+     "cap_bassin_fin": 90,
+     "appui": "deux pieds",
+     "pied_gauche": "croisé devant le pied droit",
+     "pied_droit": "derrière",
+     "corps": "jambes croisées",
+     "origine": "S"
+    },
+    {
+     "titre": "Monte sur les pointes et tourne à droite",
+     "cap_bassin_fin": 270,
+     "appui": "avant des deux lames",
+     "pied_gauche": "pivote",
+     "pied_droit": "pivote",
+     "corps": "les jambes se décroisent",
+     "deplacement": "sur place",
+     "origine": "S"
+    },
+    {
+     "titre": "Retrouve les jambes croisées, de l'autre côté",
+     "cap_bassin_fin": 450,
+     "appui": "deux pieds",
+     "pied_gauche": "de l'autre côté",
+     "pied_droit": "de l'autre côté",
+     "deplacement": "sur place",
+     "origine": "S et D"
+    },
+    {
+     "titre": "Finis le Triangle",
+     "cap_bassin_fin": 450,
+     "appui": "droit",
+     "pied_gauche": "s'écarte",
+     "pied_droit": "glisse",
+     "corps": "comme dans la fiche Triangle",
+     "deplacement": "vers l'avant",
+     "origine": "S"
+    }
+   ],
+   "erreurs": [],
+   "fiabilite": "Moyenne : le déroulé est dit dans un tutoriel, mais le lien avec le nom « Triangle Twist » est une déduction.",
+   "non_visible": "L'angle exact du tour sur les pointes.",
+   "videos": [
+    "https://www.youtube.com/watch?v=xafVBme0U8U",
+    "https://www.youtube.com/watch?v=U4cfIdFkM48"
+   ]
+  }
+ ]
+}

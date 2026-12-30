@@ -1,0 +1,577 @@
+{
+ "convention": "Cap du bassin cumulé en degrés à la fin de chaque étape : 0 au départ, positif vers la droite, négatif vers la gauche. Sauf mention, les caps sont déduits. S = source écrite ou orale, V = vu sur les images d'une vidéo, D = déduit. dehors = carre extérieure, dedans = carre intérieure. Pour un pied qui recule, la carre est celle du pied d'appui.",
+ "reglement": "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+ "fiches": [
+  {
+   "id": "fente-laterale-arriere",
+   "nom": "Fente latérale arrière",
+   "anglais": "",
+   "categorie": "Pas",
+   "lame": "3e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 3e Lame : enchaînement de fentes latérales arrière, 4 au moins, sur un cercle, dans un sens puis dans l'autre",
+   "prerequis": [
+    "Fente latérale avant",
+    "Citron arrière"
+   ],
+   "version": "En reculant sur un cercle, le pied droit à l'intérieur du cercle.",
+   "etapes": [
+    {
+     "titre": "Recule pieds joints",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "penchée vers le cercle : droit dehors, gauche dedans",
+     "autre_pied": "pieds proches et parallèles",
+     "buste": "droit, incliné vers le centre",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "V",
+     "doute": "Carres déduites du sens de la courbe."
+    },
+    {
+     "titre": "Plie",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "droit dehors, gauche dedans",
+     "autre_pied": "pieds encore proches",
+     "buste": "droit, genoux pliés",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -10,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "V"
+    },
+    {
+     "titre": "Pousse sur le côté",
+     "appui": "droit, genou plié",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche pousse avec la carre intérieure et s'écarte sur le côté",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -25,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "V"
+    },
+    {
+     "titre": "Tiens la fente",
+     "appui": "droit, genou plié",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "jambe gauche tendue sur le côté, patin au ras de la glace",
+     "buste": "droit, incliné vers le centre avec tout le corps",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -45,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "V",
+     "doute": "Sur les images, le patin tendu paraît encore toucher la glace."
+    },
+    {
+     "titre": "Ramène",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "droit dehors, gauche dedans",
+     "autre_pied": "le gauche revient à côté du droit, jambes qui se tendent",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -60,
+     "deplacement": "recule sur le cercle",
+     "pique": false,
+     "origine": "V"
+    }
+   ],
+   "erreurs": [
+    "Tu pousses avec la pointe : pousse avec la lame, sur le côté.",
+    "Le pied d'appui passe à plat et le cercle s'ouvre.",
+    "Le buste tombe en avant.",
+    "Tu ne ramènes pas les pieds joints entre deux fentes."
+   ],
+   "fiabilite": "Moyenne : pas de texte d'explication. Règlement et images de la vidéo des lames seulement. Les erreurs et les carres sont déduites.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "cigogne-arriere",
+   "nom": "Cigogne arrière",
+   "anglais": "Backward one-foot glide",
+   "categorie": "Pas",
+   "lame": "3e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 3e Lame : cigogne arrière tenue 3 secondes au moins sur chaque pied",
+   "prerequis": [
+    "Cigogne avant",
+    "Citron arrière"
+   ],
+   "version": "Appui sur le pied gauche, en ligne droite en reculant.",
+   "etapes": [
+    {
+     "titre": "Prends de l'élan en reculant",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles",
+     "buste": "droit",
+     "bras": "bas, devant toi ou sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit en reculant",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Glisse pieds serrés",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "plat",
+     "autre_pied": "pieds proches",
+     "buste": "droit, genoux souples",
+     "bras": "à hauteur du nombril",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit en reculant",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Monte le pied droit",
+     "appui": "gauche",
+     "sens": "arrière",
+     "carre": "plat",
+     "autre_pied": "le droit glisse le long de la jambe d'appui",
+     "buste": "légèrement incliné en avant, menton haut",
+     "bras": "à hauteur du nombril",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit en reculant",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Tiens 3 secondes",
+     "appui": "gauche, genou souple, poids sur l'avant de la lame sans la pointe",
+     "sens": "arrière",
+     "carre": "plat",
+     "autre_pied": "le droit contre la jambe d'appui, jambes serrées",
+     "buste": "droit, regard devant",
+     "bras": "ouverts, immobiles",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit en reculant",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Repose",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "plat",
+     "autre_pied": "le droit revient à côté du gauche",
+     "buste": "droit",
+     "bras": "ouverts",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit en reculant",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Les dents de la lame accrochent : recule un peu le poids, sans aller sur le talon.",
+    "Tu te penches trop en avant.",
+    "Le pied levé s'écarte et te fait tourner : garde les jambes serrées.",
+    "Tu recules sans regarder derrière toi avant de partir."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique, la vidéo des lames montre la position tenue. Les erreurs 3 et 4 sont déduites.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=dZsfWfYxqzw",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "chasse-avant",
+   "nom": "Chassé avant",
+   "anglais": "Forward chassé",
+   "categorie": "Pas",
+   "lame": "4e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 4e Lame : enchaînement de chassés avant sur un cercle, terminé par un dehors avant tenu 3 secondes",
+   "prerequis": [
+    "Fente latérale avant",
+    "Cigogne avant"
+   ],
+   "version": "Sur un cercle vers la gauche.",
+   "etapes": [
+    {
+     "titre": "Prépare la poussée",
+     "appui": "droit, genou plié",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le gauche à côté, prêt à partir",
+     "buste": "tourné vers le centre du cercle",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Pousse sur le gauche",
+     "appui": "gauche, genou plié",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit tendu en arrière et sur le côté, à 45° environ",
+     "buste": "droit, bras sur le cercle",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -20,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Rassemble",
+     "appui": "gauche, puis droit",
+     "sens": "avant",
+     "carre": "dehors, puis dedans",
+     "autre_pied": "le droit revient à côté du gauche pendant que tu montes, puis se pose",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -40,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Lève le gauche",
+     "appui": "droit",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le gauche se lève à côté de la cheville, lame parallèle à la glace",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -55,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Plie, puis repousse",
+     "appui": "droit, genou plié, puis gauche",
+     "sens": "avant",
+     "carre": "dedans, puis dehors",
+     "autre_pied": "le droit repart derrière",
+     "buste": "droit, tourné vers le centre",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -80,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Termine sur le dehors",
+     "appui": "gauche",
+     "sens": "avant",
+     "carre": "dehors",
+     "autre_pied": "le droit tendu derrière",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -140,
+     "deplacement": "courbe à gauche tenue 3 secondes",
+     "pique": false,
+     "origine": "S",
+     "doute": "Étape demandée par le règlement."
+    }
+   ],
+   "erreurs": [
+    "Tu lèves à peine le pied dans le chassé : il doit quitter la glace. C'est un motif d'échec au test.",
+    "La carre n'est pas tenue. C'est aussi un motif d'échec.",
+    "Tu ne replies pas le genou avant de pousser et tu tombes sur le pied suivant.",
+    "Le pied levé reste loin de l'autre : garde-le tout près.",
+    "Les hanches restent en arrière et le pied dérape au lieu de pousser."
+   ],
+   "fiabilite": "Bonne : deux sources orales, un texte et des images concordent.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://theartoflivingandskating.blogspot.com/2018/08/ice-dancing-steps-for-beginners-forward.html"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=1BqJUai_g5k",
+    "https://www.youtube.com/watch?v=Q7nfJLtDgR8",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "retournement-deux-pieds",
+   "nom": "Retournement sur deux pieds",
+   "anglais": "Two-foot turn",
+   "categorie": "Pas",
+   "lame": "4e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 4e Lame : retournement glissé sur deux pieds, d'avant en arrière en courbe, puis d'arrière en avant",
+   "prerequis": [
+    "Slalom avant",
+    "Citron arrière"
+   ],
+   "version": "D'avant en arrière, sur une courbe à gauche.",
+   "etapes": [
+    {
+     "titre": "Pousse et place les pieds",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "gauche dehors, droit dedans, presque à plat",
+     "autre_pied": "le droit glisse un peu devant le gauche",
+     "buste": "tourné vers la main droite",
+     "bras": "main droite devant, gauche derrière",
+     "cap_bassin_fin": -20,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Plie",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "gauche dehors, droit dedans",
+     "autre_pied": "le droit reste un peu devant",
+     "buste": "reste face à la main droite",
+     "bras": "main droite devant, gauche derrière",
+     "cap_bassin_fin": -40,
+     "deplacement": "courbe à gauche",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Monte et tourne",
+     "appui": "deux pieds",
+     "sens": "avant puis arrière",
+     "carre": "change au milieu du demi-tour",
+     "autre_pied": "les talons s'allègent, tu tournes sur l'avant des lames",
+     "buste": "il se retourne avec le corps, puis se bloque",
+     "bras": "ils échangent leurs places",
+     "cap_bassin_fin": -210,
+     "deplacement": "demi-tour en haut de la courbe",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Replie et bloque",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "droit dehors, gauche dedans, presque à plat",
+     "autre_pied": "pieds l'un un peu devant l'autre, dans l'ordre inverse",
+     "buste": "tourné vers la main gauche, bien tenu",
+     "bras": "main gauche devant, droite derrière",
+     "cap_bassin_fin": -240,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "S et V"
+    }
+   ],
+   "erreurs": [
+    "Le pied droit reste derrière : les pieds se gênent au moment de tourner.",
+    "Les genoux restent raides : plie, monte, replie.",
+    "Les bras balancent : la rotation ne s'arrête plus.",
+    "Tu montes trop haut sur les pointes : un simple allègement des talons suffit."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique en détail. Pour revenir d'arrière en avant, elle fait alléger les pointes et tourner sur l'arrière de la lame. Les angles sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=BCCXsY1RX0E",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "saut-demi-tour",
+   "nom": "Saut d'un demi-tour sur deux pieds",
+   "anglais": "Two-foot half-turn jump",
+   "categorie": "Sauts",
+   "lame": "4e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 4e Lame : saut d'un demi-tour, appel et réception sur deux pieds en glissant",
+   "prerequis": [
+    "Petit saut sur place",
+    "Retournement sur deux pieds"
+   ],
+   "version": "D'avant en arrière, en tournant vers la gauche.",
+   "etapes": [
+    {
+     "titre": "Glisse sur deux pieds",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles, écart des hanches",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Plie",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles",
+     "buste": "droit, épaules un peu tournées vers la droite",
+     "bras": "prêts à accompagner vers la gauche",
+     "cap_bassin_fin": 0,
+     "deplacement": "tout droit",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "La source se contredit sur le sens de l'élan des épaules : ici, on arme à droite pour tourner à gauche."
+    },
+    {
+     "titre": "Saute et tourne",
+     "appui": "aucun, en l'air",
+     "sens": "en l'air",
+     "carre": "aucune",
+     "autre_pied": "les deux pieds quittent la glace ensemble, jambes serrées",
+     "buste": "droit, épaules et tête tournent vers la gauche",
+     "bras": "se rapprochent du corps",
+     "cap_bassin_fin": -120,
+     "deplacement": "vers le haut, en gardant l'élan",
+     "pique": false,
+     "origine": "S et V",
+     "doute": "Position des bras lue sur des images sombres."
+    },
+    {
+     "titre": "Réception",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "plat",
+     "autre_pied": "la pointe touche d'abord, puis toute la lame",
+     "buste": "droit, épaules bloquées",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -180,
+     "deplacement": "recule",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Tiens",
+     "appui": "deux pieds",
+     "sens": "arrière",
+     "carre": "plat",
+     "autre_pied": "pieds parallèles, genoux pliés",
+     "buste": "droit",
+     "bras": "ouverts sur les côtés",
+     "cap_bassin_fin": -180,
+     "deplacement": "recule tout droit",
+     "pique": false,
+     "origine": "S et V"
+    }
+   ],
+   "erreurs": [
+    "Tu tournes avant de sauter : saute d'abord vers le haut.",
+    "Tu n'atteins pas le demi-tour et les lames raclent en travers.",
+    "Tu te penches en avant à l'appel.",
+    "Tu retombes en arrière : entraîne-toi d'abord à reculer sur deux pieds."
+   ],
+   "fiabilite": "Moyenne : une note d'élève, pas un entraîneur, et des images sombres de la vidéo des lames. À faire confirmer.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf",
+    "https://knowt.com/note/26e06714-8ba7-4665-9785-7b93dc5a70ef/Forward-to-Backward-Jump-180-degrees---"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  },
+  {
+   "id": "pirouette-deux-pieds",
+   "nom": "Pirouette sur deux pieds",
+   "anglais": "Two-foot spin",
+   "categorie": "Pirouettes",
+   "lame": "4e Lame",
+   "source_lame": "Règlement 2026-2027, p. 46, 4e Lame : pirouette sur deux pieds, 2 tours au moins",
+   "prerequis": [
+    "Slalom avant",
+    "Citron avant"
+   ],
+   "version": "Rotation vers la gauche, entrée glissée.",
+   "etapes": [
+    {
+     "titre": "Pars en T",
+     "appui": "droit, qui pousse",
+     "sens": "avant",
+     "carre": "dedans",
+     "autre_pied": "le gauche devant, talon contre l'autre pied",
+     "buste": "droit",
+     "bras": "main gauche devant, droite derrière",
+     "cap_bassin_fin": 0,
+     "deplacement": "départ sur une ligne",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Glisse en courbe",
+     "appui": "deux pieds",
+     "sens": "avant",
+     "carre": "gauche dehors, droit dedans",
+     "autre_pied": "le gauche devant, le droit derrière",
+     "buste": "incliné vers la gauche",
+     "bras": "main gauche devant, droite derrière",
+     "cap_bassin_fin": -180,
+     "deplacement": "courbe à gauche qui se resserre, en demi-cœur",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Pousse autour",
+     "appui": "gauche, puis deux pieds",
+     "sens": "avant",
+     "carre": "dehors (gauche), dedans (droit)",
+     "autre_pied": "le droit pousse en demi-cercle, de l'arrière vers l'avant",
+     "buste": "droit, ventre serré",
+     "bras": "la gauche tire en arrière, la droite vient autour",
+     "cap_bassin_fin": -300,
+     "deplacement": "la glisse s'arrête sur la ligne de départ",
+     "pique": false,
+     "origine": "S"
+    },
+    {
+     "titre": "Tourne",
+     "appui": "deux pieds",
+     "sens": "sur place",
+     "carre": "appui sur l'avant arrondi de la lame",
+     "autre_pied": "pointes rapprochées, talons un peu allégés",
+     "buste": "droit, gainé",
+     "bras": "serrés devant la poitrine",
+     "cap_bassin_fin": -1020,
+     "deplacement": "sur place, 2 tours",
+     "pique": false,
+     "origine": "S et V"
+    },
+    {
+     "titre": "Sors",
+     "appui": "droit",
+     "sens": "arrière",
+     "carre": "dehors",
+     "autre_pied": "le gauche pousse en demi-citron, puis se tend derrière en diagonale",
+     "buste": "droit, rotation bloquée",
+     "bras": "s'ouvrent",
+     "cap_bassin_fin": -1110,
+     "deplacement": "courbe arrière",
+     "pique": false,
+     "origine": "S"
+    }
+   ],
+   "erreurs": [
+    "Tu pousses trop tôt ou trop tard : la pirouette se déplace.",
+    "Tu relâches le ventre et les bras : la rotation s'arrête.",
+    "Tu tournes sur toute la lame au lieu de l'avant arrondi.",
+    "La jambe de sortie part droit derrière au lieu de partir en diagonale."
+   ],
+   "fiabilite": "Bonne : une entraîneuse l'explique, la vidéo des lames montre la position. Les angles d'entrée sont déduits.",
+   "sources": [
+    "https://csg-champigny.fr/wp-content/uploads/2026/09/CNSPA-Book-2026-2027-20260907.pdf"
+   ],
+   "videos": [
+    "https://www.youtube.com/watch?v=ZWmNKqOEmGA",
+    "https://www.youtube.com/watch?v=60q6jVDdvbE"
+   ]
+  }
+ ]
+}
