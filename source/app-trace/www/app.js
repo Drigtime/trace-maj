@@ -149,8 +149,8 @@ const mesVideos=async m=>{
     b.onclick=async()=>{if(!b.dataset.sur){b.dataset.sur=1;b.textContent=$t('Confirmer la suppression');return}await bdd('readwrite',o=>o.delete(v.id));mesVideos(m)};
     c.append(n,b);d.append(e,c);return d}));
 };
-const videos=m=>`<section><h2>${$t('Voir une vraie personne')}</h2><p>${m.videos.length?$t('Ces vidéos s\'ouvrent sur YouTube et demandent une connexion.'):$t('Aucune vidéo sûre trouvée pour cette figure. Demande à un entraîneur de te la montrer.')}</p><ul class="yt">${m.videos.map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join('')}</ul></section>
-  <section><h2>${$t('Mes vidéos hors connexion')}</h2><p>${$t('Ajoute une vidéo de ton téléphone : une que tu as filmée ou que tu as le droit d\'utiliser. Elle reste sur cet appareil.')}</p><div id="mes"></div><p id="vmsg" role="status"></p><label class="ajout" for="vfile">${$t('Ajouter une vidéo')}<input id="vfile" type="file" accept="video/*"></label></section>`;
+const videos=m=>`<h3>${$t('Voir une vraie personne')}</h3><p>${m.videos.length?$t('Ces vidéos s\'ouvrent sur YouTube et demandent une connexion.'):$t('Aucune vidéo sûre trouvée pour cette figure. Demande à un entraîneur de te la montrer.')}</p><ul class="yt">${m.videos.map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join('')}</ul>
+  <h3>${$t('Mes vidéos hors connexion')}</h3><p>${$t('Ajoute une vidéo de ton téléphone : une que tu as filmée ou que tu as le droit d\'utiliser. Elle reste sur cet appareil.')}</p><div id="mes"></div><p id="vmsg" role="status"></p><label class="ajout" for="vfile">${$t('Ajouter une vidéo')}<input id="vfile" type="file" accept="video/*"></label>`;
 const brancheVideos=m=>{mesVideos(m);$('#vfile').onchange=async e=>{const f=e.target.files[0],s=$('#vmsg');if(!f)return;e.target.value='';
   s.textContent=$t('Enregistrement de la vidéo…');
   try{Installer.garde();await bdd('readwrite',o=>o.add({m:m.id,nom:f.name,blob:f,le:Date.now()}));s.textContent=$t('Vidéo ajoutée.');await mesVideos(m)}
@@ -217,21 +217,35 @@ const accueil=()=>{
 };
 /* cadre au format de l'accueil autour de toute la trace */
 const cadre=m=>{const b=boite(m,false),w=Math.max(b[2],b[3]*1.6),hh=w/1.6;return[b[0]+b[2]/2-w/2,b[1]+b[3]/2-hh/2,w,hh]};
+/* la fiche tient presque sur un écran : l'essentiel en haut, le reste dans des volets. Un volet ouvert le reste quand on revient sur la même fiche. */
+let ouverts={id:'',v:new Set()};
+const ICO={complet:'<path d="M8 5.5v13l10.5-6.5z"/>',patinoire:'<path d="M6.5 3.5h6V9c0 1.5 1 2.2 2.6 2.6 2.7.7 3.9 1.7 3.9 3.9v.5H6.5zM9 16v4M16 16v4M4.5 20h14a2 2 0 0 0 2-1.8"/>',comparer:'<path d="M4 5.5h7v13H4zM13 5.5h7v13h-7z"/>'};
+/* la légende se pose dans le coin où elle cache le moins de traces et de pieds */
+const coin=()=>{const z=$('.schema'),l=$('#ltr'),R=z.getBoundingClientRect(),w=l.offsetWidth+10,h=l.offsetHeight+8,n=[0,0,0,0];
+  z.querySelectorAll('.ice path:not(.sk),.ice ellipse').forEach(p=>{const c=p.getScreenCTM(),d=p.getTotalLength();for(let i=0;i<=16;i++){const q=p.getPointAtLength(d*i/16).matrixTransform(c),x=q.x-R.left,y=q.y-R.top,g=x<w,r=x>R.width-w,t=y<h+6,b=y>R.height-h-6;if(r&&t)n[0]++;if(g&&t)n[1]++;if(r&&b)n[2]++;if(g&&b)n[3]++}});
+  l.dataset.coin=['hd','hg','bd','bg'][n.indexOf(Math.min(...n))]};
 const fiche=m=>{
-  const mir=mem.cote[m.id]===1,b=boite(m,mir),n=m.steps.length;
-  app.className='fiche';
-  const w=Math.max(b[2],b[3]*1.5),hh=w/1.5;
+  const mir=mem.cote[m.id]===1,b=boite(m,mir),n=m.steps.length,reste=manque(m).length;
+  if(ouverts.id!==m.id)ouverts={id:m.id,v:new Set(m.alerte?['avant']:[])};
+  app.className='fiche mouv';
+  const w=Math.max(b[2],b[3]*1.8),hh=w/1.8;
+  const vers=(k,court,long)=>`<a href="#${m.id}-${k}" aria-label="${long}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICO[k]}</svg>${court}</a>`;
+  const volet=(k,titre,info,corps)=>`<details data-volet="${k}"${ouverts.v.has(k)?' open':''}><summary><h2>${titre}</h2>${info?`<small>${info}</small>`:''}</summary><div class="corps">${corps}</div></details>`;
   app.innerHTML=`<nav class="top"><a href="#accueil">${$t('‹ Mouvements')}</a><b>${$t(m.cat)}</b>${favori(m)}</nav>
-  <svg class="ice" viewBox="${b[0]+b[2]/2-w/2} ${b[1]+b[3]/2-hh/2} ${w} ${hh}" role="img" aria-label="${$t('Trace complète sur la glace')}">${scene(m,mir,n,'')}</svg><div class="kick"></div>
-  <div class="ltr pad"><p class="legt">${legende(m)}</p><button id="ltr">${parCarre()?$t('Colorer par pied'):$t('Colorer par carre')}</button></div>
-  <div class="pad"><h1>${m.nom}</h1><p class="r">${m.resume}</p><p class="nv">${niv(m)}</p>${m.alerte?`<p class="alerte">${m.alerte}</p>`:''}${cotes(m)}<a class="main" href="#${m.id}-etapes">${$t('Suivre les {0} étapes',n)}</a><a class="main second" href="#${m.id}-complet">${$t('Voir le mouvement complet')}</a>${m.alerte?'':`<a class="main second" href="#${m.id}-patinoire">${$t('Mode patinoire')}</a>`}<a class="main second" href="#${m.id}-comparer">${$t('Comparer avec ta vidéo')}</a>
-  <section><h2>${$t('Avant d\'essayer')}</h2><p>${dit(m.avant,mir)}</p>${prealables(m)}</section>
-  <section><h2>${$t('Les étapes')}</h2><ol>${m.steps.map(s=>`<li>${dit(s.t,mir)}</li>`).join('')}</ol></section>
-  ${videos(m)}
-  ${m.erreurs.length?`<section><h2>${$t('Erreurs fréquentes')}</h2>${erreurs.surFiche(m,mir)}</section>`:''}
-  <section><h2>${$t('Où tu en es')}</h2>${suivi(m)}${carnet.surFiche(m)}</section>
-  <section><h2>${$t('Fiabilité et sources')}</h2><p>${m.confiance}</p><ul>${m.sources.map(([a,u])=>`<li><a href="${u}">${a}</a></li>`).join('')}${m.freestylepedia?`<li><a href="${m.freestylepedia[1]}">${$t('Freestylepedia : {0}',m.freestylepedia[0])}</a> ${$t('(nom, niveau et prérequis)')}</li>`:''}</ul></section>${signaler.surFiche(m)}</div>`;
-  $('#ltr').onclick=()=>{mem.trace=parCarre()?'pied':'carre';garde();const y=scrollY;fiche(m);scrollTo(0,y);$('#ltr').focus({preventScroll:true})};branche(m,()=>fiche(m));brancheVideos(m);brancheFav(app);
+  <div class="schema"><svg class="ice" viewBox="${b[0]+b[2]/2-w/2} ${b[1]+b[3]/2-hh/2} ${w} ${hh}" role="img" aria-label="${$t('Trace complète sur la glace')}">${scene(m,mir,n,'')}</svg><button class="legt" id="ltr" title="${parCarre()?$t('Colorer par pied'):$t('Colorer par carre')}">${legende(m)}</button></div><div class="kick"></div>
+  <div class="pad"><h1>${m.nom}</h1><p class="nv">${niv(m)}</p><p class="r">${m.resume}</p>${m.alerte?`<p class="alerte">${m.alerte}</p>`:''}
+  ${cotes(m)}<a class="main" href="#${m.id}-etapes">${$t('Suivre les {0} étapes',n)}</a>
+  <div class="vers">${vers('complet',$t('En entier'),$t('Voir le mouvement complet'))}${m.alerte?'':vers('patinoire',$t('Patinoire'),$t('Mode patinoire'))}${vers('comparer',$t('Comparer'),$t('Comparer avec ta vidéo'))}</div>
+  <div class="etat">${suivi(m)}${carnet.surFiche(m)}</div>
+  <div class="volets">${volet('avant',$t('Avant d\'essayer'),reste?$t('{0} à maîtriser',reste):'',`<p>${dit(m.avant,mir)}</p>${prealables(m)}`)}
+  ${volet('etapes',$t('Les étapes'),n,`<ol class="pas">${m.steps.map((s,i)=>`<li><a href="#${m.id}-etapes-${i+1}">${dit(s.t,mir)}</a></li>`).join('')}</ol>`)}
+  ${m.erreurs.length?volet('erreurs',$t('Erreurs fréquentes'),m.erreurs.length,erreurs.surFiche(m,mir)):''}
+  ${volet('videos',$t('Vidéos'),m.videos.length||'',videos(m))}
+  ${volet('sources',$t('Fiabilité et sources'),'',`<p>${m.confiance}</p><ul>${m.sources.map(([a,u])=>`<li><a href="${u}">${a}</a></li>`).join('')}${m.freestylepedia?`<li><a href="${m.freestylepedia[1]}">${$t('Freestylepedia : {0}',m.freestylepedia[0])}</a> ${$t('(nom, niveau et prérequis)')}</li>`:''}</ul>`)}
+  ${signaler.surFiche(m)}</div></div>`;
+  coin();
+  app.querySelectorAll('[data-volet]').forEach(d=>d.ontoggle=()=>{ouverts.v[d.open?'add':'delete'](d.dataset.volet)});
+  $('#ltr').onclick=()=>{mem.trace=parCarre()?'pied':'carre';garde();const y=scrollY;fiche(m);scrollTo(0,y);$('#ltr').focus({preventScroll:true})};branche(m,()=>{const y=scrollY;fiche(m);scrollTo(0,y)});brancheVideos(m);brancheFav(app);
 };
 /* pas qui s'enchaînent (`anim.cycles`) : le mouvement complet en montre plusieurs à la suite. Chaque cycle repart de l'endroit et du cap
    où le précédent finit ; le petit écart de raccord est résorbé pendant la première étape. */

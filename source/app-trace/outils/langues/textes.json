@@ -780,9 +780,6 @@
 ["« Envoyer » ouvre un formulaire Google déjà rempli : il reste à appuyer sur Envoyer. ", "“Send” opens a pre-filled Google form, in French: you just have to press Send (Envoyer).", "«Enviar» abre un formulario de Google ya relleno, en francés: solo hay que pulsar Enviar (Envoyer).", "„Senden“ öffnet ein ausgefülltes Google-Formular auf Französisch: Du musst nur noch auf Senden (Envoyer) tippen."],
 ["Merci, le signalement est noté comme envoyé.", "Thank you, the report is marked as sent.", "Gracias, el aviso queda marcado como enviado.", "Danke, die Meldung ist als gesendet markiert."],
 ["Signalement supprimé.", "Report deleted.", "Aviso eliminado.", "Meldung gelöscht."],
-["Quelque chose cloche ?", "Something not right?", "¿Algo no cuadra?", "Stimmt etwas nicht?"],
-["Si le mouvement ne ressemble pas au vrai, dis-le : il sera vérifié sur vidéo.{0}", "If the move does not look like the real one, say so: it will be checked on video.{0}", "Si el movimiento no se parece al real, dilo: se comprobará en vídeo.{0}", "Wenn die Bewegung nicht wie die echte aussieht, sag es: Sie wird am Video geprüft.{0}"],
-["Tu as déjà fait {0} signalement{1} ici.", "You have already made {0} {1|report|reports} here.", "Ya has enviado {0} {1|aviso|avisos} aquí.", "Du hast hier schon {0} {1|Meldung|Meldungen} gemacht."],
 ["Ordre des pieds", "Order of the feet", "Orden de los pies", "Reihenfolge der Füße"],
 ["Trajet des pieds", "Path of the feet", "Recorrido de los pies", "Weg der Füße"],
 ["Sens ou rotation", "Direction or rotation", "Sentido o giro", "Richtung oder Drehung"],
@@ -5811,5 +5808,10 @@
 ["Voir les {0} autres mouvements", "See the other {0} moves", "Ver los otros {0} movimientos", "Die {0} weiteren Bewegungen anzeigen"],
 ["Voir les {0} séances plus anciennes", "See {0} older sessions", "Ver las {0} sesiones anteriores", "{0} ältere Einheiten anzeigen"],
 ["Elles restent sur ton téléphone, dans l'app installée. {0}Fais une copie de temps en temps, dans Réglages.", "They stay on your phone, in the installed app. {0}Make a copy from time to time, in Settings.", "Se quedan en tu teléfono, en la app instalada. {0}Haz una copia de vez en cuando, en Ajustes.", "Sie bleiben auf deinem Handy, in der installierten App. {0}Mach ab und zu eine Kopie, unter Einstellungen."],
-["Changer l'objectif", "Change the goal", "Cambiar el objetivo", "Ziel ändern"]
+["Changer l'objectif", "Change the goal", "Cambiar el objetivo", "Ziel ändern"],
+["En entier", "Full move", "Entero", "Komplett"],
+["Patinoire", "Rink", "Pista", "Eisbahn"],
+["Comparer", "Compare", "Comparar", "Vergleichen"],
+["{0} à maîtriser", "{0} to master", "{0} por dominar", "{0} offen"],
+["Vidéos", "Videos", "Vídeos", "Videos"]
 ]

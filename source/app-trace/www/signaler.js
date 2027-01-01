@@ -55,5 +55,5 @@ const page=msg=>{const n=attente();app.className='fiche carnet signal';
   app.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const id=+b.closest('li').dataset.id,a=b.dataset.a,x=L.find(y=>y.id===id);
     if(a==='form'){z(id,1);setTimeout(page,600)}else if(a==='part')partage(texte(x));else if(a==='oui'||a==='fait'){z(id,2);page($t('Merci, le signalement est noté comme envoyé.'))}else if(a==='non'){z(id,0);page()}
     else if(b.dataset.sur){L=L.filter(y=>y!==x);ecrit();page($t('Signalement supprimé.'))}else{b.dataset.sur=1;b.textContent=$t('Confirmer la suppression')}})};
-const surFiche=m=>{const n=L.filter(x=>x.m===m.id).length;return`<section><h2>${$t('Quelque chose cloche ?')}</h2><p>${$t('Si le mouvement ne ressemble pas au vrai, dis-le : il sera vérifié sur vidéo.{0}',n?` ${$t('Tu as déjà fait {0} signalement{1} ici.',n,Langue.s(n))}`:'')}</p><a class="main second" href="#${m.id}-signaler">${$t('Signaler une erreur')}</a></section>`};
+const surFiche=m=>{const n=L.filter(x=>x.m===m.id).length;return`<a class="signale" href="#${m.id}-signaler">${$t('Signaler une erreur')}${n?` (${n})`:''}</a>`};
 return{formulaire,page,surFiche,attente}};

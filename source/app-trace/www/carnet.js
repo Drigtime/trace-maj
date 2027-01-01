@@ -132,7 +132,7 @@ const seance=(id,avec)=>{
     const av=L,ab={...br};L=[...L.filter(s=>s.id!==S.id),S];tri();if(!vieux)delete br[S.d];
     if(!ecrit()){L=av;br=ab;A.textContent=$t('La séance n\'a pas pu être enregistrée : le stockage est plein ou bloqué. Libère de la place, puis réessaie.');return}
     for(const x of S.moves)if(!mem.etat[x.m])mem.etat[x.m]=1;garde();avis=(Installer.garde(),vieux)?$t('Séance corrigée.'):$t('Séance enregistrée.');location.hash='carnet'}};
-const surFiche=m=>{const h=histo(m.id),x=h[0];return `${x?`<p class="vu">${$t('Travaillé dans {0} séance{1}, {2} {3}{4}. {5}',h.length,Langue.s(h.length),Langue.bas(R[x.r]),ilya(x.date),x.e!==null?` : ${etape(x,m)}`:'',barres(h))}</p>`:''}<a class="main second" href="#seance-avec-${m.id}">${$t('Noter dans une séance')}</a>`};
+const surFiche=m=>{const h=histo(m.id),x=h[0];return `${x?`<p class="vu">${$t('Travaillé dans {0} séance{1}, {2} {3}{4}. {5}',h.length,Langue.s(h.length),Langue.bas(R[x.r]),ilya(x.date),x.e!==null?` : ${etape(x,m)}`:'',barres(h))}</p>`:''}<a class="noter" href="#seance-avec-${m.id}">${$t('Noter dans une séance')}</a>`};
 /* true si l'adresse appartient au carnet */
 const route=(h,ouvre)=>{const v=/^seance-avec-(.+)$/.exec(h),q=/^seance-(\d+)$/.exec(h),d=v?(mv(v[1])||{}).disc:q?(L.find(s=>s.id===+q[1])||{}).d:null;if(d)ouvre(d);
   if(h==='carnet'){page();return true}if(h==='seance'){seance();return true}
